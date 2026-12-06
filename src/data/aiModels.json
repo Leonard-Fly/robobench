@@ -1637,7 +1637,7 @@
     "description": "WALL-OSS-1.0 是自变量机器人于 2026 年 11 月发布的原生预训练 VLA 基础模型（含 4B Lite 与 2B Nano 版本），在 312 项真机任务取得 55.1% 零样本成功率，并已在头部物流分拣产线落地。",
     "paperUrl": "https://emergent.sh/news/wall-oss-1-0-hits-55-1-zero-shot-success-312",
     "codeUrl": "https://x2robot.com/",
-    "dataUpdated": "2026-12"
+    "dataUpdated": "2026-12-06"
   },
   {
     "id": "wovr",
@@ -1674,6 +1674,6 @@
     "description": "WoVR（arXiv:2602.13977，2026 年 11 月更新）是面向 VLA 后训练的可靠世界模型强化学习框架，结合关键帧初始化展开与策略协同进化，将 LIBERO 成功率提升 +29.3% 且真机提升至 91.7%。",
     "paperUrl": "https://arxiv.org/abs/2602.13977",
     "codeUrl": "https://rlinf.readthedocs.io/zh-cn/release-v0.2/rst_source/publications/wovr.html",
-    "dataUpdated": "2026-12"
+    "dataUpdated": "2026-12-06"
   }
 ]

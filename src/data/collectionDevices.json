@@ -594,7 +594,7 @@
     ],
     "description": "MORPHI Sense Kit 是墨奇智能于 2026 年 11 月发布的软硬一体无本体数采系统，由 330° 五路头环 Vision Sense 与 400 g 视触力夹爪 Grip Sense（<0.1 ms 同步、0.01 N 力分辨、256 GB UFS 直存）及数据质检交付平台组成。",
     "codeUrl": "https://www.mittrchina.com/news/detail/17326",
-    "dataUpdated": "2026-12"
+    "dataUpdated": "2026-12-06"
   },
   {
     "id": "genrobot-das-2-0",
@@ -630,7 +630,7 @@
     ],
     "description": "简智机器人 DAS 2.0 于 CoRL 2026 亮相，包含 340° 双 5MP 头戴 Ego 2.0 与 21-DoF、单手 980 触觉单元（0.1 N）的侧置外骨骼手套 Dex 2.0，实现 1 ms 级头手同步与全身多模态数据采集。",
     "codeUrl": "https://sz.ifeng.com/c/8xrjfAVyHv1",
-    "dataUpdated": "2026-12"
+    "dataUpdated": "2026-12-06"
   },
   {
     "id": "exoperation",
@@ -667,7 +667,7 @@
     "description": "EXOperation（arXiv:2612.02910，2026 年 12 月）是一款硬件成本低于 $1,300 的可穿戴 11-DoF 3D 打印电动灵巧手，操作员直接穿戴其手引导重力补偿臂完成零差距、带真实触觉反馈的示教，POMDAR 成功率达 94.7%。",
     "paperUrl": "https://arxiv.org/abs/2612.02910",
     "codeUrl": "https://arxiv.org/html/2612.02910",
-    "dataUpdated": "2026-12"
+    "dataUpdated": "2026-12-06"
   },
   {
     "id": "umi-live",
@@ -704,6 +704,6 @@
     "description": "UMI-Live（arXiv:2610.39385，2026 年 10 月）是全栈开源的双臂野外 UMI 采集系统，集成相机、LiDAR-惯导与机载算力，通过异步并行 SLAM 直接输出训练就绪数据集并配套 40 小时开源示范。",
     "paperUrl": "https://arxiv.org/abs/2610.39385",
     "codeUrl": "https://arxiv.org/abs/2610.39385",
-    "dataUpdated": "2026-12"
+    "dataUpdated": "2026-12-06"
   }
 ]

@@ -5937,7 +5937,7 @@
     ],
     "description": "Dexmate Vega 1 Pro 是美国 Dexmate 推出的 23 自由度轮式双臂通用人形机器人（135 kg、20 小时超长续航、举臂 2.5 m、单臂 5 kg 全姿态负载），官网明码标价 $75,000 并支持约 4 周交付。",
     "officialUrl": "https://physicalailab.io/en/dexmate-vega-1-pro-price-specs-wheeled-humanoid/",
-    "dataUpdated": "2026-12"
+    "dataUpdated": "2026-12-06"
   },
   {
     "id": "unitree-dex5-s",
@@ -6000,7 +6000,7 @@
     ],
     "description": "Dex5-S / Pro 是宇树科技推出的 1:1 人手尺寸 22 主动自由度五指灵巧手（仅重 620 g，峰值负载 2 kg / 持续 1 kg），全关节直驱反驱并配备冲击保护，官网定价 ¥39,900（$6,350）起。",
     "officialUrl": "https://robohub.app/news/unitree-dex5-s-dexterous-hand-price",
-    "dataUpdated": "2026-12"
+    "dataUpdated": "2026-12-06"
   },
   {
     "id": "topband-th21",
@@ -6055,6 +6055,6 @@
     ],
     "description": "拓邦 TH21 是拓邦股份旗下拓邦电机于 2026 年 11 月高交会发布的旗舰 21 自由度灵巧手，依托自研微型空心杯电机与全直驱摆线减速架构，面向工业产线复杂操作与具身智能系统集成。",
     "officialUrl": "https://finance.ifeng.com/c/8yOedhd4Y2q",
-    "dataUpdated": "2026-12"
+    "dataUpdated": "2026-12-06"
   }
 ]

@@ -953,6 +953,6 @@
     "description": "LingYu Real-World Robotics Dataset 是灵御智能于 2026 年 11 月开源的 139.4 小时（13,263 条轨迹、9.16 TB）第一视角双臂真机遥操数据集，采用 LeRobot v2.1 格式并严格对齐机器人部署观测空间。",
     "paperUrl": "https://huggingface.co/blog/LingYu-Robotics/lingyu-real-world-robotics-dataset-bimanual-first",
     "datasetUrl": "https://huggingface.co/datasets/LingYu-Robotics/lingyu-realworld-robotics-dataset",
-    "dataUpdated": "2026-12"
+    "dataUpdated": "2026-12-06"
   }
 ]
