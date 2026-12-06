@@ -6056,5 +6056,60 @@
     "description": "拓邦 TH21 是拓邦股份旗下拓邦电机于 2026 年 11 月高交会发布的旗舰 21 自由度灵巧手，依托自研微型空心杯电机与全直驱摆线减速架构，面向工业产线复杂操作与具身智能系统集成。",
     "officialUrl": "https://finance.ifeng.com/c/8yOedhd4Y2q",
     "dataUpdated": "2026-12-06"
+  },
+  {
+    "id": "synapx-octoh-hand",
+    "name": "SynapX OctoH-Hand",
+    "nameZh": "章鱼动力 OctoH-Hand（23 主动自由度触觉仿生灵巧手）",
+    "manufacturer": "SynapX",
+    "manufacturerZh": "章鱼动力",
+    "country": "中国",
+    "category": "hand",
+    "releaseYear": 2026,
+    "status": "available",
+    "price": {
+      "cny": null,
+      "usd": null,
+      "note": "商业级定制报价（2026 年 11 月获数亿元融资加速量产交付）"
+    },
+    "specs": {
+      "dof_total": 23,
+      "doa": 23,
+      "fingers": 5,
+      "weight_g": null,
+      "payload_kg": null,
+      "fingertip_force_n": null,
+      "grip_force_n": null,
+      "speed_note": "平均无故障工作时间（MTBF）设计目标 1,000 小时",
+      "drive_type": "腱绳驱动 + 小臂电机直驱混合方案（集成 28 个独立执行器实现 23 个主动自由度）",
+      "tactile": "全手分布 1,900+ 触觉传感单元",
+      "tactile_points": 1900,
+      "interface": "配套 SYNWorld 具身原生世界基础模型与 OctoSense 肌电数采生态",
+      "sdk": "支持与跨个体免标定肌电遥操作及物理 AI 模型闭环对接"
+    },
+    "purchaseChannels": [
+      {
+        "type": "inquiry",
+        "name": "章鱼动力（中国日报 WRC 专题报道）",
+        "url": "https://caijing.chinadaily.com.cn/a/202608/20/WS6a867073a3105d3d7a27bea2.html",
+        "regions": [
+          "cn",
+          "global"
+        ]
+      }
+    ],
+    "highlights": [
+      "集成 28 个独立执行器、实现高达 23 个主动自由度的仿生五指灵巧手",
+      "采用腱绳驱动与小臂电机直驱混合架构，全手分布超过 1,900 个触觉传感单元",
+      "平均无故障工作时间（MTBF）设计目标达 1,000 小时，与 OctoSense 肌电数采及 SYNWorld 模型组成闭环"
+    ],
+    "applications": [
+      "高自由度复杂工具与柔性物体精细操作",
+      "人手肌电直采映射与触觉反馈灵巧作业",
+      "工业柔性装配与服务场景双手协同"
+    ],
+    "description": "OctoH-Hand 是章鱼动力（SynapX）推出的 23 主动自由度仿生灵巧手，采用腱绳与小臂直驱混合方案集成 28 个执行器与 1,900+ 触觉单元，MTBF 设计目标达 1,000 小时。",
+    "officialUrl": "https://www.leaderobot.com/news/11088",
+    "dataUpdated": "2026-12-06"
   }
 ]

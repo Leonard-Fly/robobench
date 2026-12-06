@@ -412,5 +412,26 @@
       "target_embodiment": "Dual-YAM teleoperation & bimanual parallel-jaw platforms",
       "output_data": "Training-ready SLAM bimanual trajectories + vision (40h open dataset included)"
     }
+  },
+  "synapx-octosense": {
+    "description": "SynapX OctoSense is a wearable multimodal data capture suite combining a 330°×150° fisheye headband, sEMG armband, and exoskeleton glove, powered by the cross-subject SYNEMG foundation model for calibration-free capture.",
+    "highlights": [
+      "First cross-subject zero-shot sEMG generalization model (SYNEMG), eliminating per-operator calibration",
+      "Combines 330°×150° fisheye head vision, sEMG armband, and exoskeleton glove kinematics",
+      "Tightly aligned with the 23-DoF OctoH-Hand for lossless human-to-robot dexterous skill transfer"
+    ],
+    "applications": [
+      "Calibration-free multi-operator dexterous data collection at scale",
+      "Muscle-intent and force-aware physical AI pretraining",
+      "23-DoF dexterous hand teleoperation & imitation learning"
+    ],
+    "specs": {
+      "device_type": "330°×150° fisheye headband + sEMG armband + exoskeleton glove",
+      "tracking_method": "Egocentric fisheye SLAM + zero-shot cross-subject SYNEMG + exoskeleton encoders",
+      "sensors": "330°×150° wide-FOV fisheye head rig + sEMG armband + exoskeleton glove",
+      "robot_free": "Yes, calibration-free wearable capture directly on human operators",
+      "target_embodiment": "23-DoF SynapX OctoH-Hand & general multi-fingered hands",
+      "output_data": "Wide-FOV egocentric video + normalized sEMG intent + 23-DoF finger kinematics"
+    }
   }
 }

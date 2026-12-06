@@ -705,5 +705,41 @@
     "paperUrl": "https://arxiv.org/abs/2610.39385",
     "codeUrl": "https://arxiv.org/abs/2610.39385",
     "dataUpdated": "2026-12-06"
+  },
+  {
+    "id": "synapx-octosense",
+    "name": "SynapX OctoSense",
+    "nameZh": "章鱼动力 OctoSense（免标定肌电与鱼眼全模态数采套件）",
+    "org": "SynapX",
+    "orgZh": "章鱼动力",
+    "country": "中国",
+    "deviceKind": "egocentric",
+    "releaseDate": "2026-08",
+    "openSource": false,
+    "license": "商业数采硬件（配套 SYNEMG 跨个体肌电大模型）",
+    "specs": {
+      "device_type": "330°×150° 鱼眼头环 + 肌电手环 + 外骨骼手套组合",
+      "bom_cost_usd": null,
+      "weight_g": null,
+      "dof": 23,
+      "tracking_method": "第一视角鱼眼视野 + 跨个体零样本肌电模型（SYNEMG）+ 外骨骼关节追踪",
+      "sensors": "330°×150° 超广角鱼眼头环 + 表面肌电（sEMG）手环 + 外骨骼手套传感",
+      "robot_free": "是，人类操作员直接穿戴采集（无需提前对新操作员逐一标定）",
+      "target_embodiment": "OctoH-Hand 23-DoF 灵巧手及通用多指人形手",
+      "output_data": "超广角第一视角视频 + 跨个体标准化肌电信号 + 23-DoF 手部关节轨迹"
+    },
+    "highlights": [
+      "全球首次实现肌电信号跨个体零样本泛化（SYNEMG），采集人员戴上即采、无需繁琐个人标定",
+      "融合 330°×150° 超广角鱼眼头环、肌电手环与外骨骼手套，同步捕捉视觉意图、肌肉发力与指尖运动",
+      "与 23-DoF OctoH-Hand 灵巧手同源闭环，将人类操作经验近乎无损对齐至真机执行空间"
+    ],
+    "applications": [
+      "多操作员免标定大规模人手灵巧动作采集",
+      "结合力矩/发力意图的肌电-动作大模型预训练",
+      "23 自由度高灵巧操作遥操作与模仿学习"
+    ],
+    "description": "OctoSense 是章鱼动力（SynapX）推出的下一代具身数采方案，由 330°×150° 鱼眼头环、肌电手环与外骨骼手套组成，依托自研跨个体肌电模型 SYNEMG 实现免标定人手动作直采。",
+    "codeUrl": "https://www.leaderobot.com/news/11088",
+    "dataUpdated": "2026-12-06"
   }
 ]

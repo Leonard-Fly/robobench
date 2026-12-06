@@ -2202,5 +2202,29 @@
       "Sim-to-real dexterous manipulation & teleoperation"
     ],
     "description": "Topband TH21 is a 21-active-DoF flagship dexterous hand unveiled in Nov 2026, leveraging Topband's in-house 8–20 mm coreless micro-motors and direct-drive cycloidal gearing for industrial assembly."
+  },
+  "synapx-octoh-hand": {
+    "nameZh": "SynapX OctoH-Hand",
+    "manufacturerZh": "SynapX",
+    "country": "China",
+    "priceNote": "Enterprise custom quote (backed by multi-hundred-million RMB round in Nov 2026)",
+    "specs": {
+      "speed_note": "Target Mean Time Between Failures (MTBF) of 1,000 hours",
+      "drive_type": "Hybrid tendon + forearm direct-drive architecture (28 independent actuators for 23 active DoF)",
+      "tactile": "1,900+ tactile sensing units distributed across the hand",
+      "interface": "Paired with SYNWorld foundation model & OctoSense EMG capture stack",
+      "sdk": "Supports calibration-free cross-subject EMG retargeting and physical AI closed-loop control"
+    },
+    "highlights": [
+      "23 active DoF driven by 28 independent actuators in a hybrid tendon + forearm direct-drive design",
+      "Over 1,900 tactile sensing taxels distributed across fingers and palm",
+      "1,000-hour target MTBF, tightly coupled with OctoSense EMG capture and SYNWorld"
+    ],
+    "applications": [
+      "High-DoF precision tool use & deformable manipulation",
+      "EMG-mapped human-to-robot dexterous skill transfer",
+      "Industrial flexible assembly & bimanual service tasks"
+    ],
+    "description": "SynapX OctoH-Hand is a 23-active-DoF biomimetic dexterous hand combining 28 actuators in a hybrid tendon/forearm direct-drive layout with 1,900+ tactile units and a 1,000-hour target MTBF."
   }
 }

@@ -1,4 +1,22 @@
 {
+  "agibot-chimelong-longcheer-scale-2026": {
+    "title": "AGIBOT Leads Q3 2026 Global Humanoid Shipments (28.8%), Scaling Toward ~1,000 Units at Chimelong",
+    "summary": "Per Counterpoint Research (Dec 3, 2026), global humanoid shipments topped 16,000 units in Q3 2026 (>38,000 YTD), with AGIBOT leading at 28.8% share. Service deployments at Chimelong theme parks are projected to scale toward ~1,000 units by year-end, while G-series units handle loading/unloading and assembly at Longcheer and Joyson.",
+    "metrics": [
+      "28.8% global Q3 shipment share (#1)",
+      "~1,000 units projected at Chimelong",
+      "Longcheer & Joyson line tending"
+    ]
+  },
+  "schaeffler-humanoid-german-plants-2026": {
+    "title": "Schaeffler Begins Phase-1 Humanoid Factory Deployment Across Two German Auto Parts Plants in Dec 2026",
+    "summary": "Auto-parts giant Schaeffler is running Phase 1 (Dec 2026–Jun 2027) of a multi-year RaaS agreement with Humanoid at its Herzogenaurach and Schweinfurt factories for live-line box handling and validation, backed by a long-term roadmap toward thousands of bots and millions of supplied actuators.",
+    "metrics": [
+      "Phase 1 live Dec 2026–Jun 2027",
+      "RaaS deployment model",
+      "Multi-year roadmap to thousands of units"
+    ]
+  },
   "dobot-atom-shenzhen-cinema": {
     "title": "DOBOT Humanoid Operates 14 Hours Daily Selling 1,000+ Popcorn Cups at Shenzhen K11 Cinema",
     "summary": "Reported by People's Daily, DOBOT's humanoid robot works 14-hour daily shifts as a popcorn attendant at a Shenzhen K11 shopping mall cinema, selling over 1,000 cups per day in continuous commercial retail operation.",
