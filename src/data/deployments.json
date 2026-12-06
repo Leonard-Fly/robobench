@@ -1,5 +1,47 @@
 [
   {
+    "id": "agility-digit-usaf-aircraft-inspection-2026",
+    "title": "Agility Digit 接入美国空军 Robins 基地无人机/机器狗巡检车队，缩短飞机检修耗时至多 50%",
+    "summary": "Asylon Robotics 获美国空军数百万美元 18 个月合同，在佐治亚州 Warner Robins 航空后勤中心将 Agility Digit 人形机器人接入 DroneIQ 指挥平台，与空中无人机及地面四足机器狗协同执行飞机检修，目标是让一名操作员监管 5 台以上异构机器人并将数天的检修压缩至数小时。",
+    "client": "U.S. Air Force (Warner Robins Air Logistics Complex)",
+    "clientZh": "美国空军 Warner Robins 航空后勤中心（经 Asylon Robotics）",
+    "robotName": "Agility Digit + Asylon DroneIQ",
+    "relatedRobotId": "agility-digit",
+    "country": "美国",
+    "sector": "inspection",
+    "stage": "pilot",
+    "date": "2026-12",
+    "metrics": [
+      "18 个月数百万美元空军合同",
+      "无人机+机器狗+人形异构协同",
+      "任务耗时预计缩短至多 50%"
+    ],
+    "sourceName": "The Defense Post",
+    "sourceUrl": "https://thedefensepost.com/2026/12/04/us-agility-humanoid-aircraft-inspections/",
+    "dataUpdated": "2026-12-06"
+  },
+  {
+    "id": "agility-digit-gxo-100k-totes-agco-expansion",
+    "title": "Agility Digit 在 GXO 仓库累计搬运超 10 万个料箱并新增两座美仓，Digit 5 斩获超 3 亿美元订单",
+    "summary": "基于在佐治亚州 GXO 物流仓累计搬运超 100,000 个料箱的商业运行实绩，Agility Robotics 宣布与 GXO 扩大合作增配两座美国物流基地（2027 年初上线），并与农机巨头 AGCO 签约试点、同时锁定超 3 亿美元 Digit 5 多年期意向订单。",
+    "client": "GXO Logistics & AGCO",
+    "clientZh": "GXO 物流（新增 2 座美仓）& AGCO",
+    "robotName": "Agility Digit / Digit 5",
+    "relatedRobotId": "agility-digit",
+    "country": "美国",
+    "sector": "logistics",
+    "stage": "commercial",
+    "date": "2026-11",
+    "metrics": [
+      "GXO 单仓累计搬运 100,000+ 料箱",
+      "扩至 3 座 GXO 美国仓 & AGCO 试点",
+      "Digit 5 获 $300M+ 多年期意向订单"
+    ],
+    "sourceName": "Metrology News",
+    "sourceUrl": "https://metrology.news/humanoid-robotics-sector-gains-momentum-as-agile-robots-raises-500m-and-agility-goes-public/",
+    "dataUpdated": "2026-12-06"
+  },
+  {
     "id": "agibot-chimelong-longcheer-scale-2026",
     "title": "智元机器人 2026 Q3 出货占全球 28.8% 居首，长隆乐园年底向千台级导览服务放量",
     "summary": "Counterpoint Research 2026 年 12 月 3 日报告显示，2026 Q3 全球人形机器人出货超 1.6 万台（全年累计超 3.8 万台），智元机器人以 28.8% 市场份额居全球第一；其服务导览机器人正加速进驻广州长隆主题乐园（预计年底扩展至约 1,000 台），同时 G 系列已在龙旗科技与均胜电子工业产线开展上下料与装配作业。",

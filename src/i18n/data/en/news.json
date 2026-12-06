@@ -1,4 +1,54 @@
 {
+  "qualcomm-japan-robotics-hub-nvidia-gr00t2-safety-2026-12-05": {
+    "title": "Qualcomm Plans Japan Robotics R&D Hub as NVIDIA Advances GR00T 2 & IGX Thor Safety Certification",
+    "summary": "Per Dec 5 Physical AI dispatches, Qualcomm is establishing a robotics development hub in Japan to tap factory-floor expertise, while NVIDIA advances safety certification for GR00T 2 and IGX Thor and AMD prepares its open Kria AI Robotics Developer Platform.",
+    "tags": [
+      "Qualcomm Japan",
+      "NVIDIA IGX Thor",
+      "GR00T 2",
+      "Robotics Compute"
+    ]
+  },
+  "asylon-agility-digit-usaf-aircraft-inspection-2026-12-04": {
+    "title": "U.S. Air Force Adds Agility's Digit Humanoid to Aircraft Inspections via Asylon Robotics",
+    "summary": "Reported Dec 4, Asylon Robotics won a multi-million-dollar, 18-month U.S. Air Force contract at Robins Air Force Base in Georgia to integrate Agility Robotics' Digit humanoid into its DroneIQ fleet platform alongside drones and quadrupeds, targeting up to 50% faster aircraft inspections.",
+    "tags": [
+      "Agility Digit",
+      "U.S. Air Force",
+      "Heterogeneous Fleet",
+      "Inspection"
+    ]
+  },
+  "counterpoint-q3-2026-humanoid-shipments-16k-2026-12-04": {
+    "title": "Global Humanoid Shipments Top 16,000 in Q3 2026 (38,000+ YTD), Led by AGIBOT at 28.8%",
+    "summary": "Counterpoint Research reported Dec 4 that Q3 2026 global humanoid shipments topped 16,000 units (>38,000 YTD). Top 5 vendors—AGIBOT (28.8%), Unitree (26.1%), UBTECH (19.8%), Booster (5.3%), and Galbot (5.0%)—held 85% combined share as commercial service deployments surged.",
+    "tags": [
+      "Q3 Shipments",
+      "28.8% Share",
+      "AGIBOT",
+      "Counterpoint"
+    ]
+  },
+  "lexiang-tech-pre-a-plus-embodied-ai-2026-12-04": {
+    "title": "Lexiang Technology Raises Hundreds of Millions of Yuan in Pre-A+ for Compact Humanoid Rollouts",
+    "summary": "Reported Dec 4, embodied AI firm Lexiang Technology closed a Pre-A+ round of hundreds of millions of yuan to scale delivery capacity of its compact humanoid robots, strengthen core model/hardware R&D, and expand real-world home and enterprise deployments.",
+    "tags": [
+      "Pre-A+ Funding",
+      "Compact Humanoid",
+      "Physical AI",
+      "Lexiang Tech"
+    ]
+  },
+  "beijing-embodied-ai-data-action-plan-2026-12-02": {
+    "title": "Beijing Issues 2026–2028 Industrial Data Action Plan to Build National Humanoid Training Ground",
+    "summary": "Released Dec 2, Beijing's 2026–2028 High-Precision Industrial Data Action Plan accelerates embodied AI commercialization by building a national humanoid robot data training ground, an open-source embodied data platform, and motion/tactile/manipulation datasets.",
+    "tags": [
+      "Beijing Policy",
+      "Training Ground",
+      "Open Embodied Data",
+      "Action Plan"
+    ]
+  },
   "volvo-hexagon-aeon-ghent-pilot-2026-11-27": {
     "title": "Volvo Trains Hexagon's AEON Humanoids at Ghent Plant Ahead of H1 2027 Factory Pilot",
     "summary": "Reported Nov 27, Volvo Cars is training Hexagon's 60 kg, 10 kg-payload wheeled AEON humanoids via imitation learning at its Ghent, Belgium plant to place components into high-precision fixtures, targeting an H1 2027 factory pilot and mid-2027 production use.",

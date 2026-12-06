@@ -1,4 +1,22 @@
 {
+  "agility-digit-usaf-aircraft-inspection-2026": {
+    "title": "Agility Digit Joins U.S. Air Force Aircraft Inspection Fleet Alongside Drones and Quadrupeds",
+    "summary": "Under a multi-million-dollar, 18-month contract at Warner Robins Air Logistics Complex in Georgia, Asylon Robotics is integrating Agility Digit into its DroneIQ command platform alongside aerial drones and quadrupeds to cut aircraft inspection times by up to 50%.",
+    "metrics": [
+      "18-month multi-million USAF contract",
+      "Drone + quadruped + humanoid fleet",
+      "Up to 50% faster inspections"
+    ]
+  },
+  "agility-digit-gxo-100k-totes-agco-expansion": {
+    "title": "Agility Digit Passes 100,000 Totes Moved at GXO, Expands to 2 More U.S. Sites With $300M+ Digit 5 Pipeline",
+    "summary": "Building on 100,000+ totes moved at GXO's Georgia warehouse, Agility Robotics is expanding to two more U.S. GXO facilities in early 2027, signed an AGCO manufacturing pilot, and secured $300M+ in committed multi-year Digit 5 orders.",
+    "metrics": [
+      "100,000+ totes moved at GXO",
+      "+2 U.S. GXO facilities & AGCO pilot",
+      "$300M+ committed Digit 5 orders"
+    ]
+  },
   "agibot-chimelong-longcheer-scale-2026": {
     "title": "AGIBOT Leads Q3 2026 Global Humanoid Shipments (28.8%), Scaling Toward ~1,000 Units at Chimelong",
     "summary": "Per Counterpoint Research (Dec 3, 2026), global humanoid shipments topped 16,000 units in Q3 2026 (>38,000 YTD), with AGIBOT leading at 28.8% share. Service deployments at Chimelong theme parks are projected to scale toward ~1,000 units by year-end, while G-series units handle loading/unloading and assembly at Longcheer and Joyson.",
