@@ -1025,5 +1025,57 @@
       "Efficient single-stage WAM deployment"
     ],
     "description": "MobileWAM (~6.5B, Tsinghua AIR et al.) adapts video-generation World Action Models to whole-body mobile manipulation via a 3-expert Mobile MoE and zero-inference-cost Chain-of-Foresight, reaching 73.0% on ManiSkill-HAB and beating π0.5 on a real ARX Lift2."
+  },
+  "wall-oss-1-0": {
+    "orgZh": "X Square Robot",
+    "country": "China",
+    "license": "Open Weights (Lite) + WALL-API-1.0 / XR Harness",
+    "specs": {
+      "architecture": "Native unified multimodal pretraining on Qwen3.5 + semantic action tokenizer + flow-matching Action Expert (Lite 4B / Nano 2B)",
+      "backbone": "Qwen3.5 (natively co-trained on text, vision-language, and physical action)",
+      "action_head": "Flow-matching continuous Action Expert with understanding, evaluation & error recovery",
+      "training_data": "Large-scale cross-task real-robot action, vision-language, and text corpora",
+      "embodiments": "Bimanual tabletop arms (ARX X5), wheeled dual-arm humanoids & logistics lines",
+      "cross_embodiment": "Zero-shot transfer across objects, tools, and production lines with XR Harness & WALL-API-1.0",
+      "benchmark_note": "55.1% zero-shot success on 312 real-robot tasks; 67.55/100 on X2Real (+65% over baselines); #1 on RoboDojo (no-agent)",
+      "deploy_note": "Deployed at a leading logistics hub for parcel flipping & barcode alignment with ~10h fine-tuning"
+    },
+    "highlights": [
+      "Native VLA pretraining from Qwen3.5 unifying language, vision, and action under one framework",
+      "55.1% zero-shot success across 312 real-robot tasks and 67.55/100 on X2Real (r=0.84 sim-real correlation)",
+      "Ships in 4B Lite & 2B Nano variants alongside the XR Harness agentic framework and WALL-API-1.0"
+    ],
+    "applications": [
+      "Zero-shot object manipulation and tool use",
+      "Parcel flipping, barcode alignment & fault recovery in logistics",
+      "Long-horizon bimanual planning via XR Harness"
+    ],
+    "description": "WALL-OSS-1.0 (X Square Robot, Nov 2026) is a natively-pretrained VLA foundation model (4B Lite / 2B Nano) achieving 55.1% zero-shot success across 312 real-robot tasks and live deployment in parcel sorting."
+  },
+  "wovr": {
+    "orgZh": "RLinf / Tsinghua & Collaborators",
+    "country": "China",
+    "license": "Open Source (RLinf integrated)",
+    "specs": {
+      "architecture": "Controllable action-conditioned video world model + Keyframe-Initialized Rollouts (KIR) + world model-policy co-evolution",
+      "backbone": "Action-conditioned generative video world model simulator (Wan-based)",
+      "action_head": "Closed-loop RL post-training for VLA policies such as OpenVLA-OFT",
+      "training_data": "LIBERO benchmark trajectories and real-robot offline/online rollouts",
+      "embodiments": "Franka tabletop and multi-platform physical manipulators",
+      "cross_embodiment": "General world-model RL post-training framework eliminating massive physical robot rollouts",
+      "benchmark_note": "Boosts average LIBERO success from 39.95% to 69.2% (+29.3 pts) and real-robot success from 61.7% to 91.7% (+30.0 pts)",
+      "deploy_note": "Shortens rollout prefix depth via KIR to suppress long-horizon hallucinations and reward hacking"
+    },
+    "highlights": [
+      "Explicitly tames world-model hallucination and error accumulation during closed-loop RL post-training",
+      "Keyframe-Initialized Rollouts (KIR) & world model-policy co-evolution keep imagined dynamics aligned",
+      "Lifts LIBERO average success by +29.3 pts (to 69.2%) and physical robot success by +30.0 pts (to 91.7%)"
+    ],
+    "applications": [
+      "Safe, low-cost RL post-training for VLA policies inside world models",
+      "Closed-loop policy optimization without extensive physical trial-and-error",
+      "Long-horizon manipulation error recovery"
+    ],
+    "description": "WoVR (arXiv:2602.13977, Nov 2026 update) is a reliable world-model RL post-training framework for VLAs that raises average LIBERO success by +29.3 pts (to 69.2%) and real-robot success to 91.7%."
   }
 }

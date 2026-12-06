@@ -5886,5 +5886,175 @@
     "description": "XHAND 1 Pro 是星动纪元推出的高自由度旗舰灵巧手，重量仅 884g 并具备 21 个全反驱主动自由度、18 处多维触觉/接近觉覆盖及 15N 指尖力，面向高精工业与具身智能科研场景。",
     "officialUrl": "https://aifitlab.com/products/robotera-xhand-1-pro",
     "dataUpdated": "2026-11"
+  },
+  {
+    "id": "dexmate-vega-1-pro",
+    "name": "Dexmate Vega 1 Pro",
+    "nameZh": "Dexmate Vega 1 Pro（轮式双臂通用人形机器人）",
+    "manufacturer": "Dexmate",
+    "manufacturerZh": "Dexmate",
+    "country": "美国",
+    "category": "wheeled",
+    "releaseYear": 2026,
+    "status": "available",
+    "price": {
+      "cny": null,
+      "usd": 75000,
+      "note": "官网商店 2026 年 11 月促销价 $75,000（不含末端夹爪，下单约 4 周交付）"
+    },
+    "specs": {
+      "height_cm": 220,
+      "weight_kg": 135,
+      "dof_total": 23,
+      "payload_kg": 10,
+      "speed_ms": null,
+      "battery_hours": 20.0,
+      "compute": "板载控制与 API 接口（支持 Python / C++ / Rust 及 SimReady USD/URDF）",
+      "sensors": "3-DoF 头部立体 RGB + 底盘前后 LiDAR + 4 路环视 RGB（可选臂端六维力/力矩传感器）",
+      "actuators": "23 DoF（双臂 7×2 + 躯干 3 + 头部 3 + 全向底盘 3），每臂任意姿态负载 5 kg",
+      "dexterous_hand": "支持选配 DexGripper S/D 或第三方末端夹爪/灵巧手"
+    },
+    "purchaseChannels": [
+      {
+        "type": "official",
+        "name": "Dexmate 官方商城",
+        "url": "https://dexmate.com/",
+        "regions": [
+          "us",
+          "global"
+        ]
+      }
+    ],
+    "highlights": [
+      "少有的公开明码标价美系商用轮式人形：2026 年 11 月官降约 17% 至 $75,000（4 周交付）",
+      "单次充电续航高达 20 小时，躯干可折叠至 0.66×0.56×0.66 m 通过标准门框，举臂可达 2.50 m",
+      "23 个自由度（双 7-DoF 臂各负载 5 kg），原生支持 VR 与外骨骼遥操作及车队管理"
+    ],
+    "applications": [
+      "仓储物流与商超货架高空取放",
+      "工厂长续航双臂协同作业与科研数采",
+      "远程遥操作与 SimReady 仿真验证"
+    ],
+    "description": "Dexmate Vega 1 Pro 是美国 Dexmate 推出的 23 自由度轮式双臂通用人形机器人（135 kg、20 小时超长续航、举臂 2.5 m、单臂 5 kg 全姿态负载），官网明码标价 $75,000 并支持约 4 周交付。",
+    "officialUrl": "https://physicalailab.io/en/dexmate-vega-1-pro-price-specs-wheeled-humanoid/",
+    "dataUpdated": "2026-12"
+  },
+  {
+    "id": "unitree-dex5-s",
+    "name": "Unitree Dex5-S / Pro",
+    "nameZh": "宇树 Dex5-S / Pro（1:1 人手尺寸 22 自由度灵巧手）",
+    "manufacturer": "Unitree Robotics",
+    "manufacturerZh": "宇树科技",
+    "country": "中国",
+    "category": "hand",
+    "releaseYear": 2026,
+    "status": "available",
+    "price": {
+      "cny": 39900,
+      "usd": 6350,
+      "note": "官方商城 Dex5-S 定价 ¥39,900 起（海外 $6,350 起），Pro 版需咨询销售"
+    },
+    "specs": {
+      "dof_total": 22,
+      "doa": 22,
+      "fingers": 5,
+      "weight_g": 620,
+      "payload_kg": 2.0,
+      "fingertip_force_n": null,
+      "grip_force_n": null,
+      "speed_note": "1000 Hz（T1s 以太网/USB）/ 50 Hz（高速 RS-485），6 Mbps 波特率",
+      "drive_type": "22 个关节全部电机直驱可反驱（拇指 5、食/中/无名指各 4、小指 5 含侧摆）+ 全关节极端冲击保护",
+      "tactile": "标准版无触觉；Dex5-S Pro 集成触觉传感与双编码器（位置/速度/力矩/温度/电压/电流反馈）",
+      "tactile_points": null,
+      "interface": "1000BASE-T1 以太网×2 / 高速 RS-485×1 / USB×1，XT30 15V–65V 宽压（峰值 200W）",
+      "sdk": "支持关节模式/位置/速度/力矩/刚度与阻尼系数控制，支持掌心相机以太网直连"
+    },
+    "purchaseChannels": [
+      {
+        "type": "official",
+        "name": "宇树科技官方商城",
+        "url": "https://shop.unitree.com/",
+        "regions": [
+          "cn",
+          "global"
+        ]
+      },
+      {
+        "type": "distributor",
+        "name": "AIFITLAB 规格与渠道页",
+        "url": "https://aifitlab.com/products/unitree-dex5-s-dexterous-hand",
+        "regions": [
+          "global"
+        ]
+      }
+    ],
+    "highlights": [
+      "1:1 真实人手尺寸（102×187×26 mm）与 620 g 超轻铝合金机身，可直接操作标准人类工具",
+      "22 个主动自由度全直驱可反驱（小指新增滚转自由度），全关节配备极端冲击齿轮保护",
+      "单手峰值负载 2 kg、持续工作负载 1 kg 避免过温报警，支持 1000 Hz 千兆车载以太网与掌心相机直连"
+    ],
+    "applications": [
+      "人形机器人 1:1 人手精细工具操作与灵巧抓取",
+      "触觉-运动联合策略研究（Dex5-S Pro）",
+      "高性价比高自由度灵巧手遥操作与科研平台"
+    ],
+    "description": "Dex5-S / Pro 是宇树科技推出的 1:1 人手尺寸 22 主动自由度五指灵巧手（仅重 620 g，峰值负载 2 kg / 持续 1 kg），全关节直驱反驱并配备冲击保护，官网定价 ¥39,900（$6,350）起。",
+    "officialUrl": "https://robohub.app/news/unitree-dex5-s-dexterous-hand-price",
+    "dataUpdated": "2026-12"
+  },
+  {
+    "id": "topband-th21",
+    "name": "Topband TH21 (TH Series)",
+    "nameZh": "拓邦 TH21（21 自由度全直驱摆线灵巧手）",
+    "manufacturer": "Topband Motor (002139.SZ)",
+    "manufacturerZh": "拓邦电机（拓邦股份）",
+    "country": "中国",
+    "category": "hand",
+    "releaseYear": 2026,
+    "status": "available",
+    "price": {
+      "cny": null,
+      "usd": null,
+      "note": "高交会新品，按企业级批量采购报价（同系列含 TH09 / TH14 / TH21）"
+    },
+    "specs": {
+      "dof_total": 21,
+      "doa": 21,
+      "fingers": 5,
+      "weight_g": null,
+      "payload_kg": null,
+      "fingertip_force_n": null,
+      "grip_force_n": null,
+      "speed_note": "自研 8–20 mm 微型空心杯电机驱动，支持高响应精密关节控制",
+      "drive_type": "TH21 采用全直驱架构 + 摆线减速传动（TH09/TH14 采用连杆驱动）",
+      "tactile": "支持关节位置、关节转矩、指尖触觉及拖动示教四种控制模式",
+      "tactile_points": null,
+      "interface": "CAN / RS-485 / EtherCAT 工业总线接口",
+      "sdk": "提供 ROS / Python / C++ SDK 与运动学/动力学算法库，兼容 MuJoCo、Isaac Sim 与 Manus 遥操"
+    },
+    "purchaseChannels": [
+      {
+        "type": "inquiry",
+        "name": "拓邦股份官网",
+        "url": "https://www.topband.com/",
+        "regions": [
+          "cn",
+          "global"
+        ]
+      }
+    ],
+    "highlights": [
+      "2026 年 11 月 27 日第二十八届高交会发布，实现从 8–20 mm 微型空心杯电机自研到整手集成的垂直闭环",
+      "覆盖 TH09（9 DoF）、TH14（14 DoF）与 TH21（21 DoF 全直驱摆线减速）完整产品矩阵",
+      "原生支持位置/转矩/指尖触觉/拖动示教四种模式，兼容 MuJoCo、Isaac Sim 与 Manus 遥操作"
+    ],
+    "applications": [
+      "产线上下料、精密装配与非标准件抓取",
+      "工业电子制造与自动化分拣",
+      "仿生灵巧手仿真与遥操作验证"
+    ],
+    "description": "拓邦 TH21 是拓邦股份旗下拓邦电机于 2026 年 11 月高交会发布的旗舰 21 自由度灵巧手，依托自研微型空心杯电机与全直驱摆线减速架构，面向工业产线复杂操作与具身智能系统集成。",
+    "officialUrl": "https://finance.ifeng.com/c/8yOedhd4Y2q",
+    "dataUpdated": "2026-12"
   }
 ]

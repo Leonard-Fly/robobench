@@ -918,5 +918,41 @@
     "paperUrl": "https://arxiv.org/abs/2310.17596",
     "datasetUrl": "https://arxiv.org/abs/2310.17596",
     "dataUpdated": "2026-11"
+  },
+  {
+    "id": "lingyu-real-world-robotics",
+    "name": "LingYu Real-World Robotics Dataset",
+    "nameZh": "LingYu 第一视角双臂真机数据集",
+    "org": "LingYu Robotics",
+    "orgZh": "灵御智能",
+    "country": "中国",
+    "releaseDate": "2026-11",
+    "openSource": true,
+    "license": "CC BY-NC-SA 4.0（零售场景子集支持申请制获取）",
+    "specs": {
+      "trajectories_k": 13.26,
+      "hours": 139.4,
+      "tasks_count": "15 类桌面操作任务共 22 个独立子集（柔性物、精细操作、分拣、堆叠等）",
+      "storage_tb": 9.16,
+      "embodiments": "LingYu TA2 轮式双臂机器人（两条 7-DoF 机械臂 + 平行夹爪）",
+      "modalities": "3 路双目 RGB（头部 3840×1920 + 左右腕 2560×800）+ 62 维本体状态 + 62 维动作指令（45 Hz 同步）",
+      "annotations": "按子集任务分类组织并校验全量成功示范轨迹（含 39,789 个 MP4 与 13,263 个 Parquet）",
+      "collection_method": "VR 严格第一视角真机遥操作（消除操作员与机器人视野信息差）",
+      "data_format": "LeRobot Dataset v2.1（Parquet + MP4/HEVC）"
+    },
+    "highlights": [
+      "2026 年 11 月开源 139.4 小时、13,263 条双臂真机示范（约 9.16 TB），同步上架 Hugging Face 与 ModelScope",
+      "坚持“严格第一视角 VR 遥操”，确保操作员仅观测机器人机载画面，彻底消除视角与遮挡信息差",
+      "45 Hz 全流时钟同步记录 3 路高分双目 RGB 及 62 维状态/动作，另提供真实营业超市数据申请"
+    ],
+    "applications": [
+      "双臂桌面 VLA 策略微调与评估",
+      "柔性物体折叠与精细操作学习",
+      "第一视角真机遥操作观测对齐研究"
+    ],
+    "description": "LingYu Real-World Robotics Dataset 是灵御智能于 2026 年 11 月开源的 139.4 小时（13,263 条轨迹、9.16 TB）第一视角双臂真机遥操数据集，采用 LeRobot v2.1 格式并严格对齐机器人部署观测空间。",
+    "paperUrl": "https://huggingface.co/blog/LingYu-Robotics/lingyu-real-world-robotics-dataset-bimanual-first",
+    "datasetUrl": "https://huggingface.co/datasets/LingYu-Robotics/lingyu-realworld-robotics-dataset",
+    "dataUpdated": "2026-12"
   }
 ]

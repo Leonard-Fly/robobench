@@ -328,5 +328,89 @@
       "target_embodiment": "PaXini DexH13 hand, TORA-ONE and tactile dexterous hands",
       "output_data": "0.005N-grade 6D force/slip/texture tactile streams + finger joint trajectories"
     }
+  },
+  "morphi-sense-kit": {
+    "description": "MORPHI Sense Kit (Moqi, Nov 2026) is an integrated robot-free data collection system pairing the 330° 5-camera Vision Sense head rig, 400 g Grip Sense parallel visuotactile grippers (0.01 N resolution, <0.1 ms sync, 256 GB UFS), and the MORPHI One / Data Line platforms.",
+    "highlights": [
+      "Unveiled Nov 26, 2026 at CHTF: unifies Ego + UMI hardware, fleet operations (MORPHI One) & QC/labeling (Data Line)",
+      "<0.1 ms sync between head rig and grippers; 256 GB UFS internal storage removes SD-card drop-frame risks",
+      "400 g Grip Sense runs 6 hours with 4-bar parallel grip and 0.01 N M-ViFT visuotactile force sensing"
+    ],
+    "applications": [
+      "Turning live hospitality, home & factory workflows directly into training data",
+      "Multi-site robot-free collection fleets with automated QC acceptance",
+      "Force-sensitive VLA training for fragile/deformable items"
+    ],
+    "specs": {
+      "device_type": "Robot-free Ego head rig (Vision Sense) + 4-bar visuotactile UMI (Grip Sense)",
+      "tracking_method": "5-camera HDR vision + IR dual tracking (mm-level), 330° FOV, <0.1 ms sync",
+      "sensors": "5x HDR head cameras + M-ViFT thumb visuotactile & index 1D force (0.01 N res)",
+      "robot_free": "Yes, hot-swap magnetic battery head rig & 6h gripper",
+      "target_embodiment": "4-bar parallel-jaw grippers (eliminating scissor-grip orientation drift)",
+      "output_data": "<0.1 ms synced multi-view HDR video + mm trajectories + 0.01 N force (256 GB UFS)"
+    }
+  },
+  "genrobot-das-2-0": {
+    "description": "GenRobot DAS 2.0 (CoRL 2026) pairs the 340° dual-5MP DAS Ego 2.0 head rig (4 mm fingertip tracking, hot-swap 2.5–3h batteries) with the 21-DoF lateral-exoskeleton DAS Dex 2.0 tactile glove (980 tactile taxels per hand, 0.1 N sensitivity) at 1 ms synchronization.",
+    "highlights": [
+      "Showcased at CoRL 2026: combines Ego broad coverage, wrist detail, and native tactile/joint supervision",
+      "Ego 2.0 upgrades to 2x 5MP + 4x 2MP cameras (340° FOV, 4 mm fingertip accuracy) with hot-swap batteries",
+      "Dex 2.0 moves linkage laterally off the palm, packing 16 tactile modules (980 taxels, 0.1 N) across 21 DoF"
+    ],
+    "applications": [
+      "100k–1M+ hour commercial physical AI data factories",
+      "Occlusion-robust in-hand manipulation with native tactile labels",
+      "Whole-body mobile manipulation & visuotactile distillation"
+    ],
+    "specs": {
+      "device_type": "Multimodal Ego 2.0 head rig + lateral 21-DoF Dex 2.0 tactile exoskeleton",
+      "tracking_method": "340° multi-cam SLAM (4 mm fingertip) + micro-magnetic encoders (1 ms sync)",
+      "sensors": "2x 5MP + 4x 2MP cameras; 16x semi-flex piezoresistive pads (980 taxels/hand, 0.1 N)",
+      "robot_free": "Yes, supports Ego, Ego+Wrist, and Ego+Dex human capture & teleop",
+      "target_embodiment": "21-DoF dexterous hands & whole-body mobile humanoids",
+      "output_data": "1 ms synced 5MP Ego + 21-DoF hand kinematics + 980-taxel contact maps + whole-body pose"
+    }
+  },
+  "exoperation": {
+    "description": "EXOperation (Origami Robotics, Dec 2026, arXiv:2612.02910) is a wearable 3D-printed 11-DoF motorized dexterous hand (<$1,300 BoM, ~800 g) mounted on a gravity-compensated arm. Operators guide the robot directly from within, achieving 94.7% POMDAR success vs. 10.0% for teleoperation.",
+    "highlights": [
+      "Closes the embodiment gap completely: the demonstration interface and execution hand are the same hardware",
+      "<$1,300 BoM 3D-printed 11-DoF hand (~800 g) with compliant TPU fingertips preserving direct haptic feedback",
+      "94.7% POMDAR trial success (vs. 10.0% teleop) and 62% faster completion; 70–80% policy success from <100 demos"
+    ],
+    "applications": [
+      "Contact-rich, tool-use & bimanual handoff dexterous data capture",
+      "Zero-retargeting open-loop replay & Diffusion Policy training",
+      "Low-cost physical teaching for multi-fingered robot hands"
+    ],
+    "specs": {
+      "device_type": "Wearable-and-executing 3D-printed 11-DoF hand on gravity-compensated arm",
+      "tracking_method": "Torque-off physical guidance; direct 100 Hz logging from robot arm & hand encoders",
+      "sensors": "11x Dynamixel XC330 12-bit encoders + ZED stereo + wrist fisheye (25/30 Hz) + pedals",
+      "robot_free": "No, operator wears the execution hand mounted on Flexiv Rizon 4/4R arms",
+      "target_embodiment": "Same 11-DoF EXOperation hand (zero kinematic, contact, vision, or sensor gap)",
+      "output_data": "100 Hz 18-DoF (7 arm + 11 hand) actuator trajectories + unmasked wrist/front RGB"
+    }
+  },
+  "umi-live": {
+    "description": "UMI-Live (Oct 2026, arXiv:2610.39385) is a full-stack open-source bimanual UMI system integrating camera and LiDAR-inertial sensing, onboard compute, and asynchronous parallel SLAM to publish training-ready datasets in the wild without external tracking.",
+    "highlights": [
+      "Integrates camera, LiDAR-inertial sensing, onboard compute & power for calibration-free in-the-wild capture",
+      "Asynchronous parallel SLAM pipeline publishes training-ready datasets live alongside dual-YAM teleop code",
+      "Fine-tuning π0.5 and MolmoAct2 hits 10/10 & 8/10 bimanual pick-place success; ships with 40h open data"
+    ],
+    "applications": [
+      "Calibration-free in-the-wild bimanual data collection",
+      "Live SLAM-to-dataset training pipelines",
+      "Rapid π0.5 / MolmoAct2 VLA fine-tuning"
+    ],
+    "specs": {
+      "device_type": "Full-stack open-source LiDAR-inertial bimanual handheld UMI",
+      "tracking_method": "Onboard camera + LiDAR-inertial fusion with asynchronous parallel SLAM",
+      "sensors": "Cameras + LiDAR-inertial unit + onboard compute & battery",
+      "robot_free": "Yes, in-the-wild capture without external tracking or room calibration",
+      "target_embodiment": "Dual-YAM teleoperation & bimanual parallel-jaw platforms",
+      "output_data": "Training-ready SLAM bimanual trajectories + vision (40h open dataset included)"
+    }
   }
 }

@@ -2131,5 +2131,76 @@
       "Teleoperation data collection & tactile RL research"
     ],
     "description": "ROBOTERA XHAND 1 Pro is a flagship 21-active-DoF fully backdrivable dexterous hand weighing 884 g with 15 N fingertip force, 18 multi-dimensional tactile/proximity zones, and EtherCAT/CAN FD support."
+  },
+  "dexmate-vega-1-pro": {
+    "nameZh": "Dexmate Vega 1 Pro",
+    "manufacturerZh": "Dexmate",
+    "country": "USA",
+    "priceNote": "$75,000 (Nov 2026 promotional robot-only price; ~4 weeks lead time; grippers extra)",
+    "specs": {
+      "compute": "Onboard compute with Python / C++ / Rust APIs & SimReady URDF/USD",
+      "sensors": "3-DoF stereo RGB head + front/rear base LiDAR + 4 RGB base cameras (optional F/T)",
+      "actuators": "23 DoF (2x7-DoF arms, 3-DoF torso, 3-DoF head, 3-DoF omni base); 5 kg/arm",
+      "dexterous_hand": "Compatible with DexGripper S/D or third-party grippers (sold separately)"
+    },
+    "highlights": [
+      "One of the few U.S.-built wheeled humanoids with a transparent online price ($75,000, ~4-week lead)",
+      "20-hour battery runtime, folds to 0.66×0.56×0.66 m to fit standard doorways, reaches 2.50 m",
+      "23 DoF with 5 kg per arm in any pose; native VR & exoskeleton teleoperation and fleet management"
+    ],
+    "applications": [
+      "Warehouse & retail high-shelf picking",
+      "Long-shift dual-arm factory & lab data collection",
+      "Teleoperation & SimReady workflow verification"
+    ],
+    "description": "Dexmate Vega 1 Pro is a 23-DoF wheeled dual-arm humanoid (135 kg, 20-hour battery runtime, 2.5 m reach, 5 kg per arm) priced at $75,000 with a 4-week lead time."
+  },
+  "unitree-dex5-s": {
+    "nameZh": "Unitree Dex5-S / Pro",
+    "manufacturerZh": "Unitree Robotics",
+    "country": "China",
+    "priceNote": "From $6,350 USD / RMB 39,900 on Unitree Store (Pro tactile version via sales)",
+    "specs": {
+      "speed_note": "1000 Hz (T1s Ethernet/USB) / 50 Hz (high-speed RS-485) at 6 Mbps",
+      "drive_type": "22 backdrivable direct-drive motors (5 thumb, 4 index/mid/ring, 5 pinky w/ roll) + impact protection",
+      "tactile": "Standard: dual encoders; Dex5-S Pro adds tactile sensing + palm camera Ethernet link",
+      "interface": "2x 1000BASE-T1 Ethernet / 1x RS-485 / 1x USB, XT30 15V–65V (200W peak)",
+      "sdk": "Joint mode/pos/vel/torque/stiffness/damping control with direct palm camera Ethernet link"
+    },
+    "highlights": [
+      "True 1:1 human-hand scale (102×187×26 mm) in a 620 g aluminum alloy body for real human tools",
+      "22 backdrivable active DoF (including new pinky roll joint) with extreme impact gear protection on all joints",
+      "2 kg peak / 1 kg continuous single-hand payload with 1 kHz Gigabit Ethernet and palm-camera port"
+    ],
+    "applications": [
+      "1:1 human-scale tool use and dexterous manipulation",
+      "Visuotactile manipulation research (Dex5-S Pro)",
+      "Accessible high-DoF teleoperation & humanoid end-effector"
+    ],
+    "description": "Unitree Dex5-S / Pro is a 1:1 human-hand-sized 22-active-DoF dexterous hand weighing 620 g (2 kg peak / 1 kg continuous payload) with full-joint impact protection and 1 kHz Ethernet, starting at $6,350."
+  },
+  "topband-th21": {
+    "nameZh": "Topband TH21 (TH Series)",
+    "manufacturerZh": "Topband Motor",
+    "country": "China",
+    "priceNote": "Enterprise quote (TH09 / TH14 / TH21 lineup unveiled Nov 27, 2026)",
+    "specs": {
+      "speed_note": "In-house 8–20 mm coreless micro-motors for fast, precise finger actuation",
+      "drive_type": "TH21 uses direct-drive + cycloidal reduction (TH09/TH14 use linkage drive)",
+      "tactile": "Supports joint position, torque, fingertip tactile, and kinesthetic teaching modes",
+      "interface": "CAN / RS-485 / EtherCAT industrial buses",
+      "sdk": "ROS / Python / C++ SDKs with kinematics/dynamics libs; MuJoCo, Isaac Sim & Manus compatible"
+    },
+    "highlights": [
+      "Launched Nov 27, 2026 at CHTF; vertically integrated from in-house 8–20 mm coreless motors to full hand",
+      "Matrix spans TH09 (9 DoF), TH14 (14 DoF), and TH21 (21 active DoF direct-drive cycloidal)",
+      "Four control modes (position, torque, fingertip tactile, drag teaching) with Isaac Sim & Manus support"
+    ],
+    "applications": [
+      "Factory line tending, assembly & irregular part handling",
+      "3C electronics manufacturing & automated sorting",
+      "Sim-to-real dexterous manipulation & teleoperation"
+    ],
+    "description": "Topband TH21 is a 21-active-DoF flagship dexterous hand unveiled in Nov 2026, leveraging Topband's in-house 8–20 mm coreless micro-motors and direct-drive cycloidal gearing for industrial assembly."
   }
 }

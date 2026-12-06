@@ -559,5 +559,151 @@
     "description": "PXCapPro 是帕西尼感知于 2026 年推出的穿戴式高精度多维触觉数据采集手套，集成最小力识别达 0.005N 的第四代 6D 霍尔阵列触觉传感器，可在人类自然操作中同步记录高精度三维力与手指运动轨迹。",
     "codeUrl": "https://www.paxini.com/",
     "dataUpdated": "2026-11"
+  },
+  {
+    "id": "morphi-sense-kit",
+    "name": "MORPHI Sense Kit",
+    "nameZh": "墨奇智能 MORPHI Sense Kit（软硬一体无本体数采系统）",
+    "org": "Moqi / MORPHI",
+    "orgZh": "墨奇智能",
+    "country": "中国",
+    "deviceKind": "umi",
+    "releaseDate": "2026-11",
+    "openSource": false,
+    "license": "商业数采硬件与全链运营/数据处理平台",
+    "specs": {
+      "device_type": "无本体头戴（Vision Sense）+ 四连杆视触力夹爪（Grip Sense）+ 运营/处理平台",
+      "bom_cost_usd": null,
+      "weight_g": 400,
+      "dof": 1,
+      "tracking_method": "五路高清“视觉+红外”双定位毫米级轨迹重建，330° 视野与 <0.1 ms 多机同步",
+      "sensors": "5 路高清 HDR 头戴影像 + 拇指视触觉/食指一维力融合（M-ViFT，0.01 N 分辨率）",
+      "robot_free": "是，无本体直采真实作业（磁吸不停机换电，单夹爪续航 6 小时）",
+      "target_embodiment": "四连杆平行握取夹爪（消除传统剪刀式姿态偏移）",
+      "output_data": "0.1 ms 同步多视角高清视频 + 毫米级轨迹 + 0.01 N 视触力曲线（256 GB UFS 内置直存）"
+    },
+    "highlights": [
+      "2026 年 11 月 26 日深圳高交会首发：集采集硬件与 MORPHI One 运营、Data Line 质检平台于一体",
+      "Vision Sense 与双 Grip Sense 同步误差 <0.1 ms；取消外置 SD 卡，内置 256 GB UFS 防丢帧丢卡",
+      "夹爪仅重约 400 g 续航 6 小时，自研 M-ViFT 视触力融合算法实现 0.01 N 接触力分辨"
+    ],
+    "applications": [
+      "酒店客房、家庭与工业真实一线作业直接转训练数据",
+      "多站点千人级规模化无本体采集运营与自动验收",
+      "柔性/易碎物体接触力感知 VLA 训练"
+    ],
+    "description": "MORPHI Sense Kit 是墨奇智能于 2026 年 11 月发布的软硬一体无本体数采系统，由 330° 五路头环 Vision Sense 与 400 g 视触力夹爪 Grip Sense（<0.1 ms 同步、0.01 N 力分辨、256 GB UFS 直存）及数据质检交付平台组成。",
+    "codeUrl": "https://www.mittrchina.com/news/detail/17326",
+    "dataUpdated": "2026-12"
+  },
+  {
+    "id": "genrobot-das-2-0",
+    "name": "GenRobot DAS 2.0",
+    "nameZh": "简智机器人 DAS 2.0（Ego 2.0 + Dex 2.0 多模态采集套件）",
+    "org": "GenRobot",
+    "orgZh": "简智机器人",
+    "country": "中国",
+    "deviceKind": "egocentric",
+    "releaseDate": "2026-11",
+    "openSource": false,
+    "license": "商业数采硬件（开源配套 10Kh-RealOmin-OpenData / Gen-HumanEgo）",
+    "specs": {
+      "device_type": "头戴多视角（Ego 2.0）+ 侧置仿生触觉外骨骼手套（Dex 2.0）+ 腕部相机",
+      "bom_cost_usd": null,
+      "weight_g": null,
+      "dof": 21,
+      "tracking_method": "Ego 2.0 340° 视野头部 SLAM + 4 mm 指尖追踪 + Dex 2.0 微型磁编码器（1 ms 对齐）",
+      "sensors": "2×5MP 主相机 + 4×2MP 辅相机（340° FOV）；单手 16 块半柔性压阻触觉（980 单元，0.1 N 灵敏度）",
+      "robot_free": "是，支持纯 Ego、Ego+腕部相机、Ego+Dex 手套三种人类直采与遥操模式",
+      "target_embodiment": "21-DoF 高自由度灵巧手及全身移动操作人形机器人",
+      "output_data": "1 ms 同步 5MP 高清第一视角 + 21-DoF 关节构型 + 980 单元触觉压力分布 + 全身轨迹"
+    },
+    "highlights": [
+      "2026 年 11 月 CoRL 2026 正式亮相：首次在单套体系打通规模广覆盖、腕部细节与原生触觉监督",
+      "Ego 2.0 主相机升至双 5MP + 四 2MP（340° 水平视场、4 mm 指尖追踪），支持不断电磁吸换电（2.5–3 h/包）",
+      "Dex 2.0 采用侧置仿生外骨骼让出掌面/指腹空间，单手集成 16 块 980 单元触觉传感器（0.1 N 灵敏度）"
+    ],
+    "applications": [
+      "单季度十万至百万小时级商业物理 AI 数据生产",
+      "遮挡与精细掌内操作原生触觉监督学习",
+      "Ego+腕部视觉触觉蒸馏与全身移动操作采集"
+    ],
+    "description": "简智机器人 DAS 2.0 于 CoRL 2026 亮相，包含 340° 双 5MP 头戴 Ego 2.0 与 21-DoF、单手 980 触觉单元（0.1 N）的侧置外骨骼手套 Dex 2.0，实现 1 ms 级头手同步与全身多模态数据采集。",
+    "codeUrl": "https://sz.ifeng.com/c/8xrjfAVyHv1",
+    "dataUpdated": "2026-12"
+  },
+  {
+    "id": "exoperation",
+    "name": "EXOperation",
+    "nameZh": "EXOperation（可穿戴即执行 11 自由度零差距示教手）",
+    "org": "Origami Robotics",
+    "orgZh": "Origami Robotics",
+    "country": "美国",
+    "deviceKind": "teleop",
+    "releaseDate": "2026-12",
+    "openSource": true,
+    "license": "开源计划中（arXiv:2612.02910，将开放硬件/固件/代码）",
+    "specs": {
+      "device_type": "可穿戴即执行 3D 打印 11-DoF 电动灵巧手 + 重力补偿臂工作站",
+      "bom_cost_usd": 1300,
+      "weight_g": 800,
+      "dof": 11,
+      "tracking_method": "示教时舵机断力矩，由手与机械臂内置编码器直接在机器人关节空间 100 Hz 采样",
+      "sensors": "11× Dynamixel XC330 12-bit 编码器 + 腕部/外部 ZED 立体相机（25/30 Hz 同步）+ 脚踏板",
+      "robot_free": "否，操作员直接穿戴运行于重力补偿 Flexiv Rizon 4/4R 上的执行灵巧手",
+      "target_embodiment": "EXOperation 同体 11-DoF 灵巧手（完全零运动学/接触/视觉/传感差距）",
+      "output_data": "100 Hz 18-DoF（7 臂 + 11 手）原生关节轨迹 + 无须图像修补的腕部/前视 RGB"
+    },
+    "highlights": [
+      "2026 年 12 月 1 日提出：将示教设备与执行机器人合二为一，彻底消除人机重映射与视觉修补",
+      "单手全 3D 打印（PETG+TPU 柔性指尖）重约 800 g、硬件成本低于 $1,300，保留真实物理接触力反馈",
+      "Adapted POMDAR 基准成功率达 94.7%（遥操作仅 10.0%），单次耗时缩短 62%；<100 条示范策略达 70–80%"
+    ],
+    "applications": [
+      "高接触、工具使用与双臂接力灵巧手高质量数据采集",
+      "零重映射开环长程复现与扩散策略训练",
+      "低成本可穿戴灵巧手物理示教"
+    ],
+    "description": "EXOperation（arXiv:2612.02910，2026 年 12 月）是一款硬件成本低于 $1,300 的可穿戴 11-DoF 3D 打印电动灵巧手，操作员直接穿戴其手引导重力补偿臂完成零差距、带真实触觉反馈的示教，POMDAR 成功率达 94.7%。",
+    "paperUrl": "https://arxiv.org/abs/2612.02910",
+    "codeUrl": "https://arxiv.org/html/2612.02910",
+    "dataUpdated": "2026-12"
+  },
+  {
+    "id": "umi-live",
+    "name": "UMI-Live",
+    "nameZh": "UMI-Live（全栈开源 LiDAR-惯导双臂野外 UMI 系统）",
+    "org": "Stanford / Berkeley / Open-Source Contributors",
+    "orgZh": "UMI-Live 开源团队",
+    "country": "美国",
+    "deviceKind": "umi",
+    "releaseDate": "2026-10",
+    "openSource": true,
+    "license": "开源（全套硬件设计、软件、40h 数据与复现指南）",
+    "specs": {
+      "device_type": "全栈开源机载算力 LiDAR-惯导双臂手持 UMI 系统",
+      "bom_cost_usd": null,
+      "weight_g": null,
+      "dof": 1,
+      "tracking_method": "机载相机 + LiDAR-Inertial 融合 + 异步并行 SLAM 在线实时重建（无需外部定位）",
+      "sensors": "相机 + LiDAR-惯性传感模组 + 机载计算与供电模块",
+      "robot_free": "是，无本体且无需在采集现场布置外部标定或追踪设备",
+      "target_embodiment": "双臂 YAM 遥操作及通用双臂平行夹爪平台",
+      "output_data": "异步并行 SLAM 实时生成的即训级双臂示范数据集（已开源 3 任务 40 小时数据）"
+    },
+    "highlights": [
+      "arXiv:2610.39385：将相机、LiDAR-惯导、机载算力与供电全集成，野外采集免外部追踪与现场标定",
+      "内置异步并行 SLAM 流水线直接输出即训数据集，并配套双 YAM 遥操作与 VLA 训练推理代码",
+      "实测微调 π0.5 与 MolmoAct2 在双臂抓放任务分别取得 10/10 与 8/10 成功率，随附 40 小时开源数据"
+    ],
+    "applications": [
+      "无外部动捕/无标定野外双臂大规模数据采集",
+      "采集即出训的端到端 UMI 流水线部署",
+      "π0.5 / MolmoAct2 等 VLA 策略快速微调验证"
+    ],
+    "description": "UMI-Live（arXiv:2610.39385，2026 年 10 月）是全栈开源的双臂野外 UMI 采集系统，集成相机、LiDAR-惯导与机载算力，通过异步并行 SLAM 直接输出训练就绪数据集并配套 40 小时开源示范。",
+    "paperUrl": "https://arxiv.org/abs/2610.39385",
+    "codeUrl": "https://arxiv.org/abs/2610.39385",
+    "dataUpdated": "2026-12"
   }
 ]

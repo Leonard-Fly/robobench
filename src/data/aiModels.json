@@ -1601,5 +1601,79 @@
     "paperUrl": "https://arxiv.org/html/2608.04657",
     "codeUrl": "https://arxiv.org/html/2608.04657",
     "dataUpdated": "2026-11"
+  },
+  {
+    "id": "wall-oss-1-0",
+    "name": "WALL-OSS-1.0",
+    "kind": "vla",
+    "org": "X Square Robot",
+    "orgZh": "自变量机器人",
+    "country": "中国",
+    "releaseDate": "2026-11",
+    "openSource": true,
+    "license": "部分开源（Lite/RoboDojo 权重及 WALL-API-1.0 / XR Harness 开放）",
+    "specs": {
+      "params_b": 4.0,
+      "architecture": "基于 Qwen3.5 原生统一多模态自回归预训练 + 语义动作分词器 + 流匹配 Action Expert（含 Lite 4B / Nano 2B / Gen / AR）",
+      "backbone": "Qwen3.5（语言、视觉语言与物理动作三模态原生联合预训练）",
+      "action_head": "流匹配连续动作专家（联合行为理解、动作评估与错误恢复训练）",
+      "control_freq_hz": null,
+      "training_data": "大规模跨任务真实机器人操作数据、视觉语言与文本数据原生统一预训练",
+      "embodiments": "双臂桌面机械臂（ARX X5 等）、轮式双臂具身平台与物流分拣产线",
+      "cross_embodiment": "支持跨物体、跨工具与跨产线零样本迁移，并配套 XR Harness 智能体与 WALL-API-1.0",
+      "benchmark_note": "312 项开放式真机任务无微调零样本成功率 55.1%；X2Real 仿真基准获 67.55/100（较基线提升 65%）；RoboDojo 无智能体榜第一",
+      "deploy_note": "已落地国内头部物流企业包裹翻转、条码/边缘对齐与异常恢复分拣产线，微调仅需约 10 小时数据"
+    },
+    "highlights": [
+      "告别先训 VLM 再外挂动作头：从 Qwen3.5 基座原生统一预训练语言、视觉与物理动作",
+      "312 项未见真机任务零样本成功率达 55.1%，X2Real 仿真基准获 67.55 分（相关系数 r=0.84）",
+      "提供 4B Lite 与 2B Nano 轻量化变体，并开放 XR Harness 长程规划框架与 WALL-API-1.0"
+    ],
+    "applications": [
+      "零样本跨物体与工具使用",
+      "快递物流产线异形包裹分拣与异常恢复",
+      "长程桌面协同与智能体编排开发"
+    ],
+    "description": "WALL-OSS-1.0 是自变量机器人于 2026 年 11 月发布的原生预训练 VLA 基础模型（含 4B Lite 与 2B Nano 版本），在 312 项真机任务取得 55.1% 零样本成功率，并已在头部物流分拣产线落地。",
+    "paperUrl": "https://emergent.sh/news/wall-oss-1-0-hits-55-1-zero-shot-success-312",
+    "codeUrl": "https://x2robot.com/",
+    "dataUpdated": "2026-12"
+  },
+  {
+    "id": "wovr",
+    "name": "WoVR",
+    "kind": "world_model",
+    "org": "RLinf / Tsinghua & Collaborators",
+    "orgZh": "RLinf / 清华联合团队",
+    "country": "中国",
+    "releaseDate": "2026-11",
+    "openSource": true,
+    "license": "开源（RLinf 框架集成）",
+    "specs": {
+      "params_b": null,
+      "architecture": "可控动作条件视频世界模型仿真器 + Keyframe-Initialized Rollouts（KIR）+ 世界模型与策略协同进化 RL",
+      "backbone": "可控动作条件视频扩散世界模型（Wan 底座强化为动作响应型生成仿真器）",
+      "action_head": "兼容 OpenVLA-OFT 等主流 VLA 策略的闭环强化学习后训练",
+      "control_freq_hz": null,
+      "training_data": "LIBERO 基准轨迹及真机操作离线/在线协同回放数据",
+      "embodiments": "Franka 等单臂桌面平台与多款真机操作平台",
+      "cross_embodiment": "通用世界模型闭环 RL 后训练范式，无需海量真机交互即可突破模仿学习上限",
+      "benchmark_note": "LIBERO 平均成功率由 39.95% 跃升至 69.2%（+29.3 个百分点）；多平台真机成功率由 61.7% 提升至 91.7%（+30.0 个百分点）",
+      "deploy_note": "通过关键帧初始化缩短想象展开前缀长度，有效抑制长程幻觉与世界模型误差欺骗"
+    },
+    "highlights": [
+      "系统解决“用世界模型做 RL 仿真器”易产生长程幻觉和策略钻漏洞的核心难题",
+      "提出 Keyframe-Initialized Rollouts（KIR）与世界模型-策略协同进化机制保持分布对齐",
+      "将 VLA 在 LIBERO 均值拉升 +29.3 pts（至 69.2%）、真机操作成功率提升 +30.0 pts（至 91.7%）"
+    ],
+    "applications": [
+      "VLA 策略低成本想象环境强化学习后训练",
+      "减少真机试错损耗的闭环策略优化",
+      "长程多阶段操作纠偏能力提升"
+    ],
+    "description": "WoVR（arXiv:2602.13977，2026 年 11 月更新）是面向 VLA 后训练的可靠世界模型强化学习框架，结合关键帧初始化展开与策略协同进化，将 LIBERO 成功率提升 +29.3% 且真机提升至 91.7%。",
+    "paperUrl": "https://arxiv.org/abs/2602.13977",
+    "codeUrl": "https://rlinf.readthedocs.io/zh-cn/release-v0.2/rst_source/publications/wovr.html",
+    "dataUpdated": "2026-12"
   }
 ]

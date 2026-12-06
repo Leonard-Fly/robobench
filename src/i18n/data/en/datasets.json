@@ -557,5 +557,30 @@
       "Low-cost 250× scaling of small teleoperation datasets"
     ],
     "description": "MimicGen (NVIDIA & UT Austin, CoRL 2023) automatically synthesizes 50,000+ diverse demonstrations across 18 high-precision tasks and multiple robot arms from roughly 200 source human demonstrations."
+  },
+  "lingyu-real-world-robotics": {
+    "nameZh": "LingYu Real-World Robotics Dataset",
+    "orgZh": "LingYu Robotics",
+    "country": "China",
+    "license": "CC BY-NC-SA 4.0 (retail subset via application)",
+    "specs": {
+      "tasks_count": "15 tabletop task families across 22 self-contained subsets (deformable, precision, sorting, stacking)",
+      "embodiments": "LingYu TA2 wheeled dual-arm robot (two 7-DoF arms + parallel grippers)",
+      "modalities": "3 stereo RGB views (head 3840×1920 + dual wrist 2560×800) + 62-dim proprioception & actions at 45 Hz",
+      "annotations": "Task-grouped verified successful episodes (39,789 MP4s + 13,263 Parquet files)",
+      "collection_method": "Strict VR first-person teleoperation using only the robot's onboard camera feeds",
+      "data_format": "LeRobot Dataset v2.1 (Parquet + MP4/HEVC)"
+    },
+    "highlights": [
+      "139.4 hours and 13,263 verified bimanual trajectories (~9.16 TB) released Nov 2026 on Hugging Face & ModelScope",
+      "Strict robot-viewpoint VR teleoperation eliminates human-robot observation mismatch and third-person leaks",
+      "45 Hz clock-synced stereo RGB + 62-dim state/action vectors; additional live-retail data available on request"
+    ],
+    "applications": [
+      "Bimanual tabletop VLA fine-tuning & benchmarking",
+      "Deformable-object & precision manipulation",
+      "Deployment-aligned first-person teleoperation research"
+    ],
+    "description": "LingYu Real-World Robotics Dataset (Nov 2026) open-sources 139.4 hours (13,263 episodes, 9.16 TB) of 45 Hz VR first-person bimanual teleoperation data on the LingYu TA2 robot in LeRobot v2.1 format."
   }
 }
