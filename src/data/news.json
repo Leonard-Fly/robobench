@@ -1,5 +1,65 @@
 [
   {
+    "id": "geekplus-gino-1-batch-shipments-2026-12-09",
+    "title": "极智嘉通用人形机器人 Gino 1 开启批量出货，首秀不到五个月步入多仓真实运营验证",
+    "summary": "12 月 9 日，极智嘉（HKEX: 2590）宣布其通用人形机器人 Gino 1 正式进入批量出货阶段。距离 WAIC 线下首秀不到五个月，该批机器人将发往多家行业头部客户真实仓储现场开展全场景运营验证，并通过真实作业反馈持续反哺具身智能模型迭代。",
+    "company": "Geekplus (2590.HK)",
+    "companyZh": "极智嘉",
+    "country": "中国",
+    "category": "commercial",
+    "publishedAt": "2026-12-09",
+    "sourceName": "EQS News",
+    "sourceUrl": "https://www.eqs-news.com/news/corporate/geekplus-gino-1-humanoid-robot-ships-in-batches-less-than-five-months-after-debut/9c2886c8-3c65-4bab-8ac2-5823621eeb40_en",
+    "tags": [
+      "Gino 1",
+      "极智嘉",
+      "批量出货",
+      "仓储人形"
+    ],
+    "dataUpdated": "2026-12-09"
+  },
+  {
+    "id": "gartner-2027-smart-robotics-54b-polyfunctional-2026-12-09",
+    "title": "Gartner 预测：2027 年全球企业智能机器人营收达 540 亿美元，2029 年多用途机器人将反超",
+    "summary": "12 月 9 日 Gartner 发布预测，2027 年全球企业级智能机器人软件、硬件与服务营收预计达 540 亿美元（较 2026 年 420 亿美元增长 28.6%）。受现场示教重编程与 AI 视觉认知进步推动，人形、四足与协作等「多用途机器人」预计将于 2029 年占据 45% 市场份额（390 亿美元）并反超单功能机器人。",
+    "company": "Gartner",
+    "companyZh": "Gartner",
+    "country": "美国/全球",
+    "category": "commercial",
+    "publishedAt": "2026-12-09",
+    "sourceName": "Gartner Newsroom",
+    "sourceUrl": "https://www.gartner.com/en/newsroom/press-releases/2026-12-9-gartner-forecasts-smart-robotics-revenue-to-total-us-dollars-54-billion-in-2027",
+    "tags": [
+      "Gartner预测",
+      "540亿美元",
+      "多用途机器人",
+      "市场规模"
+    ],
+    "dataUpdated": "2026-12-09"
+  },
+  {
+    "id": "agibot-genie-g2-huatian-semiconductor-line-2026-12-08",
+    "title": "智元首批精灵 G2 在芯片封测龙头华天科技南京工厂实现并线，单摞取放节拍不超 25 秒",
+    "summary": "12 月 8 日，智元联合华天科技与华智天成打通 OneIT 及 OneRDS 调度系统，首批精灵 G2 人形机器人正式在华天科技南京工厂芯片测试产线并线作业，协同 AGV 完成 6 类共 72 个料口的上料、空盘补给及下料，放置容差小于 0.7 mm、单摞取放用时不超 25 秒。",
+    "company": "AGIBOT & Huatian Technology",
+    "companyZh": "智元机器人 & 华天科技",
+    "country": "中国",
+    "category": "commercial",
+    "publishedAt": "2026-12-08",
+    "sourceName": "深圳商报（搜狐）",
+    "sourceUrl": "https://www.sohu.com/a/1112535664_121010226?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+    "tags": [
+      "智元精灵G2",
+      "华天科技",
+      "芯片封测",
+      "产线并线"
+    ],
+    "relatedRobotIds": [
+      "agibot-g2"
+    ],
+    "dataUpdated": "2026-12-09"
+  },
+  {
     "id": "qualcomm-japan-robotics-hub-nvidia-gr00t2-safety-2026-12-05",
     "title": "高通宣布在日设立机器人研发基地，NVIDIA GR00T 2 与 IGX Thor 推进工业安全认证",
     "summary": "12 月 5 日物理 AI 行业动态汇总：高通（Qualcomm）计划在日本设立机器人开发中心依托当地制造现场优势布局物理 AI；同期 NVIDIA 推进 GR00T 2 与 IGX Thor 计算平台功能安全认证，AMD 推出 Kria AI Robotics 开源开发平台，全球芯片大厂密集卡位机器人“大脑”底座。",

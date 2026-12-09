@@ -1,5 +1,88 @@
 [
   {
+    "id": "agibot-g2-huatian-semiconductor-nanjing",
+    "title": "智元精灵 G2 在华天科技南京芯片封测产线并线运行，覆盖 72 个料口单摞节拍 <=25 秒",
+    "summary": "智元机器人联合华天科技与华智天成在南京芯片测试工厂嵌入端到端调度方案，由 AGV 转运料架、精灵 G2 在防静电定制夹爪与真机强化学习加持下完成待测料盘上料、空盘补给及良/不良品下料分拣，放置容差小于 0.7 mm，目标将作业成功率从 99.9% 提升至 99.999%。",
+    "client": "Huatian Technology (Nanjing Semiconductor Plant)",
+    "clientZh": "华天科技（南京芯片封测工厂）",
+    "robotName": "AGIBOT Genie G2",
+    "relatedRobotId": "agibot-g2",
+    "country": "中国",
+    "sector": "electronics",
+    "stage": "commercial",
+    "date": "2026-12",
+    "metrics": [
+      "覆盖 6 类共 72 个测试料口",
+      "单摞取放 <=25 秒 / 容差 <0.7 mm",
+      "目标良率 99.9%→99.999%"
+    ],
+    "sourceName": "深圳商报 / 凤凰网财经",
+    "sourceUrl": "https://finance.ifeng.com/c/8ygqBwjEaJv",
+    "dataUpdated": "2026-12-09"
+  },
+  {
+    "id": "geekplus-gino-1-live-warehouse-batches",
+    "title": "极智嘉 Gino 1 通用人形机器人批量发往多家头部客户真实仓储现场开展全场景验证",
+    "summary": "极智嘉（2590.HK）将批量下线的 Gino 1 通用人形机器人交付多家行业头部客户真实仓储运营现场，走出单机展示模式，以高频一线任务回流数据持续迭代具身智能大模型并加速工业复杂任务规模化交付。",
+    "client": "Leading Warehouse Customers (Geekplus Rollout)",
+    "clientZh": "多家行业头部仓储客户（极智嘉批量交付）",
+    "robotName": "Geekplus Gino 1",
+    "country": "中国/全球",
+    "sector": "logistics",
+    "stage": "commercial",
+    "date": "2026-12",
+    "metrics": [
+      "WAIC 首秀后 <5 个月批量出货",
+      "多客户真实仓储全场景运行",
+      "作业数据反哺具身模型闭环"
+    ],
+    "sourceName": "EQS News",
+    "sourceUrl": "https://www.eqs-news.com/news/corporate/geekplus-gino-1-humanoid-robot-ships-in-batches-less-than-five-months-after-debut/9c2886c8-3c65-4bab-8ac2-5823621eeb40_en",
+    "dataUpdated": "2026-12-09"
+  },
+  {
+    "id": "mitsubishi-estate-agibot-a3-g2-tokyo-trial",
+    "title": "三菱地所联合 TMIP 在东京总部验证智元 A3 Ultra 与 G2，2027 年将延展至 Logicross 物流基地",
+    "summary": "三菱地所与 TMIP 宣布自 2026 年 11 月 16 日至 2027 年 2 月下旬在东京总部办公楼开展双足（AGIBOT A3 Ultra）与轮式（AGIBOT G2）双机型人机混行荷役实证，测试台车推送、物品搬运与桌面抓取递送，后续将推广至「Logicross」物流设施及东京流通中心（TRC）衔接自动驾驶卡车荷役。",
+    "client": "Mitsubishi Estate & TMIP (Tokyo HQ & Logicross)",
+    "clientZh": "三菱地所 & TMIP（东京总部及 Logicross 物流仓）",
+    "robotName": "AGIBOT A3 Ultra & G2",
+    "relatedRobotId": "agibot-g2",
+    "country": "日本",
+    "sector": "logistics",
+    "stage": "pilot",
+    "date": "2026-12",
+    "metrics": [
+      "双足 A3 Ultra + 轮式 G2 协同实证",
+      "办公楼人机混行至 2027.02",
+      "后续衔接 Logicross 自动卡车装卸"
+    ],
+    "sourceName": "フィジカルAIロボット研究所",
+    "sourceUrl": "https://robo-ken.jp/media/humanoid/mitsubishi-estate-humanoid-cargo-trial/",
+    "dataUpdated": "2026-12-09"
+  },
+  {
+    "id": "pilatus-aircraft-hexagon-aeon-stans",
+    "title": "瑞士皮拉图斯飞机在 Stans 总装机库测试 Hexagon AEON 人形机器人质检 PC-24 机身",
+    "summary": "瑞士飞机制造商 Pilatus Aircraft 在 Stans 总装机库测试 Hexagon 轮足混合式人形机器人 AEON（12 相机 + 22 传感器 + Jetson Orin），自主穿行厂房并核查 PC-24 商务喷气机机身侧壁零部件安装准确性，同时评估夜间自动质量巡检可行性。",
+    "client": "Pilatus Aircraft (Stans Hangar)",
+    "clientZh": "皮拉图斯飞机 Pilatus（瑞士 Stans 总装机库）",
+    "robotName": "Hexagon AEON",
+    "relatedRobotId": "hexagon-aeon",
+    "country": "瑞士",
+    "sector": "inspection",
+    "stage": "pilot",
+    "date": "2026-12",
+    "metrics": [
+      "PC-24 机身侧壁零件装配质检",
+      "12 相机 + 22 传感器全向感知",
+      "探索夜间无人化巡检留痕"
+    ],
+    "sourceName": "Humanoid.guide",
+    "sourceUrl": "https://humanoid.guide/pilatus-tests-aeon-humanoid-for-aircraft-inspection-tasks/",
+    "dataUpdated": "2026-12-09"
+  },
+  {
     "id": "agility-digit-usaf-aircraft-inspection-2026",
     "title": "Agility Digit 接入美国空军 Robins 基地无人机/机器狗巡检车队，缩短飞机检修耗时至多 50%",
     "summary": "Asylon Robotics 获美国空军数百万美元 18 个月合同，在佐治亚州 Warner Robins 航空后勤中心将 Agility Digit 人形机器人接入 DroneIQ 指挥平台，与空中无人机及地面四足机器狗协同执行飞机检修，目标是让一名操作员监管 5 台以上异构机器人并将数天的检修压缩至数小时。",

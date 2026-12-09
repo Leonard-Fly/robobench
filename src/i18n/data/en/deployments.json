@@ -1,4 +1,40 @@
 {
+  "agibot-g2-huatian-semiconductor-nanjing": {
+    "title": "AGIBOT Genie G2 Operates on Huatian Technology's Nanjing Chip Testing Line (72 Tray Ports)",
+    "summary": "Integrated with OneIT/OneRDS scheduling and AGV rack shuttles at Huatian Technology's Nanjing semiconductor testing plant, AGIBOT's Genie G2 handles tray loading, empty-tray replenishment, and good/defective sorting across 72 ports with <0.7 mm placement tolerance and <=25 s stack cycle time.",
+    "metrics": [
+      "72 ports across 6 tray types",
+      "<=25 s stack cycle / <0.7 mm tolerance",
+      "Targeting 99.9%→99.999% yield"
+    ]
+  },
+  "geekplus-gino-1-live-warehouse-batches": {
+    "title": "Geekplus Ships Gino 1 Humanoids in Batches to Live Customer Warehouses for Full-Scenario Validation",
+    "summary": "Moving beyond single-unit PoCs under five months after its WAIC debut, Geekplus (2590.HK) has begun batch shipments of Gino 1 general-purpose humanoids to live warehouse environments of major enterprise clients.",
+    "metrics": [
+      "Batch shipments <5 months post-debut",
+      "Live multi-customer warehouse ops",
+      "Field feedback loops for embodied AI"
+    ]
+  },
+  "mitsubishi-estate-agibot-a3-g2-tokyo-trial": {
+    "title": "Mitsubishi Estate & TMIP Pilot AGIBOT A3 Ultra & G2 in Tokyo HQ Ahead of Logicross Logistics Trials",
+    "summary": "Running Nov 16, 2026 through late Feb 2027 at Mitsubishi Estate's Tokyo HQ, bipedal AGIBOT A3 Ultra and wheeled AGIBOT G2 robots are testing cart pushing, carrying, and tabletop handoffs before expanding to Logicross logistics facilities and Tokyo Ryutsu Center (TRC).",
+    "metrics": [
+      "Bipedal A3 Ultra + wheeled G2 trial",
+      "Mixed human-robot office pilot through Feb 2027",
+      "Path to Logicross autonomous truck docks"
+    ]
+  },
+  "pilatus-aircraft-hexagon-aeon-stans": {
+    "title": "Pilatus Aircraft Trials Hexagon's AEON Humanoid for PC-24 Fuselage Inspection in Switzerland",
+    "summary": "At its Stans, Switzerland assembly hangar, Pilatus Aircraft is testing Hexagon's wheel-legged AEON humanoid (12 cameras, 22 sensors, Jetson Orin) to verify PC-24 fuselage sidewall part installation and evaluate automated nighttime quality checks.",
+    "metrics": [
+      "PC-24 fuselage sidewall inspection",
+      "12 cameras + 22 sensors onboard",
+      "Evaluating automated night-shift QC"
+    ]
+  },
   "agility-digit-usaf-aircraft-inspection-2026": {
     "title": "Agility Digit Joins U.S. Air Force Aircraft Inspection Fleet Alongside Drones and Quadrupeds",
     "summary": "Under a multi-million-dollar, 18-month contract at Warner Robins Air Logistics Complex in Georgia, Asylon Robotics is integrating Agility Digit into its DroneIQ command platform alongside aerial drones and quadrupeds to cut aircraft inspection times by up to 50%.",
