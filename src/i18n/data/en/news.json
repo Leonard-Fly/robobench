@@ -1,4 +1,44 @@
 {
+  "black-forest-labs-acquires-mimic-robotics-2026-12-10": {
+    "title": "Black Forest Labs Acquires mimic robotics in Nine-Figure Deal to Build FLUX World-Action Models",
+    "summary": "On Dec 10, FLUX creator Black Forest Labs acquired ETH Zurich spinout mimic robotics in what it called Europe's largest robotics startup acquisition. All 60+ employees form Black Forest Labs Robotics, offering turnkey industrial robots alongside open-weight, API, and enterprise FLUX world-action models (7B FLUX-mimic-x leads NVIDIA's RoboLab real-time benchmark).",
+    "tags": [
+      "Acquisition",
+      "Black Forest Labs",
+      "World-Action Models",
+      "mimic"
+    ]
+  },
+  "pudu-d9-overseas-debut-gitex-dubai-2026-12-10": {
+    "title": "Pudu Robotics Debuts Upgraded Full-Size PUDU D9 Humanoid Overseas at GITEX Global 2026",
+    "summary": "Reported Dec 10, Pudu Robotics showcased its upgraded full-size bipedal PUDU D9 overseas for the first time at GITEX Global 2026 in Dubai (Dec 8–11). Powered by PuduFM and PuduAgent, D9 anchored a Smart Mall demo handing off tasks across six other Pudu robots.",
+    "tags": [
+      "PUDU D9",
+      "Pudu Robotics",
+      "GITEX 2026",
+      "Multi-Robot Fleet"
+    ]
+  },
+  "unitree-wang-xingxing-gpt-moment-tipping-point-2026-12-10": {
+    "title": "Unitree CEO Wang Xingxing: Embodied AI 'GPT Moment' Nears Tipping Point With 2027 Breakthrough Likely",
+    "summary": "Speaking Dec 10 in Hangzhou, Unitree Robotics CEO Wang Xingxing said global frontier AI labs' aggressive push into building robots and massive data collection has brought embodied AI close to its 'GPT moment,' while stressing lower hardware costs and adoption barriers remain essential.",
+    "tags": [
+      "Wang Xingxing",
+      "Unitree",
+      "GPT Moment",
+      "Embodied AI"
+    ]
+  },
+  "norinco-armored-humanoid-zhuhai-airshow-2026-12-10": {
+    "title": "NORINCO Unveils Armored Humanoid Soldier Prototype at Zhuhai Airshow; Combat Use Years Away",
+    "summary": "Reported Dec 10 by Reuters and Lianhe Zaobao, NORINCO exhibited a ~170 cm, 70 kg armored teleoperated humanoid prototype at Airshow China in Zhuhai performing saluting, ducking, and crawling demos, with analysts noting practical value lies mainly in logistics and engineering over the next 2–3+ years.",
+    "tags": [
+      "Zhuhai Airshow",
+      "Defense Robotics",
+      "Teleoperation",
+      "NORINCO"
+    ]
+  },
   "geekplus-gino-1-batch-shipments-2026-12-09": {
     "title": "Geekplus Begins Batch Shipments of Gino 1 Humanoid Less Than Five Months After Debut",
     "summary": "Announced Dec 9, Geekplus (HKEX: 2590) moved its general-purpose Gino 1 humanoid into batch shipments under five months after its WAIC debut, deploying units to live warehouse sites of leading customers for full-scenario operational validation and closed-loop model iteration.",

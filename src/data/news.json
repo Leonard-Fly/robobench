@@ -1,5 +1,84 @@
 [
   {
+    "id": "black-forest-labs-acquires-mimic-robotics-2026-12-10",
+    "title": "FLUX 大模型开发商 Black Forest Labs 九位数收购瑞士 mimic robotics，推出世界动作模型",
+    "summary": "12 月 10 日，德国生成式 AI 巨头 Black Forest Labs 宣布以九位数交易收购由 ETH Zurich 博士创立的苏黎世具身企业 mimic robotics，被称为欧洲最大机器人初创并购案。原 60 余名成员组建 Black Forest Labs Robotics，并将面向开发者开放 FLUX 世界动作模型与完整工业机器人系统（7B FLUX-mimic-x 居 NVIDIA RoboLab 实时榜首）。",
+    "company": "Black Forest Labs & mimic robotics",
+    "companyZh": "Black Forest Labs & mimic",
+    "country": "德国/瑞士",
+    "category": "funding",
+    "publishedAt": "2026-12-10",
+    "sourceName": "AI Chat Daily",
+    "sourceUrl": "https://www.aichatdaily.com/ai-business/black-forest-labs-buys-mimic-robotics-nine-figure-deal",
+    "tags": [
+      "并购",
+      "Black Forest Labs",
+      "世界动作模型",
+      "mimic"
+    ],
+    "dataUpdated": "2026-12-10"
+  },
+  {
+    "id": "pudu-d9-overseas-debut-gitex-dubai-2026-12-10",
+    "title": "普渡机器人升级版全尺寸人形 PUDU D9 在迪拜 GITEX Global 2026 完成海外首秀",
+    "summary": "12 月 10 日报道，普渡机器人（Pudu Robotics）在迪拜 GITEX Global 2026（12 月 8–11 日）首次在海外展出升级版全尺寸双足人形 PUDU D9。该机运行 PuduFM 具身基座模型与 PuduAgent 智能体平台，在智慧商场（Smart Mall）场景下与 D7 半人形、T300、D5 四足等 6 款机器人完成多机接力协同。",
+    "company": "Pudu Robotics",
+    "companyZh": "普渡机器人",
+    "country": "中国/阿联酋",
+    "category": "commercial",
+    "publishedAt": "2026-12-10",
+    "sourceName": "Emergent",
+    "sourceUrl": "https://emergent.sh/news/pudu-d9-humanoid-debuts-overseas-gitex-global",
+    "tags": [
+      "PUDU D9",
+      "普渡机器人",
+      "GITEX 2026",
+      "多机协同"
+    ],
+    "relatedRobotIds": [
+      "pudu-d9"
+    ],
+    "dataUpdated": "2026-12-10"
+  },
+  {
+    "id": "unitree-wang-xingxing-gpt-moment-tipping-point-2026-12-10",
+    "title": "宇树科技王兴兴：具身智能「GPT 时刻」已接近临界点，明年有望迎来突破",
+    "summary": "12 月 10 日在杭州国际人工智能开放创新会议上，宇树科技创始人王兴兴表示，全球头部大模型公司正以极高投入自研机器人并采集海量数据，具身智能的「GPT 时刻」已接近临界点，明年大概率迎来惊喜；同时强调降低成本与使用门槛仍是规模化普及的关键。",
+    "company": "Unitree Robotics",
+    "companyZh": "宇树科技",
+    "country": "中国",
+    "category": "technical",
+    "publishedAt": "2026-12-10",
+    "sourceName": "联合早报 / 财联社",
+    "sourceUrl": "https://www.zaobao.com.sg/news/china/story20261210-10135139",
+    "tags": [
+      "王兴兴",
+      "宇树科技",
+      "GPT时刻",
+      "具身大模型"
+    ],
+    "dataUpdated": "2026-12-10"
+  },
+  {
+    "id": "norinco-armored-humanoid-zhuhai-airshow-2026-12-10",
+    "title": "中国兵器工业集团在珠海航展公开装甲人形机器人士兵原型，距实战部署仍需数年",
+    "summary": "12 月 10 日路透与联合早报报道，中国兵器工业集团（NORINCO）在珠海航展展示了高约 170 cm、重约 70 kg 的装甲人形机器人士兵原型，现场通过遥操作完成敬礼、蹲伏与匍匐前进动作。机构研判其短期实际价值主要在于后勤保障与工程作业，距实战部署预计仍需 2–3 年以上。",
+    "company": "NORINCO",
+    "companyZh": "中国兵器工业集团",
+    "country": "中国",
+    "category": "technical",
+    "publishedAt": "2026-12-10",
+    "sourceName": "Lianhe Zaobao (Reuters)",
+    "sourceUrl": "https://www.zaobao.com.sg/en/news/china/china-unveils-humanoid-robot-soldier-zhuhai-airshow-combat-deployment-remains-years-away-analysts",
+    "tags": [
+      "珠海航展",
+      "特种人形",
+      "遥操作",
+      "NORINCO"
+    ],
+    "dataUpdated": "2026-12-10"
+  },
+  {
     "id": "geekplus-gino-1-batch-shipments-2026-12-09",
     "title": "极智嘉通用人形机器人 Gino 1 开启批量出货，首秀不到五个月步入多仓真实运营验证",
     "summary": "12 月 9 日，极智嘉（HKEX: 2590）宣布其通用人形机器人 Gino 1 正式进入批量出货阶段。距离 WAIC 线下首秀不到五个月，该批机器人将发往多家行业头部客户真实仓储现场开展全场景运营验证，并通过真实作业反馈持续反哺具身智能模型迭代。",

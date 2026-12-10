@@ -1,5 +1,87 @@
 [
   {
+    "id": "mimic-robotics-bmw-audi-arvato-99pct",
+    "title": "mimic robotics（现 Black Forest Labs Robotics）与宝马、奥迪及 Arvato 实测，宝马联合研究成功率超 99%",
+    "summary": "ETH Zurich 衍生企业 mimic robotics（2026 年 12 月被 Black Forest Labs 九位数收购）依托视频动作大模型与触觉灵巧手在奥迪、宝马集团及物流商 Arvato 开展汽车装配与仓储作业测试，其中与宝马的联合工业验证报告任务成功率超过 99%。",
+    "client": "BMW Group / Audi / Arvato",
+    "clientZh": "宝马集团 / 奥迪 / Arvato",
+    "robotName": "mimic Dexterous System + FLUX-mimic-x",
+    "country": "德国/瑞士",
+    "sector": "automotive",
+    "stage": "pilot",
+    "date": "2026-12",
+    "metrics": [
+      "宝马联合研究成功率 >99%",
+      "7B FLUX-mimic-x 实时榜第一",
+      "覆盖汽车制造与 Arvato 仓储"
+    ],
+    "sourceName": "AI Chat Daily",
+    "sourceUrl": "https://www.aichatdaily.com/ai-business/black-forest-labs-buys-mimic-robotics-nine-figure-deal",
+    "dataUpdated": "2026-12-10"
+  },
+  {
+    "id": "xiaomi-cyberone-beijing-ev-plant-pilot",
+    "title": "小米 CyberOne 在北京汽车工厂实测双面螺母上料（76 秒节拍 98% 成功率）与护罩分拣",
+    "summary": "小米在北京新能源汽车工厂开展内部产线试点，由 CyberOne 人形机器人执行双面螺母上料（76 秒工作节拍、成功率 98%）、护罩分拣（90% 成功率）与纸箱折叠等制造工位作业。",
+    "client": "Xiaomi EV Plant (Beijing)",
+    "clientZh": "小米汽车北京工厂",
+    "robotName": "Xiaomi CyberOne (2026)",
+    "relatedRobotId": "xiaomi-cyberone",
+    "country": "中国",
+    "sector": "automotive",
+    "stage": "pilot",
+    "date": "2026-11",
+    "metrics": [
+      "双面螺母上料 98% 成功率",
+      "76 秒产线节拍",
+      "护罩分拣 90% 成功率"
+    ],
+    "sourceName": "Physical AI Lab",
+    "sourceUrl": "https://physicalailab.io/en/humanoid-robots-factories-warehouses-deployments-2026/",
+    "dataUpdated": "2026-12-10"
+  },
+  {
+    "id": "lg-cloid-clarksville-washer-plant-poc",
+    "title": "LG CLOiD 人形机器人在美国田纳西 Clarksville 洗衣机工厂完成顶盖搬运与排水泵装配 PoC",
+    "summary": "LG 于 2026 年 11 月在美国田纳西州 Clarksville 洗衣机生产基地完成 CLOiD 人形机器人的产线概念验证（PoC），实地测试搬运洗衣机顶盖面板及排水泵模块上料装配任务。",
+    "client": "LG Electronics Washer Plant (Clarksville, TN)",
+    "clientZh": "LG 电子美国 Clarksville 洗衣机工厂",
+    "robotName": "LG CLOiD",
+    "country": "美国",
+    "sector": "manufacturing",
+    "stage": "poc",
+    "date": "2026-11",
+    "metrics": [
+      "2026.11 完成产线 PoC 验证",
+      "搬运洗衣机顶盖面板",
+      "排水泵模块工位上料"
+    ],
+    "sourceName": "Physical AI Lab",
+    "sourceUrl": "https://physicalailab.io/en/humanoid-robots-factories-warehouses-deployments-2026/",
+    "dataUpdated": "2026-12-10"
+  },
+  {
+    "id": "kepler-k2-saic-gm-shanghai-plant",
+    "title": "开普勒 Kepler K2 人形机器人在上汽通用上海工厂开展质检与装配支持验证",
+    "summary": "开普勒机器人（Kepler）K2 双足人形机器人进驻上汽通用上海工厂开展客户产线现场实测，面向汽车总装工位执行零部件质量检查与装配辅助作业。",
+    "client": "SAIC-GM Plant (Shanghai)",
+    "clientZh": "上汽通用上海工厂",
+    "robotName": "Kepler K2",
+    "relatedRobotId": "kepler-forerunner-k2",
+    "country": "中国",
+    "sector": "automotive",
+    "stage": "poc",
+    "date": "2026-11",
+    "metrics": [
+      "上汽通用上海汽车总装厂",
+      "零部件质量检查",
+      "装配辅助现场验证"
+    ],
+    "sourceName": "Physical AI Lab",
+    "sourceUrl": "https://physicalailab.io/en/humanoid-robots-factories-warehouses-deployments-2026/",
+    "dataUpdated": "2026-12-10"
+  },
+  {
     "id": "agibot-g2-huatian-semiconductor-nanjing",
     "title": "智元精灵 G2 在华天科技南京芯片封测产线并线运行，覆盖 72 个料口单摞节拍 <=25 秒",
     "summary": "智元机器人联合华天科技与华智天成在南京芯片测试工厂嵌入端到端调度方案，由 AGV 转运料架、精灵 G2 在防静电定制夹爪与真机强化学习加持下完成待测料盘上料、空盘补给及良/不良品下料分拣，放置容差小于 0.7 mm，目标将作业成功率从 99.9% 提升至 99.999%。",

@@ -1,4 +1,40 @@
 {
+  "mimic-robotics-bmw-audi-arvato-99pct": {
+    "title": "mimic robotics Reports >99% Task Success in Joint BMW Study Alongside Audi & Arvato Pilots",
+    "summary": "Acquired by Black Forest Labs in Dec 2026, ETH Zurich spinout mimic robotics deploys its dexterous hands and FLUX-mimic-x video-action model with Audi, BMW Group, and Arvato, reporting >99% success in a joint BMW study.",
+    "metrics": [
+      ">99% success in joint BMW study",
+      "#1 real-time on NVIDIA RoboLab",
+      "BMW, Audi & Arvato trials"
+    ]
+  },
+  "xiaomi-cyberone-beijing-ev-plant-pilot": {
+    "title": "Xiaomi CyberOne Achieves 98% Nut-Loading Success at 76s Cycle in Beijing EV Plant Pilot",
+    "summary": "In an internal pilot at Xiaomi's Beijing EV factory, CyberOne achieved a 98% success rate on two-sided nut loading over a 76-second cycle, alongside 90% accuracy on cover sorting and box folding.",
+    "metrics": [
+      "98% two-sided nut loading",
+      "76-second cycle time",
+      "90% cover sorting accuracy"
+    ]
+  },
+  "lg-cloid-clarksville-washer-plant-poc": {
+    "title": "LG CLOiD Completes Washer Panel & Drain-Pump PoC at Clarksville, Tennessee Plant",
+    "summary": "Completed in Nov 2026 at LG Electronics' Clarksville, Tennessee washer factory, the CLOiD humanoid executed proof-of-concept trials carrying washer top panels and loading drain pumps.",
+    "metrics": [
+      "PoC completed Nov 2026",
+      "Washer top-panel carrying",
+      "Drain-pump loading"
+    ]
+  },
+  "kepler-k2-saic-gm-shanghai-plant": {
+    "title": "Kepler K2 Humanoid Tested for Quality Checks & Assembly Support at SAIC-GM Shanghai Plant",
+    "summary": "Kepler's K2 bipedal humanoid was evaluated on the shop floor at SAIC-GM's Shanghai automotive plant for quality inspection and assembly-line support.",
+    "metrics": [
+      "SAIC-GM Shanghai auto plant",
+      "Quality inspection trials",
+      "Assembly support evaluation"
+    ]
+  },
   "agibot-g2-huatian-semiconductor-nanjing": {
     "title": "AGIBOT Genie G2 Operates on Huatian Technology's Nanjing Chip Testing Line (72 Tray Ports)",
     "summary": "Integrated with OneIT/OneRDS scheduling and AGV rack shuttles at Huatian Technology's Nanjing semiconductor testing plant, AGIBOT's Genie G2 handles tray loading, empty-tray replenishment, and good/defective sorting across 72 ports with <0.7 mm placement tolerance and <=25 s stack cycle time.",
