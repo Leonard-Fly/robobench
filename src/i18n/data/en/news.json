@@ -1,4 +1,44 @@
 {
+  "horizon-hwm-0-98k-hours-human-video-2026-12-11": {
+    "title": "Horizon Robotics Unveils HWM-0 World-Action Model Trained on 98K Hours of Human Video",
+    "summary": "Reported Dec 11, Horizon Robotics launched HWM-0, an embodied foundation world model trained on ~98,000 hours of first-person human video, ~7,000 hours of real robot data across 15 embodiments, and ~2,200 hours of simulation—skipping full video rendering to predict actions directly and scoring 75.75% average task progress on eight DROID real-robot tasks.",
+    "tags": [
+      "HWM-0",
+      "Horizon Robotics",
+      "Human Video",
+      "World-Action Model"
+    ]
+  },
+  "anthropic-in-house-robot-builds-safety-hire-2026-12-11": {
+    "title": "Anthropic Job Listing Reveals 'In-House Robot Builds' and Physical AI Edge-Safety Push",
+    "summary": "Reported Dec 11 by Gasgoo, a since-removed Anthropic job listing (up to ~$405,000) for a robotics safety researcher revealed Claude models moving onto 'in-house robot builds,' third-party arms, and edge accelerators, requiring secure boot, encryption, and tamper-resistant safeguards.",
+    "tags": [
+      "Anthropic",
+      "In-House Robots",
+      "Physical AI Safety",
+      "Edge Deployment"
+    ]
+  },
+  "guma-robots-zero-teleop-cad-prior-studio-2026-12-11": {
+    "title": "GUMA Robots Launches Zero-Teleop CAD-Prior Spatial Autonomy Stack and 3D Browser Sandbox",
+    "summary": "On Dec 11, Shanghai-based GUMA Robots launched GUMA Robots Studio, Motion Studio, and a no-login 3D browser sandbox enabling Unitree quadruped and humanoid fleets to deploy in industrial inspection, showrooms, and embodied AI centers without manual joystick teleoperation.",
+    "tags": [
+      "Zero-Teleop",
+      "CAD-Prior",
+      "Fleet Autonomy",
+      "Unitree Ecosystem"
+    ]
+  },
+  "amazon-far-1-62b-model-500-warehouse-robots-2026-12-07": {
+    "title": "Amazon Introduces 62B-Parameter FAR-1 Robotics Model Already Powering ~500 Production Robots",
+    "summary": "Amazon's Frontier AI & Robotics (FAR) team introduced FAR-1, a 62B-parameter omni-model unifying metric depth, 3D reconstruction, tracking, and embodied reasoning with <200 ms latency. Already running on ~500 warehouse production robots, Amazon plans a 10x deployment expansion in 2027.",
+    "tags": [
+      "Amazon FAR-1",
+      "62B Omni-Model",
+      "500 Warehouse Bots",
+      "Spatial AI"
+    ]
+  },
   "black-forest-labs-acquires-mimic-robotics-2026-12-10": {
     "title": "Black Forest Labs Acquires mimic robotics in Nine-Figure Deal to Build FLUX World-Action Models",
     "summary": "On Dec 10, FLUX creator Black Forest Labs acquired ETH Zurich spinout mimic robotics in what it called Europe's largest robotics startup acquisition. All 60+ employees form Black Forest Labs Robotics, offering turnkey industrial robots alongside open-weight, API, and enterprise FLUX world-action models (7B FLUX-mimic-x leads NVIDIA's RoboLab real-time benchmark).",

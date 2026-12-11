@@ -1,5 +1,88 @@
 [
   {
+    "id": "amazon-far-1-500-production-warehouse-robots",
+    "title": "亚马逊 62B 参数模型 FAR-1 已在约 500 台仓库生产机器人常态化运行，2027 年拟扩增 10 倍",
+    "summary": "亚马逊 Frontier AI & Robotics（FAR）团队联合 Amazon Robotics 将 620 亿参数基础感知与推理模型 FAR-1 部署至约 500 台一线仓储生产机器人上，单帧图像响应低于 200 ms，利用真实高杂乱拣选场景反馈持续微调模型并计划 2027 年实现 10 倍扩容。",
+    "client": "Amazon Fulfillment Centers (Amazon Robotics)",
+    "clientZh": "亚马逊履约仓储中心（Amazon Robotics）",
+    "robotName": "Amazon Production Fleet + FAR-1 (62B)",
+    "country": "美国",
+    "sector": "logistics",
+    "stage": "commercial",
+    "date": "2026-12",
+    "metrics": [
+      "~500 台生产机器人实时运行",
+      "单帧推理延迟 <200 ms",
+      "2027 年规划 10 倍部署扩容"
+    ],
+    "sourceName": "Emergent / The AI Insider",
+    "sourceUrl": "https://emergent.sh/news/amazon-far-1-robotics-model-powers-500",
+    "dataUpdated": "2026-12-11"
+  },
+  {
+    "id": "gxo-apptronik-apollo-1000-humanoids-loi",
+    "title": "GXO 物流与 Apptronik 签署最高 1,000 台 Apollo 人形机器人全球部署意向书",
+    "summary": "继完成 45 项以上仓储试点并设定 $15–20/小时 ROI 目标后，全球合同物流巨头 GXO 于 2026 年 11 月宣布与 Apptronik 签署多年期意向书，若绩效与安全达标，将在未来四年内于北美率先启动并在全球仓库分批部署最多 1,000 台 Apollo（覆盖拣选、打包、分拣与料箱搬运）。",
+    "client": "GXO Logistics (Global Warehouses)",
+    "clientZh": "GXO 物流（北美及全球仓储网络）",
+    "robotName": "Apptronik Apollo",
+    "relatedRobotId": "apptronik-apollo",
+    "country": "美国/全球",
+    "sector": "logistics",
+    "stage": "pilot",
+    "date": "2026-11",
+    "metrics": [
+      "最高 1,000 台四年部署意向",
+      "45+ 试点后定 $15–20/h ROI 目标",
+      "2027 年底北美率先启动"
+    ],
+    "sourceName": "Humanoids Daily",
+    "sourceUrl": "https://www.humanoidsdaily.com/news/gxo-apptronik-apollo-1000-humanoids-letter-of-intent",
+    "dataUpdated": "2026-12-11"
+  },
+  {
+    "id": "agco-agility-digit-hesston-kansas-plant",
+    "title": "农机巨头 AGCO 与 Agility 签约商用试点，2027 年在堪萨斯 Hesston 工厂引入 Digit",
+    "summary": "全球农业机械巨头 AGCO 与 Agility Robotics 签署商用合作协议，计划 2027 年率先在美国堪萨斯州 Hesston 联合收割机工厂部署 Digit 人形机器人（由 Agility Arc 云端编排），承接零部件分拣、堆叠与料箱入库等高重复高负荷工位任务。",
+    "client": "AGCO (Hesston, Kansas Plant)",
+    "clientZh": "AGCO 农机制造（美国堪萨斯州 Hesston 工厂）",
+    "robotName": "Agility Digit",
+    "relatedRobotId": "agility-digit",
+    "country": "美国",
+    "sector": "manufacturing",
+    "stage": "pilot",
+    "date": "2026-11",
+    "metrics": [
+      "签订正式商用合作协议",
+      "2027 年落地 Hesston 农机工厂",
+      "零件分拣堆叠与料箱搬运"
+    ],
+    "sourceName": "AGCO Investor Relations",
+    "sourceUrl": "https://investors.agcocorp.com/news-releases/news-release-details/agco-and-agility-robotics-advance-smart-manufacturing-humanoid",
+    "dataUpdated": "2026-12-11"
+  },
+  {
+    "id": "toyota-canada-agility-digit-rav4-raas",
+    "title": "丰田加拿大 RAV4 工厂在一年试点后签约引入 7 台 Agility Digit（RaaS 商用模式）",
+    "summary": "经过长达一年的现场试点验证后，丰田汽车加拿大制造子公司（TMMC）正式与 Agility Robotics 签署机器人即服务（RaaS）商用合同，在生产 RAV4 车型的工厂部署 7 台 Digit 人形机器人承担零部件与物料搬运。",
+    "client": "Toyota Motor Manufacturing Canada (RAV4 Plant)",
+    "clientZh": "丰田汽车加拿大制造（RAV4 产线）",
+    "robotName": "Agility Digit",
+    "relatedRobotId": "agility-digit",
+    "country": "加拿大",
+    "sector": "automotive",
+    "stage": "commercial",
+    "date": "2026-02",
+    "metrics": [
+      "一年试点转正为商用合同",
+      "7 台 Digit 按 RaaS 模式运行",
+      "服务丰田 RAV4 汽车产线"
+    ],
+    "sourceName": "Atlato / TechCrunch",
+    "sourceUrl": "https://www.atlato.com/article-humanoid-robots-orchestration",
+    "dataUpdated": "2026-12-11"
+  },
+  {
     "id": "mimic-robotics-bmw-audi-arvato-99pct",
     "title": "mimic robotics（现 Black Forest Labs Robotics）与宝马、奥迪及 Arvato 实测，宝马联合研究成功率超 99%",
     "summary": "ETH Zurich 衍生企业 mimic robotics（2026 年 12 月被 Black Forest Labs 九位数收购）依托视频动作大模型与触觉灵巧手在奥迪、宝马集团及物流商 Arvato 开展汽车装配与仓储作业测试，其中与宝马的联合工业验证报告任务成功率超过 99%。",

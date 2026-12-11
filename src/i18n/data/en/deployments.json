@@ -1,4 +1,40 @@
 {
+  "amazon-far-1-500-production-warehouse-robots": {
+    "title": "Amazon Deploys 62B FAR-1 Foundation Model Across ~500 Production Warehouse Robots",
+    "summary": "Amazon's FAR team and Amazon Robotics have deployed the 62-billion-parameter FAR-1 spatial perception and reasoning model across roughly 500 live warehouse production robots with <200 ms frame response, targeting a 10x scale-up in 2027.",
+    "metrics": [
+      "~500 live production robots",
+      "<200 ms visual response latency",
+      "10x deployment expansion planned for 2027"
+    ]
+  },
+  "gxo-apptronik-apollo-1000-humanoids-loi": {
+    "title": "GXO Logistics Signs Letter of Intent for Up to 1,000 Apptronik Apollo Humanoids Worldwide",
+    "summary": "Following 45+ robotics pilots and a $15–20/hour ROI target, GXO signed a four-year letter of intent with Apptronik in Nov 2026 to deploy up to 1,000 Apollo humanoids across picking, packing, sorting, and tote movement, starting in North America in late 2027.",
+    "metrics": [
+      "Up to 1,000 Apollo units LOI",
+      "$15–20/hr ROI target after 45+ pilots",
+      "North America rollout late 2027"
+    ]
+  },
+  "agco-agility-digit-hesston-kansas-plant": {
+    "title": "AGCO Signs Commercial Agreement to Deploy Agility Digit at Hesston, Kansas Factory in 2027",
+    "summary": "Farm equipment maker AGCO and Agility Robotics signed a commercial agreement to pilot Digit humanoids (managed via Agility Arc) at AGCO's Hesston, Kansas plant starting in 2027 for parts sorting, stacking, and tote storage.",
+    "metrics": [
+      "Signed commercial deployment deal",
+      "2027 start at Hesston, KS plant",
+      "Parts sorting, stacking & tote storage"
+    ]
+  },
+  "toyota-canada-agility-digit-rav4-raas": {
+    "title": "Toyota Canada Contracts 7 Agility Digit Humanoids Under RaaS Agreement After One-Year Pilot",
+    "summary": "Following a year-long pilot, Toyota Motor Manufacturing Canada signed a Robots-as-a-Service (RaaS) commercial contract for seven Agility Robotics Digit humanoids at its RAV4 manufacturing facility.",
+    "metrics": [
+      "Pilot graduated to commercial contract",
+      "7 Digit units under RaaS",
+      "Toyota RAV4 vehicle plant"
+    ]
+  },
   "mimic-robotics-bmw-audi-arvato-99pct": {
     "title": "mimic robotics Reports >99% Task Success in Joint BMW Study Alongside Audi & Arvato Pilots",
     "summary": "Acquired by Black Forest Labs in Dec 2026, ETH Zurich spinout mimic robotics deploys its dexterous hands and FLUX-mimic-x video-action model with Audi, BMW Group, and Arvato, reporting >99% success in a joint BMW study.",

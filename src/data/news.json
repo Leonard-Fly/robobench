@@ -1,5 +1,62 @@
 [
   {
+    "id": "horizon-hwm-0-98k-hours-human-video-2026-12-11",
+    "title": "地平线发布世界动作模型 HWM-0：9.8 万小时人类视频 + 7,000 小时真机数据训练",
+    "summary": "12 月 11 日报道，地平线（Horizon Robotics）发布具身基础世界模型 HWM-0，训练语料包含约 98,000 小时第一视角人类日常任务视频、7,000 小时跨 15 种机器本体的真机数据及 2,200 小时仿真数据；模型跳过完整未来视频帧渲染、直接从预测世界状态生成动作指令，在 8 项 DROID 标准真机任务取得 75.75% 平均任务进度分。",
+    "company": "Horizon Robotics",
+    "companyZh": "地平线",
+    "country": "中国",
+    "category": "technical",
+    "publishedAt": "2026-12-11",
+    "sourceName": "Emergent / IT之家",
+    "sourceUrl": "https://emergent.sh/news/horizon-hwm-0-trains-robots-98k-hours-human",
+    "tags": [
+      "HWM-0",
+      "地平线",
+      "人类视频学习",
+      "世界动作模型"
+    ],
+    "dataUpdated": "2026-12-11"
+  },
+  {
+    "id": "anthropic-in-house-robot-builds-safety-hire-2026-12-11",
+    "title": "Anthropic 曝光自研机器人本体计划，高薪招募具身安全研究员护航边缘部署",
+    "summary": "12 月 11 日 Gasgoo 报道，Anthropic 官网此前发布并撤下的一则年薪最高约 40.5 万美元的招聘启事披露，其模型正走出数据中心，部署于“自研机器人本体（in-house robot builds）”、第三方机械臂及边缘加速器上，覆盖安全启动、密钥管理与防篡改等物理 AI 安全机制。",
+    "company": "Anthropic",
+    "companyZh": "Anthropic",
+    "country": "美国",
+    "category": "technical",
+    "publishedAt": "2026-12-11",
+    "sourceName": "Gasgoo",
+    "sourceUrl": "https://autonews.gasgoo.com/articles/news/not-just-openai-anthropic-is-also-developing-its-own-robots-2131284960765734912",
+    "tags": [
+      "Anthropic",
+      "自研机器人",
+      "具身安全",
+      "大模型出海物理世界"
+    ],
+    "dataUpdated": "2026-12-11"
+  },
+  {
+    "id": "guma-robots-zero-teleop-cad-prior-studio-2026-12-11",
+    "title": "GUMA Robots 发布免遥操 CAD 先验空间自主软件栈与无登录 3D 沙盒",
+    "summary": "12 月 11 日，上海咕马机器人（GUMA Robots）发布 GUMA Robots Studio、Motion Studio 及免登录浏览器 3D 沙盒，基于 CAD 先验与空间自主规划，支持宇树四足与人形机器人集群在不依赖手柄遥操作的前提下快速部署于工业巡检、企业展厅与具身数据中心。",
+    "company": "GUMA Robots",
+    "companyZh": "咕马机器人",
+    "country": "中国",
+    "category": "technical",
+    "publishedAt": "2026-12-11",
+    "sourceName": "RoboticsTomorrow",
+    "sourceUrl": "https://www.roboticstomorrow.com/news/2026/12/11/guma-robots-launches-zero-teleop-cad-prior-spatial-autonomy-stack-guma-robots-studio-and-no-login-3d-sandbox-for-industrial-quadruped-humanoid-fleets/27506/",
+    "tags": [
+      "免遥操",
+      "CAD先验",
+      "集群调度",
+      "宇树生态"
+    ],
+    "dataUpdated": "2026-12-11"
+  },
+  {
     "id": "black-forest-labs-acquires-mimic-robotics-2026-12-10",
     "title": "FLUX 大模型开发商 Black Forest Labs 九位数收购瑞士 mimic robotics，推出世界动作模型",
     "summary": "12 月 10 日，德国生成式 AI 巨头 Black Forest Labs 宣布以九位数交易收购由 ETH Zurich 博士创立的苏黎世具身企业 mimic robotics，被称为欧洲最大机器人初创并购案。原 60 余名成员组建 Black Forest Labs Robotics，并将面向开发者开放 FLUX 世界动作模型与完整工业机器人系统（7B FLUX-mimic-x 居 NVIDIA RoboLab 实时榜首）。",
@@ -137,6 +194,25 @@
       "agibot-g2"
     ],
     "dataUpdated": "2026-12-09"
+  },
+  {
+    "id": "amazon-far-1-62b-model-500-warehouse-robots-2026-12-07",
+    "title": "亚马逊发布 620 亿参数机器人基础模型 FAR-1，已在约 500 台仓库生产机器人投入运行",
+    "summary": "亚马逊 Frontier AI & Robotics（FAR）团队发布 62B 参数全离散多模态模型 FAR-1，统一单目/双目/多视角深度估计、3D 重建、目标跟踪与具身推理（新图像响应延迟 <200 ms），目前已在约 500 台生产仓库机器人上运行，并计划 2027 年将部署规模扩大 10 倍。",
+    "company": "Amazon FAR",
+    "companyZh": "亚马逊 FAR",
+    "country": "美国",
+    "category": "commercial",
+    "publishedAt": "2026-12-07",
+    "sourceName": "Emergent / The AI Insider",
+    "sourceUrl": "https://emergent.sh/news/amazon-far-1-robotics-model-powers-500",
+    "tags": [
+      "Amazon FAR-1",
+      "62B模型",
+      "500台仓储机器人",
+      "空间理解"
+    ],
+    "dataUpdated": "2026-12-11"
   },
   {
     "id": "qualcomm-japan-robotics-hub-nvidia-gr00t2-safety-2026-12-05",
