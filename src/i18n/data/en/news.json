@@ -757,5 +757,25 @@
       "Visuotactile",
       "Sharpa Wave"
     ]
+  },
+  "lg-display-real-face-humanoid-ces-2026-12-12": {
+    "title": "LG Display to Showcase World's First 8-Inch \"Real-Face\" Light Field Display for Humanoid Robots at CES 2027",
+    "summary": "On December 12, LG Display announced it will unveil a CES 2027 Innovation Award-winning 8-inch glasses-free 3D light field display for humanoid robots, switching 3D facial expressions via software with built-in eye tracking for natural gaze contact."
+  },
+  "inspire-rh5mk1-global-launch-2026-12-11": {
+    "title": "Inspire Robots Launches Global Sales of 22-DOF Fully Direct-Drive Dexterous Hand RH5MK1",
+    "summary": "At the 7th China Robot Industry Annual Conference in Hangzhou on December 11, Inspire Robots began global sales of its 22-DOF fully direct-drive five-finger RH5MK1 hand, featuring 90° active thumb rotation, 0.005 N fingertip 6D force sensing, and full-palm tactile sensing."
+  },
+  "ace-kairos-3-2-open-source-2026-12-10": {
+    "title": "ACE Robotics Open-Sources Physical-Agent-Native World Action Model Kairos 3.2 With Day-0 Domestic Chip Support",
+    "summary": "Reported on December 10, ACE Robotics open-sourced Kairos 3.2, running as real-time edge System 1 with both zero-shot generalization and in-context learning, succeeding zero-shot on 8 unseen real-robot tasks with Day-0 Chinese GPU adaptation."
+  },
+  "galaxea-g0-7-single-demo-model-2026-12-10": {
+    "title": "Galaxea AI Unveils Next-Gen Embodied Model G0.7 With 5-Minute Context and 60 ms Action Decoding",
+    "summary": "Galaxea AI launched its G0.7 embodied foundation model, extending context to 5 minutes for single-demonstration learning, decoding actions directly in 60 ms without video generation at inference, and requiring ~5 hours of post-training for production deployment."
+  },
+  "ricoh-panasonic-shimizu-invest-noble-machines-2026-12-10": {
+    "title": "Ricoh, Panasonic, and Shimizu Back U.S. Humanoid Startup Noble Machines Ahead of 2027 Moby Shipments",
+    "summary": "On December 10, Ricoh (via RICOH Innovation Fund II), Panasonic, and Shimizu invested in Noble Machines, which opened pre-orders for its Moby industrial humanoid targeting construction, logistics, and manufacturing with Q2 2027 deliveries."
   }
 }

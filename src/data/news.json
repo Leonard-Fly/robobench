@@ -1,5 +1,24 @@
 [
   {
+    "id": "lg-display-real-face-humanoid-ces-2026-12-12",
+    "title": "LG Display 将在 CES 2027 展出全球首款人形机器人专用 8 英寸“Real-Face”光场表情屏",
+    "summary": "12 月 12 日，LG Display 宣布将在 CES 2027 展出获机器人门类创新奖的 8 英寸裸眼 3D 光场显示屏，无需改动机器人头部结构即可通过软件实时切换 3D 面部表情与数字形象，并内置眼动追踪保持与交互者的眼神接触。",
+    "company": "LG Display",
+    "companyZh": "LG Display",
+    "country": "韩国",
+    "category": "technical",
+    "publishedAt": "2026-12-12",
+    "sourceName": "MLQ.ai",
+    "sourceUrl": "https://mlq.ai/news/lg-display-to-show-a-real-face-display-for-humanoid-robots-at-ces/",
+    "tags": [
+      "LG Display",
+      "CES 2027",
+      "人机交互",
+      "光场显示"
+    ],
+    "dataUpdated": "2026-12-14"
+  },
+  {
     "id": "horizon-hwm-0-98k-hours-human-video-2026-12-11",
     "title": "地平线发布世界动作模型 HWM-0：9.8 万小时人类视频 + 7,000 小时真机数据训练",
     "summary": "12 月 11 日报道，地平线（Horizon Robotics）发布具身基础世界模型 HWM-0，训练语料包含约 98,000 小时第一视角人类日常任务视频、7,000 小时跨 15 种机器本体的真机数据及 2,200 小时仿真数据；模型跳过完整未来视频帧渲染、直接从预测世界状态生成动作指令，在 8 项 DROID 标准真机任务取得 75.75% 平均任务进度分。",
@@ -55,6 +74,28 @@
       "宇树生态"
     ],
     "dataUpdated": "2026-12-11"
+  },
+  {
+    "id": "inspire-rh5mk1-global-launch-2026-12-11",
+    "title": "因时机器人启动 22 自由度全直驱灵巧手 RH5MK1 全球发售，指尖六维力分辨率达 0.005 N",
+    "summary": "12 月 11 日在杭州第七届中国机器人行业年会上，北京因时机器人正式启动 22 自由度全直驱五指灵巧手 RH5MK1 全球发售。该产品支持五指独立运动与拇指 90° 主动旋转，集成关节闭环位置控制、0.005 N 分辨率指尖六维力传感与全掌柔性触觉。",
+    "company": "Inspire Robots",
+    "companyZh": "北京因时机器人",
+    "country": "中国",
+    "category": "commercial",
+    "publishedAt": "2026-12-11",
+    "sourceName": "盖世汽车 Gasgoo",
+    "sourceUrl": "https://autonews.gasgoo.com/articles/news/inspire-robots-launches-global-sales-of-22-dof-fully-direct-drive-dexterous-hand-2131411515437412353",
+    "tags": [
+      "因时机器人",
+      "RH5MK1",
+      "全直驱灵巧手",
+      "六维力传感"
+    ],
+    "relatedRobotIds": [
+      "inspire-rh5mk1"
+    ],
+    "dataUpdated": "2026-12-14"
   },
   {
     "id": "black-forest-labs-acquires-mimic-robotics-2026-12-10",
@@ -134,6 +175,63 @@
       "NORINCO"
     ],
     "dataUpdated": "2026-12-10"
+  },
+  {
+    "id": "ace-kairos-3-2-open-source-2026-12-10",
+    "title": "大晓机器人发布并开源物理智能体原生世界动作模型 Kairos 3.2，实现国产芯片 Day-0 适配",
+    "summary": "12 月 10 日报道，大晓机器人正式发布并开源开悟世界模型 3.2（Kairos 3.2）。该模型在双脑协同架构中作为端侧 System 1 实时闭环运行，同时具备零样本泛化与上下文学习能力，在 8 项未见真机任务实现零样本成功，并完成沐曦、华为云、海光、壁仞、阿里云等 Day-0 适配。",
+    "company": "ACE Robotics",
+    "companyZh": "大晓机器人",
+    "country": "中国",
+    "category": "technical",
+    "publishedAt": "2026-12-10",
+    "sourceName": "科技日报 / 国际科技创新中心",
+    "sourceUrl": "https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/202612/t20261210_268582.html",
+    "tags": [
+      "大晓机器人",
+      "Kairos 3.2",
+      "世界动作模型",
+      "开源"
+    ],
+    "dataUpdated": "2026-12-14"
+  },
+  {
+    "id": "galaxea-g0-7-single-demo-model-2026-12-10",
+    "title": "星海图发布新一代具身基础模型 Galaxea G0.7：5 分钟上下文窗口、60 ms 直接解码动作",
+    "summary": "12 月 10 日报道，星海图（Galaxea AI）推出新一代具身基础模型 G0.7，将上下文窗口扩展至 5 分钟以实现单次示范学习（Single Demonstration），部署阶段无需生成视频即可在 60 ms 内直接解码动作，长程任务仅需约 5 小时示范数据后训练即可产线部署。",
+    "company": "Galaxea AI",
+    "companyZh": "星海图",
+    "country": "中国",
+    "category": "technical",
+    "publishedAt": "2026-12-10",
+    "sourceName": "北京市人民政府英文网",
+    "sourceUrl": "https://english.beijing.gov.cn/beijinginfo/sci/latesttrends/202612/t20261210_4981023.html",
+    "tags": [
+      "星海图",
+      "Galaxea G0.7",
+      "单次示范学习",
+      "VLA"
+    ],
+    "dataUpdated": "2026-12-14"
+  },
+  {
+    "id": "ricoh-panasonic-shimizu-invest-noble-machines-2026-12-10",
+    "title": "理光、松下与清水建设战略投资美国人形机器人公司 Noble Machines，推进日本建筑与物流落地",
+    "summary": "12 月 10 日，理光通过 RICOH Innovation Fund II 宣布投资美国通用人形机器人初创企业 Noble Machines，松下与日本建筑巨头清水建设同步参投。Noble Machines 刚开放面向建筑、物流和制造业的下一代人形机器人 Moby 预售，计划 2027 Q2 起交付客户。",
+    "company": "Noble Machines / Ricoh",
+    "companyZh": "Noble Machines / 理光",
+    "country": "美国",
+    "category": "funding",
+    "publishedAt": "2026-12-10",
+    "sourceName": "The Futurum Group / Forbes",
+    "sourceUrl": "https://futurumgroup.com/insights/ricoh-bets-on-humanoid-robots-as-its-next-service-channel/",
+    "tags": [
+      "Noble Machines",
+      "理光",
+      "松下",
+      "战略投资"
+    ],
+    "dataUpdated": "2026-12-14"
   },
   {
     "id": "geekplus-gino-1-batch-shipments-2026-12-09",
