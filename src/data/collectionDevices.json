@@ -741,5 +741,42 @@
     "description": "OctoSense 是章鱼动力（SynapX）推出的下一代具身数采方案，由 330°×150° 鱼眼头环、肌电手环与外骨骼手套组成，依托自研跨个体肌电模型 SYNEMG 实现免标定人手动作直采。",
     "codeUrl": "https://www.leaderobot.com/news/11088",
     "dataUpdated": "2026-12-06"
+  },
+  {
+    "id": "agibot-omniglove",
+    "name": "AGIBOT OmniGlove / OmniGlove Pro",
+    "nameZh": "智元 OmniGlove / Pro 动捕触觉数采手套",
+    "org": "AGIBOT",
+    "orgZh": "智元机器人",
+    "country": "中国",
+    "deviceKind": "teleop",
+    "releaseDate": "2026-10",
+    "openSource": false,
+    "license": "商业整机方案（官方商城双支装 $6,300 起）",
+    "specs": {
+      "device_type": "电磁 + IMU 融合动捕与全掌触觉数采手套",
+      "bom_cost_usd": 6300,
+      "weight_g": 105,
+      "dof": 21,
+      "tracking_method": "6 EMF 电磁传感器 + 7 IMU 融合追踪 + 内置抗磁干扰算法（≤1 mm 位置 / ≤1.5° 姿态精度）",
+      "sensors": "6 EMF (125 Hz) + 7 IMU (1000 Hz)；Pro 版每手增配 17 分区 746 点全掌触觉阵列（0–20 N，0.1 N 分辨率）",
+      "robot_free": "支持独立采集人手动作与力触觉数据，并支持灵巧手单/双手实时遥操作",
+      "target_embodiment": "OmniHand 3 / 3 Lite / 3 Ultra 及各类多自由度灵巧手",
+      "output_data": "21 关节角 + 21 关键点 + 5 指尖位姿 + 时间对齐 746 点全掌触觉数据（延迟 <10 ms）"
+    },
+    "highlights": [
+      "6 EMF + 7 IMU 融合求解手腕与手指运动链，典型位置精度 ≤1 mm、姿态精度 ≤1.5°、输出延迟 <10 ms",
+      "OmniGlove Pro 每只手集成 17 分区共 746 个触觉传感点（空间分辨率 <3 mm，力分辨率 0.1 N）",
+      "内置抗电磁干扰算法，金属环境与双手协同交互下姿态追踪依然稳定，标定仅需 10–15 秒",
+      "配套自研上位机支持可视化、标定、录制、回放与灵巧手同步力控遥操作"
+    ],
+    "applications": [
+      "灵巧手精细操作与接触力数据采集",
+      "单/双手高保真遥操作",
+      "人机交互与力触觉策略训练"
+    ],
+    "description": "AGIBOT OmniGlove（含 Pro 版）是智元机器人推出的高精度灵巧手遥操作与多模态数采手套，融合 6 颗电磁传感器与 7 颗 IMU 实现 ≤1 mm 定位与 <10 ms 延迟，Pro 版更在每只手集成 746 个全掌触觉点实现动作与力觉时间对齐采集。",
+    "codeUrl": "https://store.agibot.com/products/omniglove",
+    "dataUpdated": "2026-12-13"
   }
 ]

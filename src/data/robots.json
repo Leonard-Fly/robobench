@@ -5790,7 +5790,7 @@
       "weight_kg": null,
       "dof_total": 12,
       "payload_kg": 50,
-      "speed_ms": 3.0,
+      "speed_ms": 3,
       "battery_hours": 3.5,
       "compute": "机载感控融合与强化学习运动控制计算单元",
       "sensors": "激光雷达点云 + IMU 多源实时融合感知",
@@ -5908,7 +5908,7 @@
       "dof_total": 23,
       "payload_kg": 10,
       "speed_ms": null,
-      "battery_hours": 20.0,
+      "battery_hours": 20,
       "compute": "板载控制与 API 接口（支持 Python / C++ / Rust 及 SimReady USD/URDF）",
       "sensors": "3-DoF 头部立体 RGB + 底盘前后 LiDAR + 4 路环视 RGB（可选臂端六维力/力矩传感器）",
       "actuators": "23 DoF（双臂 7×2 + 躯干 3 + 头部 3 + 全向底盘 3），每臂任意姿态负载 5 kg",
@@ -5959,7 +5959,7 @@
       "doa": 22,
       "fingers": 5,
       "weight_g": 620,
-      "payload_kg": 2.0,
+      "payload_kg": 2,
       "fingertip_force_n": null,
       "grip_force_n": null,
       "speed_note": "1000 Hz（T1s 以太网/USB）/ 50 Hz（高速 RS-485），6 Mbps 波特率",
@@ -6111,5 +6111,61 @@
     "description": "OctoH-Hand 是章鱼动力（SynapX）推出的 23 主动自由度仿生灵巧手，采用腱绳与小臂直驱混合方案集成 28 个执行器与 1,900+ 触觉单元，MTBF 设计目标达 1,000 小时。",
     "officialUrl": "https://www.leaderobot.com/news/11088",
     "dataUpdated": "2026-12-06"
+  },
+  {
+    "id": "inspire-rh5mk1",
+    "name": "Inspire RH5MK1",
+    "nameZh": "因时 RH5MK1 全直驱灵巧手",
+    "manufacturer": "Inspire Robots",
+    "manufacturerZh": "北京因时机器人",
+    "country": "中国",
+    "category": "hand",
+    "releaseYear": 2026,
+    "status": "available",
+    "price": {
+      "cny": null,
+      "usd": null,
+      "note": "2026 年 12 月启动全球发售，具体报价需官网询价"
+    },
+    "specs": {
+      "dof_total": 22,
+      "doa": 22,
+      "fingers": 5,
+      "weight_g": null,
+      "payload_kg": null,
+      "fingertip_force_n": null,
+      "grip_force_n": null,
+      "speed_note": "支持五指独立运动与拇指 90° 主动旋转",
+      "drive_type": "全直驱驱动（关节闭环位置控制）",
+      "tactile": "指尖六维力传感（0.005 N 分辨率）+ 全掌柔性触觉感知",
+      "tactile_points": null,
+      "interface": "工业/科研通信接口",
+      "sdk": "支持精细操作、数据采集、算法训练与真机验证"
+    },
+    "purchaseChannels": [
+      {
+        "type": "inquiry",
+        "name": "因时机器人官网",
+        "url": "https://www.inspire-robots.com/",
+        "regions": [
+          "cn",
+          "global"
+        ]
+      }
+    ],
+    "highlights": [
+      "22 自由度全直驱五指仿生结构，支持五指独立运动与拇指 90° 主动旋转",
+      "集成关节闭环位置控制、指尖六维力传感（0.005 N 分辨率）与全掌柔性触觉",
+      "2026 年 9 月亮相 IROS 2026，2026 年 12 月 11 日正式启动全球发售",
+      "完善因时机器人连杆、腱绳混合、全直驱三大灵巧手技术路线布局"
+    ],
+    "applications": [
+      "高难度精细灵巧操作",
+      "具身智能数据采集与算法训练",
+      "科研教育与真机验证"
+    ],
+    "description": "因时 RH5MK1 是北京因时机器人于 2026 年 12 月正式启动全球发售的 22 自由度全直驱五指灵巧手，具备五指独立运动、拇指 90° 主动旋转、0.005 N 分辨率指尖六维力传感与全掌柔性触觉感知能力。",
+    "officialUrl": "https://autonews.gasgoo.com/articles/news/inspire-robots-launches-global-sales-of-22-dof-fully-direct-drive-dexterous-hand-2131411515437412353",
+    "dataUpdated": "2026-12-13"
   }
 ]

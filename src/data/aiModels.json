@@ -1613,7 +1613,7 @@
     "openSource": true,
     "license": "部分开源（Lite/RoboDojo 权重及 WALL-API-1.0 / XR Harness 开放）",
     "specs": {
-      "params_b": 4.0,
+      "params_b": 4,
       "architecture": "基于 Qwen3.5 原生统一多模态自回归预训练 + 语义动作分词器 + 流匹配 Action Expert（含 Lite 4B / Nano 2B / Gen / AR）",
       "backbone": "Qwen3.5（语言、视觉语言与物理动作三模态原生联合预训练）",
       "action_head": "流匹配连续动作专家（联合行为理解、动作评估与错误恢复训练）",
@@ -1675,5 +1675,151 @@
     "paperUrl": "https://arxiv.org/abs/2602.13977",
     "codeUrl": "https://rlinf.readthedocs.io/zh-cn/release-v0.2/rst_source/publications/wovr.html",
     "dataUpdated": "2026-12-06"
+  },
+  {
+    "id": "galaxea-g0-7",
+    "name": "Galaxea G0.7",
+    "kind": "vla",
+    "org": "Galaxea AI",
+    "orgZh": "星海图",
+    "country": "中国",
+    "releaseDate": "2026-12",
+    "openSource": false,
+    "license": "商业闭源",
+    "specs": {
+      "params_b": null,
+      "architecture": "长上下文视频预测预训练 + 无视频生成直接动作解码架构",
+      "backbone": "多源遥操作与人类视频联合预训练基座",
+      "action_head": "60 ms 低延迟直接动作解码",
+      "control_freq_hz": null,
+      "training_data": "多源机器人遥操作数据 + 人类示范视频",
+      "embodiments": "星海图轮式双臂及工业/商业通用操作平台",
+      "cross_embodiment": "强，具备开箱即用基础操作能力，约 5 小时示范数据后训练即可产线部署",
+      "benchmark_note": "5 分钟上下文窗口内支持单次示范学习（Single Demonstration），动作生成仅 60 ms",
+      "deploy_note": "部署阶段无需生成视频帧，直接输出高频动作，适配分拣、上下料、装配等快节奏产线"
+    },
+    "highlights": [
+      "将上下文窗口扩展至 5 分钟，赋予机器人长时记忆与单次示范学习能力",
+      "训练阶段引入视频预测、部署阶段直接解码动作，响应延迟低至 60 ms",
+      "预训练后具备开箱即用能力，长程生产任务仅需约 5 小时示范数据微调即可上岗",
+      "专为小批量、多品种、非标准化产线场景设计"
+    ],
+    "applications": [
+      "快节奏产线分拣与上下料",
+      "多品种小批量柔性装配",
+      "单次示范快速任务迁移"
+    ],
+    "description": "Galaxea G0.7 是星海图于 2026 年 12 月发布的新一代具身基础模型，支持 5 分钟上下文窗口内的单次示范学习与 60 ms 级直接动作解码，仅需约 5 小时示范数据后训练即可部署于工业生产场景。",
+    "paperUrl": "https://english.beijing.gov.cn/beijinginfo/sci/latesttrends/202612/t20261210_4981023.html",
+    "dataUpdated": "2026-12-13"
+  },
+  {
+    "id": "horizon-hwm-0",
+    "name": "Horizon HWM-0",
+    "kind": "world-model",
+    "org": "Horizon Robotics",
+    "orgZh": "地平线",
+    "country": "中国",
+    "releaseDate": "2026-12",
+    "openSource": false,
+    "license": "暂未开源",
+    "specs": {
+      "params_b": null,
+      "architecture": "任务理解、物理状态变化预测与直接动作生成一体化具身世界模型",
+      "modality": "第一视角人类视频 + 跨本体真机交互 + 仿真数据",
+      "resolution": null,
+      "horizon": "直接从预测世界状态输出控制指令（跳过完整未来视频渲染）",
+      "action_conditioned": "支持指令理解、状态预测与直接端到端控制输出",
+      "training_data": "约 98,000 小时人类第一视角视频 + 约 7,000 小时 15 种本体真机数据 + 约 2,200 小时仿真数据",
+      "use_case": "以海量低成本人类视频为主、少量真机数据纠偏的通用机器人控制",
+      "benchmark_note": "在 8 项 DROID 真机基准任务上取得 75.75% 平均任务进度得分，并完成晾衣等柔性织物双臂操作演示"
+    },
+    "highlights": [
+      "约 10.7 万小时训练语料中 98,000 小时为第一视角人类视频，真机数据仅需约 7,000 小时",
+      "跳过计算昂贵的完整视频帧渲染，直接由预测世界状态生成实时控制动作",
+      "跨 15 种机器人本体训练，面向多硬件平台通用泛化",
+      "在 8 项 DROID 真机任务上实现 75.75% 平均任务进度"
+    ],
+    "applications": [
+      "人类视频驱动的跨本体策略学习",
+      "柔性物体与双臂协同操作",
+      "低成本通用机器人世界模型控制"
+    ],
+    "description": "Horizon HWM-0 是地平线于 2026 年 12 月发布的具身基础世界模型，融合约 9.8 万小时人类第一视角视频与 7,000 小时跨 15 种本体的真机数据训练，跳过视频帧渲染直接预测动作，在 8 项 DROID 真机任务上达到 75.75% 平均任务进度。",
+    "paperUrl": "https://emergent.sh/news/horizon-hwm-0-trains-robots-98k-hours-human",
+    "dataUpdated": "2026-12-13"
+  },
+  {
+    "id": "amazon-far-1",
+    "name": "Amazon FAR-1",
+    "kind": "vla",
+    "org": "Amazon Frontier AI & Robotics (FAR)",
+    "orgZh": "亚马逊前沿 AI 与机器人团队",
+    "country": "美国",
+    "releaseDate": "2026-12",
+    "openSource": false,
+    "license": "商业闭源（计划未来向开发者开放）",
+    "specs": {
+      "params_b": 62,
+      "architecture": "60B MoE Transformer + 2B 视觉编码器与多任务解码器",
+      "backbone": "60B Mixture-of-Experts Transformer",
+      "action_head": "单次前向统一输出尺度深度、3D 重建、目标追踪与未来帧预测",
+      "control_freq_hz": null,
+      "training_data": "大规模仓库生产场景视觉与空间交互反馈闭环数据",
+      "embodiments": "亚马逊仓储生产机器人集群（已运行约 500 台）",
+      "cross_embodiment": "动态计算分配，简单视觉任务仅激活小部分参数，复杂推理调用完整算力",
+      "benchmark_note": "单帧图像响应延迟 <200 ms，在目标识别、深度估计与 3D 理解任务上匹配或超越专用模型",
+      "deploy_note": "已在约 500 台亚马逊生产仓库机器人常态化运行，计划 2027 年实现 10 倍部署扩容"
+    },
+    "highlights": [
+      "620 亿参数全模态机器人基础模型（60B MoE + 2B 视觉编码器），单帧响应延迟低于 200 ms",
+      "单次前向统一完成物体识别、尺度深度估计、3D 场景理解与未来变化预测",
+      "已在约 500 台亚马逊一线仓储生产机器人稳定运行并持续回流高杂乱场景数据",
+      "亚马逊计划 2027 年将 FAR-1 部署规模扩大 10 倍"
+    ],
+    "applications": [
+      "大规模高杂乱仓储拣选与感知",
+      "实时 3D 空间推理与动态避障",
+      "生产级机器人数据飞轮闭环"
+    ],
+    "description": "Amazon FAR-1 是亚马逊前沿 AI 与机器人团队于 2026 年 12 月发布的 620 亿参数机器人基础模型，将 60B MoE 与 2B 视觉编码器融合，以低于 200 ms 的延迟统一处理 3D 感知、深度估计与推理预测，已在约 500 台仓储生产机器人上运行。",
+    "paperUrl": "https://emergent.sh/news/amazon-far-1-robotics-model-powers-500",
+    "dataUpdated": "2026-12-13"
+  },
+  {
+    "id": "ace-kaiwu-3-2",
+    "name": "Kairos 3.2 (开悟世界模型 3.2)",
+    "kind": "world-model",
+    "org": "ACE Robotics",
+    "orgZh": "大晓机器人",
+    "country": "中国",
+    "releaseDate": "2026-12",
+    "openSource": true,
+    "license": "开源（物理智能体原生世界动作基础模型）",
+    "specs": {
+      "params_b": null,
+      "architecture": "理解-生成-预测一体化架构 + 联合多模态去噪预训练（双脑协同端侧 System 1）",
+      "modality": "Ego 第一人称视角视频 + 动作/物理状态联合建模",
+      "resolution": null,
+      "horizon": "端侧实时闭环控制，自主判断是否请求云端 System 2 介入",
+      "action_conditioned": "端侧直接输出跨本体全身控制动作",
+      "training_data": "高质量 Ego 第一人称视角交互数据 + 火山引擎 LAS 多模态数据湖",
+      "use_case": "物理智能体端侧实时闭环执行、零样本跨本体迁移与上下文学习",
+      "benchmark_note": "在 8 项后训练未见真机任务实现零样本成功，登顶控制策略/世界模型/具身视频生成五大权威榜单；Day-0 适配沐曦/华为云/海光/壁仞/阿里云"
+    },
+    "highlights": [
+      "具身智能行业首个面向物理智能体原生设计的开源世界动作基础模型",
+      "国内首个同时具备零样本（zero-shot）泛化与上下文学习（ICL）能力的开源世界动作模型",
+      "在 8 项后训练未见真机任务取得零样本成功，登顶五大权威榜单并部分超越 GPT-6 Astra",
+      "发布首日即完成沐曦、华为云、海光、壁仞、阿里云等国产算力 Day-0 适配"
+    ],
+    "applications": [
+      "端云协同双脑机器人实时控制",
+      "零样本新本体与新任务快速适应",
+      "国产算力芯片端侧具身部署"
+    ],
+    "description": "Kairos 3.2（开悟世界模型 3.2）是大晓机器人于 2026 年 12 月开源的物理智能体原生世界动作基础模型，作为双脑协同中的端侧 System 1 实时闭环运行，具备零样本泛化与上下文学习能力，并实现国产芯片 Day-0 适配。",
+    "paperUrl": "https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/202612/t20261210_268582.html",
+    "dataUpdated": "2026-12-13"
   }
 ]

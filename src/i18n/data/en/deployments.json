@@ -268,5 +268,14 @@
       "26 provinces in China",
       "IP67 all-weather inspection"
     ]
+  },
+  "volvo-cars-hexagon-aeon-ghent": {
+    "title": "Volvo Cars Trains Hexagon AEON Humanoids at Ghent Plant Ahead of 2027 Production",
+    "summary": "Volvo Cars has deployed Hexagon Robotics' wheeled humanoid AEON at its Ghent, Belgium assembly plant, using imitation learning to validate high-precision fixture component placement ahead of an expanded H1 2027 factory pilot and mid-2027 production rollout.",
+    "metrics": [
+      "First Volvo Cars plant to trial humanoid robots on live manufacturing workflows",
+      "Imitation learning validated on high-precision dual-fixture component placement",
+      "Expanded factory pilot in H1 2027 targeting real production by mid-2027"
+    ]
   }
 }

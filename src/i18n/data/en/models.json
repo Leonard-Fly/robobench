@@ -1077,5 +1077,99 @@
       "Long-horizon manipulation error recovery"
     ],
     "description": "WoVR (arXiv:2602.13977, Nov 2026 update) is a reliable world-model RL post-training framework for VLAs that raises average LIBERO success by +29.3 pts (to 69.2%) and real-robot success to 91.7%."
+  },
+  "galaxea-g0-7": {
+    "description": "Galaxea G0.7 is Galaxea AI's next-generation embodied foundation model launched in December 2026, supporting single-demonstration learning within a 5-minute context window, 60 ms direct action decoding, and rapid deployment after ~5 hours of post-training.",
+    "highlights": [
+      "Extends context window to 5 minutes for long-term memory and single-demonstration rule learning",
+      "Uses video prediction during training while directly decoding actions in 60 ms at deployment",
+      "Out-of-the-box pretraining capabilities; ready for production tasks after ~5 hours of post-training data",
+      "Built for high-mix, low-volume, non-standardized industrial workflows"
+    ],
+    "applications": [
+      "Fast-paced sorting and machine tending",
+      "High-mix low-volume flexible assembly",
+      "Single-demonstration rapid task adaptation"
+    ],
+    "specs": {
+      "architecture": "Long-context video-prediction pretraining + video-free direct action decoding",
+      "backbone": "Multi-source robot teleoperation & human video foundation backbone",
+      "action_head": "60 ms low-latency direct action decoder",
+      "training_data": "Robot teleoperation data + human demonstration videos",
+      "embodiments": "Galaxea wheeled dual-arm and general industrial manipulation platforms",
+      "cross_embodiment": "Strong; ready for deployment after ~5 hours of task-specific demonstration post-training",
+      "benchmark_note": "Single-demonstration learning within a 5-minute context window; 60 ms action generation",
+      "deploy_note": "Skips video generation at inference time for continuous high-speed sorting, loading, and assembly"
+    }
+  },
+  "horizon-hwm-0": {
+    "description": "Horizon HWM-0 is an embodied foundation world model unveiled by Horizon Robotics in December 2026, trained on ~98,000 hours of first-person human video and ~7,000 hours of real-robot data across 15 embodiments, skipping full video rendering to output actions directly with 75.75% average task progress on 8 DROID tasks.",
+    "highlights": [
+      "~107k-hour training corpus dominated by ~98,000 hours of human egocentric video plus ~7,000 hours of real-robot data",
+      "Generates control commands directly from predicted world states without rendering full future video frames",
+      "Trained across 15 robot embodiments for cross-hardware generalization",
+      "Reports 75.75% average task-progress score across 8 real-robot DROID tasks including deformable cloth hanging"
+    ],
+    "applications": [
+      "Human-video-driven cross-embodiment robot learning",
+      "Deformable fabric and bimanual manipulation",
+      "Real-time world-model-based robot control"
+    ],
+    "specs": {
+      "architecture": "Unified task understanding, physical state prediction, and direct action generation world model",
+      "modality": "First-person human video + multi-embodiment real robot data + simulation",
+      "horizon": "Direct control output from predicted world states (skips full video rendering)",
+      "action_conditioned": "Language-conditioned world-state prediction and direct control",
+      "training_data": "~98,000h egocentric human video + ~7,000h real robot data (15 embodiments) + ~2,200h sim",
+      "use_case": "Scaling robot foundation policies primarily via human video with real-robot grounding",
+      "benchmark_note": "75.75% average task-progress score across 8 real-robot DROID benchmark tasks"
+    }
+  },
+  "amazon-far-1": {
+    "description": "Amazon FAR-1 is a 62-billion-parameter robotics foundation model unveiled by Amazon Frontier AI & Robotics in December 2026, pairing a 60B MoE transformer with a 2B vision encoder for sub-200 ms 3D perception and reasoning, already running across ~500 production warehouse robots.",
+    "highlights": [
+      "62B-parameter omni-model (60B MoE + 2B vision encoder) achieving <200 ms camera response latency",
+      "Unifies object recognition, metric depth, 3D scene reconstruction, and future-change prediction in one pass",
+      "Already deployed across roughly 500 live Amazon warehouse production robots",
+      "Amazon plans a 10x fleet deployment expansion in 2027"
+    ],
+    "applications": [
+      "Cluttered warehouse picking and perception",
+      "Real-time 3D spatial reasoning and tracking",
+      "Production robotics data-flywheel feedback"
+    ],
+    "specs": {
+      "architecture": "60B MoE Transformer + 2B vision encoder and decoders",
+      "backbone": "60B Mixture-of-Experts Transformer",
+      "action_head": "Single-pass metric depth, 3D understanding, tracking & future-frame prediction",
+      "training_data": "Live cluttered warehouse production feedback and multi-modal spatial data",
+      "embodiments": "Amazon Robotics production warehouse fleet (~500 live units)",
+      "cross_embodiment": "Adaptive compute routing: lightweight activation for simple vision, full compute for complex reasoning",
+      "benchmark_note": "<200 ms response per new camera frame; matches or beats specialized CV models",
+      "deploy_note": "Live on ~500 warehouse robots; 10x scale-up targeted for 2027"
+    }
+  },
+  "ace-kaiwu-3-2": {
+    "description": "Kairos 3.2 is an open-source physical-agent-native world action foundation model released by ACE Robotics in December 2026. Running as System 1 in real-time edge closed-loop control, it supports zero-shot generalization and in-context learning with Day-0 Chinese GPU support.",
+    "highlights": [
+      "Industry's first open-source world action foundation model natively designed for physical agents",
+      "China's first open-source world action model with both zero-shot generalization and in-context learning (ICL)",
+      "Achieved zero-shot success on 8 unseen real-robot tasks and topped five major benchmarks",
+      "Day-0 adaptation across MetaX, Huawei Cloud, Hygon, Biren, and Alibaba Cloud"
+    ],
+    "applications": [
+      "Real-time edge-cloud dual-brain robot control",
+      "Zero-shot cross-embodiment task adaptation",
+      "Domestic AI chip edge deployment"
+    ],
+    "specs": {
+      "architecture": "Unified understanding-generation-prediction + joint multimodal denoising pretraining (Edge System 1)",
+      "modality": "Egocentric human video + joint action/physical-state modeling",
+      "horizon": "Real-time edge closed-loop execution with autonomous System 2 escalation",
+      "action_conditioned": "Direct cross-embodiment whole-body control output",
+      "training_data": "High-quality egocentric interaction data + Volcengine LAS multimodal data lake",
+      "use_case": "Real-time edge physical agent execution, zero-shot transfer, and in-context learning",
+      "benchmark_note": "Zero-shot success on 8 unseen real-robot tasks; topped 5 major benchmarks; Day-0 domestic GPU support"
+    }
   }
 }

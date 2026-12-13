@@ -1,5 +1,26 @@
 [
   {
+    "id": "volvo-cars-hexagon-aeon-ghent",
+    "title": "沃尔沃汽车比利时根特工厂引入 Hexagon AEON 人形机器人开展实景训练与产线验证",
+    "summary": "沃尔沃汽车联合 Hexagon Robotics 在比利时根特（Ghent）整车工厂引入轮式人形机器人 AEON，通过模仿学习开展高精度治具装件、多部件搬运与产线系统协同验证，计划 2027 年上半年扩展工厂试点并于年中投入正式生产。",
+    "client": "Volvo Cars (Ghent Plant)",
+    "clientZh": "沃尔沃汽车（比利时根特工厂）",
+    "robotName": "Hexagon AEON",
+    "relatedRobotId": "hexagon-aeon",
+    "country": "比利时",
+    "sector": "automotive",
+    "stage": "pilot",
+    "date": "2026-11",
+    "metrics": [
+      "根特工厂首个测试人形机器人的整车制造基地",
+      "采用模仿学习完成双治具高精度零部件放置",
+      "2027 H1 扩展工厂试点，目标 2027 年中投入正式生产"
+    ],
+    "sourceName": "Volvo Cars Official Press Release",
+    "sourceUrl": "https://www.volvocars.com/intl/media/press-releases/CC9EB8A9723DD536/",
+    "dataUpdated": "2026-12-13"
+  },
+  {
     "id": "amazon-far-1-500-production-warehouse-robots",
     "title": "亚马逊 62B 参数模型 FAR-1 已在约 500 台仓库生产机器人常态化运行，2027 年拟扩增 10 倍",
     "summary": "亚马逊 Frontier AI & Robotics（FAR）团队联合 Amazon Robotics 将 620 亿参数基础感知与推理模型 FAR-1 部署至约 500 台一线仓储生产机器人上，单帧图像响应低于 200 ms，利用真实高杂乱拣选场景反馈持续微调模型并计划 2027 年实现 10 倍扩容。",

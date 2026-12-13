@@ -582,5 +582,27 @@
       "Deployment-aligned first-person teleoperation research"
     ],
     "description": "LingYu Real-World Robotics Dataset (Nov 2026) open-sources 139.4 hours (13,263 episodes, 9.16 TB) of 45 Hz VR first-person bimanual teleoperation data on the LingYu TA2 robot in LeRobot v2.1 format."
+  },
+  "open-humanwam-50k": {
+    "description": "Open-HumanWAM-50K is a 50,000-hour egocentric human manipulation dataset (26.7 TB, LeRobot v3 format) open-sourced by Peking University (DAGroup-PKU), unifying five major egocentric corpora with standardized bimanual hand-motion and language annotations, exceeding 984K downloads in 30 days on Hugging Face.",
+    "highlights": [
+      "50,000 hours of curated egocentric human manipulation video (26.7 TB, 35.9M clips from 31.4M episodes)",
+      "Surpassed 984K downloads in 30 days alongside AgiBotWorld2026 in Hugging Face's Fall 2026 Open Source Report",
+      "Standardizes camera frames, wrist axes, and gripper openness into LeRobot v3 MP4 + Parquet format",
+      "Provides 7 curated scaling subsets from 100h up to 50,000h"
+    ],
+    "applications": [
+      "Scaling human and robot experience for embodied foundation models",
+      "World Action Model (WAM) pretraining",
+      "Bimanual dexterous manipulation representation learning"
+    ],
+    "specs": {
+      "tasks_count": "35.9M clips from 31.4M physical episodes; 7 subsets (100h to 50,000h)",
+      "embodiments": "Human bimanual egocentric manipulation (standardized wrist & openness representation)",
+      "modalities": "Egocentric MP4 video + hand-motion state/action + natural-language annotations",
+      "annotations": "Hand visibility, motion stability curation, and natural-language captions",
+      "collection_method": "Curated unification of HumanNet, EgoSuite-Open100K, EgoDex, Gen-HumanEgo, and EgoVerse",
+      "data_format": "LeRobot v3 (MP4 + Parquet)"
+    }
   }
 }

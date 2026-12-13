@@ -954,5 +954,42 @@
     "paperUrl": "https://huggingface.co/blog/LingYu-Robotics/lingyu-real-world-robotics-dataset-bimanual-first",
     "datasetUrl": "https://huggingface.co/datasets/LingYu-Robotics/lingyu-realworld-robotics-dataset",
     "dataUpdated": "2026-12-06"
+  },
+  {
+    "id": "open-humanwam-50k",
+    "name": "Open-HumanWAM-50K",
+    "nameZh": "Open-HumanWAM-50K 开源第一视角人类操作数据集",
+    "org": "Peking University (DAGroup-PKU)",
+    "orgZh": "北京大学 (DAGroup-PKU)",
+    "country": "中国",
+    "releaseDate": "2026-11",
+    "openSource": true,
+    "license": "Apache-2.0（原始贡献部分）",
+    "specs": {
+      "trajectories_k": 35900,
+      "hours": 50000,
+      "tasks_count": "3,590 万个精选片段（来自 3,139.6 万条物理回合），提供 100h 至 50000h 七档子集",
+      "storage_tb": 26.7,
+      "embodiments": "人类双手第一视角操作（统一对齐相机坐标系、手腕轴向与双臂末端开合表达）",
+      "modalities": "第一视角 MP4 视频 + 手部运动状态/动作 + 自然语言标注",
+      "annotations": "手部可见性、运动稳定性筛选及自然语言任务描述",
+      "collection_method": "整合清洗 HumanNet、EgoSuite-Open100K、EgoDex、Gen-HumanEgo 与 EgoVerse 五大开源语料",
+      "data_format": "LeRobot v3 (MP4 + Parquet)"
+    },
+    "highlights": [
+      "50,000 小时超大规模第一视角人类操作视频语料（总容量 26.7 TB，含 3,590 万个片段）",
+      "与 AgiBotWorld2026 同列 Hugging Face 2026 秋季报告近 30 天下载量超 90 万次的最热门机器人数据集",
+      "跨数据源统一手腕坐标系与双臂末端开合表达，直接兼容 LeRobot v3 训练管线",
+      "提供 100h / 500h / 1000h / 5000h / 10000h / 20500h / 50000h 七档标准缩放实验子集"
+    ],
+    "applications": [
+      "人类-机器人经验联合缩放预训练",
+      "具身世界动作模型（WAM）训练",
+      "双手灵巧操作表征学习"
+    ],
+    "description": "Open-HumanWAM-50K 是北京大学 DAGroup-PKU 开源的 50,000 小时第一视角人类操作数据集（26.7 TB，LeRobot v3 格式），整合五大开源第一视角语料并统一双臂末端动作表征，在 Hugging Face 近 30 天下载量突破 98.4 万次。",
+    "paperUrl": "https://arxiv.org/abs/2611.06817",
+    "datasetUrl": "https://huggingface.co/datasets/DAGroup-PKU/Open-HumanWAM-50K",
+    "dataUpdated": "2026-12-13"
   }
 ]

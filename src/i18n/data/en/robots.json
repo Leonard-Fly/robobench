@@ -2226,5 +2226,27 @@
       "Industrial flexible assembly & bimanual service tasks"
     ],
     "description": "SynapX OctoH-Hand is a 23-active-DoF biomimetic dexterous hand combining 28 actuators in a hybrid tendon/forearm direct-drive layout with 1,900+ tactile units and a 1,000-hour target MTBF."
+  },
+  "inspire-rh5mk1": {
+    "description": "Inspire RH5MK1 is a 22-DOF fully direct-drive five-finger dexterous hand launched globally by Inspire Robots in December 2026, featuring independent movement of all five digits, 90° active thumb rotation, 0.005 N fingertip 6-axis force sensing, and full-palm flexible tactile sensing.",
+    "highlights": [
+      "22-DOF fully direct-drive five-finger anthropomorphic structure with 90° active thumb rotation",
+      "Integrates closed-loop joint position control, 0.005 N resolution 6D fingertip force sensing, and flexible palm tactile sensing",
+      "Debuted at IROS 2026 in September and launched for global sales on December 11, 2026",
+      "Completes Inspire Robots' strategic layout across linkage, tendon-hybrid, and direct-drive pathways"
+    ],
+    "applications": [
+      "Contact-rich fine manipulation",
+      "Embodied AI data collection and policy training",
+      "Research and physical robot verification"
+    ],
+    "specs": {
+      "speed_note": "Independent five-finger movement with 90° active thumb rotation",
+      "drive_type": "Fully direct-drive (closed-loop joint position control)",
+      "tactile": "6D fingertip force sensing (0.005 N resolution) + full-palm flexible tactile sensing",
+      "interface": "Industrial & research communication interfaces",
+      "sdk": "Built for fine manipulation, data collection, algorithm training, and physical verification"
+    },
+    "priceNote": "Global sales launched Dec 2026; pricing available upon official inquiry"
   }
 }

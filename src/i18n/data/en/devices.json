@@ -433,5 +433,27 @@
       "target_embodiment": "23-DoF SynapX OctoH-Hand & general multi-fingered hands",
       "output_data": "Wide-FOV egocentric video + normalized sEMG intent + 23-DoF finger kinematics"
     }
+  },
+  "agibot-omniglove": {
+    "description": "AGIBOT OmniGlove (and OmniGlove Pro) is a high-precision dexterous-hand teleoperation and multimodal data collection glove combining 6 EMF sensors and 7 IMUs for ≤1 mm position accuracy and <10 ms latency, with the Pro edition adding 746 time-aligned full-palm tactile points per hand.",
+    "highlights": [
+      "6 EMF + 7 IMU sensor fusion delivers ≤1 mm position accuracy, ≤1.5° orientation accuracy, and <10 ms latency",
+      "OmniGlove Pro integrates 746 tactile sensing points across 17 zones per hand (<3 mm spatial, 0.1 N force resolution)",
+      "Built-in anti-magnetic interference rejection keeps dual-hand tracking stable around metal objects (10–15 s calibration)",
+      "Bundled host software unifies visualization, calibration, recording, replay, and real-time teleoperation"
+    ],
+    "applications": [
+      "Contact-rich dexterous manipulation data collection",
+      "Single/bimanual dexterous-hand teleoperation",
+      "HRI and visuotactile policy training"
+    ],
+    "specs": {
+      "device_type": "EMF + IMU motion-capture & full-palm tactile data glove",
+      "tracking_method": "6 EMF + 7 IMU fusion with anti-magnetic rejection (≤1 mm / ≤1.5° typical accuracy)",
+      "sensors": "6 EMF (125 Hz) + 7 IMU (1000 Hz); Pro adds 746-point full-palm tactile array across 17 zones (0–20 N, 0.1 N res.)",
+      "robot_free": "Supports standalone human capture as well as real-time single/dual-hand teleoperation",
+      "target_embodiment": "AGIBOT OmniHand 3 / 3 Lite / 3 Ultra and multi-DOF dexterous hands",
+      "output_data": "21 joint angles + 21 keypoints + 5 fingertip poses + time-aligned 746-point tactile stream (<10 ms latency)"
+    }
   }
 }
