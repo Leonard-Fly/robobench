@@ -304,5 +304,32 @@
       "3,700 multi-brand AGVs centrally scheduled at BMW Brilliance",
       "Integrated vision, robotic arms, and AMR fleet coordination"
     ]
+  },
+  "seres-airob-superfactory-humanoid-loop": {
+    "title": "SERES AIROB Humanoids Enter Superfactory Production Lines in Closed-Loop Data & Hardware Validation",
+    "summary": "AIROB humanoid robots have entered live production workflows inside SERES' superfactory, establishing an engineering loop of line deployment, real-world data capture, hardware validation, and OTA-driven capability upgrades.",
+    "metrics": [
+      "Operating continuously on live SERES superfactory tasks",
+      "Closed-loop workflow: deploy, capture data, validate hardware, iterate",
+      "Backed by industrial durability testing and full-fleet OTA"
+    ]
+  },
+  "agibot-g2-lingyi-aoi-line-one-week": {
+    "title": "AGIBOT Genie G2 Joins Lingyi iTech AOI Inspection Line, Cutting Deployment Time From 1 Month to 1 Week",
+    "summary": "AGIBOT's Genie G2 wheeled embodied robot has gone live on Lingyi iTech's AOI dimensional inspection line, with customer-led deployment reducing integration cycle time from one month to one week.",
+    "metrics": [
+      "Deployment cycle compressed from 1 month to 1 week",
+      "Live integration on AOI dimensional inspection line",
+      "Customer-led autonomous line deployment and changeover"
+    ]
+  },
+  "zerith-commercial-district-retail-robot": {
+    "title": "Zerith Embodied Robots Achieve >90% Grasp Success and 20s Fulfillment in Commercial Retail Districts",
+    "summary": "Zerith's embodied retail robots are operating commercially in shopping-district environments, achieving over 90% grasp success rates and 20-second order fulfillment times.",
+    "metrics": [
+      ">90% grasp success rate in live retail environments",
+      "20-second single-order fulfillment cycle time",
+      "Sustained operation in unstructured commercial spaces"
+    ]
   }
 }

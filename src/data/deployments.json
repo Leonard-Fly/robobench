@@ -1,5 +1,65 @@
 [
   {
+    "id": "zerith-commercial-district-retail-robot",
+    "title": "零次方具身机器人商业落地商圈零售场景：抓取成功率超 90%、履约耗时仅 20 秒",
+    "summary": "零次方具身机器人在真实商圈零售服务场景实现稳定商业化运营，面对多样化商品与真实人流环境，实现抓取成功率超过 90%，单次订单履约耗时仅需 20 秒。",
+    "client": "Commercial Retail Districts",
+    "clientZh": "商业综合体零售场景",
+    "robotName": "Zerith Retail Robot",
+    "country": "中国",
+    "sector": "retail",
+    "stage": "commercial",
+    "date": "2026-12",
+    "metrics": [
+      "真实商圈环境抓取成功率 >90%",
+      "单次零售订单履约耗时仅 20 秒",
+      "支持非结构化商业零售高频交互"
+    ],
+    "sourceName": "中财网",
+    "sourceUrl": "https://www.cfi.net.cn/p20261213000264.html",
+    "dataUpdated": "2026-12-14"
+  },
+  {
+    "id": "agibot-g2-lingyi-aoi-line-one-week",
+    "title": "智元精灵 G2 落地领益智造 AOI 尺寸检测产线，自主部署周期从 1 个月压缩至 1 周",
+    "summary": "智元精灵 G2 轮式具身机器人正式在领益智造 AOI 尺寸检测产线实现并线运行，领益智造自主完成产线部署并把机器人的产线部署周期从原来的 1 个月大幅压缩至 1 周。",
+    "client": "Lingyi iTech (AOI Inspection Line)",
+    "clientZh": "领益智造 AOI 尺寸检测产线",
+    "robotName": "AGIBOT Genie G2",
+    "country": "中国",
+    "sector": "electronics",
+    "stage": "commercial",
+    "date": "2026-12",
+    "metrics": [
+      "产线部署周期从 1 个月压缩至 1 周",
+      "在 AOI 尺寸检测产线实现正式并线运行",
+      "支持客户自主完成产线部署与快速切换"
+    ],
+    "sourceName": "中财网 / 科创板日报",
+    "sourceUrl": "https://www.cfi.net.cn/p20261213000264.html",
+    "dataUpdated": "2026-12-14"
+  },
+  {
+    "id": "seres-airob-superfactory-humanoid-loop",
+    "title": "赛力斯 AIROB 人形机器人进驻超级工厂真实产线，跑通“进产线-收数据-验本体”闭环",
+    "summary": "赛力斯物理 AI 品牌 AIROB 旗下人形机器人已正式进入赛力斯超级工厂真实生产任务中持续工作，构建从数字仿真验证、极端耐久试验到真实产线数据回流的工程闭环，推动人形机器人从“单次完成”走向“长期稳定可用”。",
+    "client": "SERES Superfactory",
+    "clientZh": "赛力斯超级工厂",
+    "robotName": "AIROB Humanoid",
+    "country": "中国",
+    "sector": "automotive",
+    "stage": "pilot",
+    "date": "2026-12",
+    "metrics": [
+      "已在赛力斯超级工厂真实生产任务中持续运行",
+      "跑通“进产线、收数据、验本体、促提升”闭环",
+      "配备工业级耐久验证与全域 OTA 能力"
+    ],
+    "sourceName": "36氪",
+    "sourceUrl": "https://www.36kr.com/p/4111689965684482",
+    "dataUpdated": "2026-12-14"
+  },
+  {
     "id": "hikrobot-faw-toyota-bmw-brilliance-fleet",
     "title": "海康机器人移动机器人集群规模化落地一汽丰田（2,000+ 台）与华晨宝马（3,700 台统一调度）",
     "summary": "海康机器人在汽车制造主战区实现大规模商业部署，在一汽丰田多个生产基地累计投入超 2,000 台移动机器人，并在华晨宝马通过开放生态调度软件实现 3,700 台多品牌 AGV 的统一集中调度。",

@@ -1,5 +1,81 @@
 [
   {
+    "id": "seres-launches-airob-physical-ai-brand-2026-12-14",
+    "title": "赛力斯正式发布物理 AI 品牌 AIROB，旗下人形机器人已入驻赛力斯超级工厂",
+    "summary": "12 月 14 日，赛力斯正式发布物理 AI 品牌 AIROB，将智能汽车积累的整车工程、感知与控制能力迁移至具身智能体。目前 AIROB 人形机器人已进入赛力斯超级工厂真实产线持续作业，并预告将于 12 月 17 日发布消费级四足机器人。",
+    "company": "SERES / AIROB",
+    "companyZh": "赛力斯 / AIROB",
+    "country": "中国",
+    "category": "commercial",
+    "publishedAt": "2026-12-14",
+    "sourceName": "36氪",
+    "sourceUrl": "https://www.36kr.com/p/4111689965684482",
+    "tags": [
+      "赛力斯",
+      "AIROB",
+      "物理AI",
+      "超级工厂"
+    ],
+    "dataUpdated": "2026-12-14"
+  },
+  {
+    "id": "dnp-atom-humanoid-robot-mou-japan-2026-12-14",
+    "title": "大日本印刷（DNP）与日本人形机器人初创 Atom 签署合作备忘录，联合攻关 AI、触觉膜与安全认证",
+    "summary": "12 月 14 日，大日本印刷（DNP）与东京人形机器人公司 Atom 签署合作备忘录（MOU），围绕物理 AI（Brain）、防水防尘外皮与薄膜触觉传感器（Body）及设备安全认证（Trust）三大方向展开合作，并在筑波 FIO Lab 及 DNP 现场开展制造、物流与零售场景实测。",
+    "company": "DNP & Atom Inc.",
+    "companyZh": "大日本印刷 / Atom",
+    "country": "日本",
+    "category": "commercial",
+    "publishedAt": "2026-12-14",
+    "sourceName": "ITBusinessToday / Jiji Press",
+    "sourceUrl": "https://itbusinesstoday.com/industrial-tech/manufacturing/dnp-atom-humanoid-robot-mou-targets-ai-components-and-security/",
+    "tags": [
+      "DNP",
+      "Atom",
+      "日本人形机器人",
+      "薄膜触觉"
+    ],
+    "dataUpdated": "2026-12-14"
+  },
+  {
+    "id": "faraday-future-exits-ev-focuses-robotics-2026-12-14",
+    "title": "法拉第未来宣布整体出售整车制造业务，正式退出造车并聚焦 Physical AI 机器人产业链",
+    "summary": "12 月 14 日，Faraday Future（法拉第未来）宣布已签约美国投行启动整车业务及资产公开出售，正式退出整车制造领域，将资金与研发资源全面聚焦于 Physical AI 机器人产业链技术及 AI 视舱应用业务。",
+    "company": "Faraday Future",
+    "companyZh": "法拉第未来",
+    "country": "美国",
+    "category": "commercial",
+    "publishedAt": "2026-12-14",
+    "sourceName": "大河财立方",
+    "sourceUrl": "https://www.dahecube.com/article/295738.html",
+    "tags": [
+      "法拉第未来",
+      "战略转型",
+      "Physical AI",
+      "机器人产业链"
+    ],
+    "dataUpdated": "2026-12-14"
+  },
+  {
+    "id": "fengli-dexterous-hand-reducer-95pct-yield-2026-12-14",
+    "title": "丰立智能灵巧手减速器良率稳定突破 95% 具备批量交付能力，完成 7.22 亿元定增扩产",
+    "summary": "12 月 14 日披露信息显示，丰立智能在精密传动核心部件领域取得关键进展，其灵巧手减速器产品良率已稳定保持在 95% 以上并具备批量交付能力；同时公司完成 7.22 亿元定增募资，为机器人核心零部件产能扩建提供支撑。",
+    "company": "Fengli Intelligent",
+    "companyZh": "丰立智能",
+    "country": "中国",
+    "category": "funding",
+    "publishedAt": "2026-12-14",
+    "sourceName": "搜狐财经",
+    "sourceUrl": "https://m.sohu.com/a/1114466539_122014422",
+    "tags": [
+      "丰立智能",
+      "灵巧手减速器",
+      "定增扩产",
+      "核心零部件"
+    ],
+    "dataUpdated": "2026-12-14"
+  },
+  {
     "id": "lg-display-real-face-humanoid-ces-2026-12-12",
     "title": "LG Display 将在 CES 2027 展出全球首款人形机器人专用 8 英寸“Real-Face”光场表情屏",
     "summary": "12 月 12 日，LG Display 宣布将在 CES 2027 展出获机器人门类创新奖的 8 英寸裸眼 3D 光场显示屏，无需改动机器人头部结构即可通过软件实时切换 3D 面部表情与数字形象，并内置眼动追踪保持与交互者的眼神接触。",
