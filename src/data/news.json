@@ -1,5 +1,62 @@
 [
   {
+    "id": "lingyi-itech-five-robot-bases-mass-production-2026-12-15",
+    "title": "领益智造北京、成都、郑州、东莞及海外五大机器人基地组装产线正式投产并量产交付",
+    "summary": "12 月 15 日，领益智造在投资者互动平台披露，其在北京、成都、郑州、东莞及海外布局的机器人基地组装产线已正式投产，并开始量产交付人形机器人核心零部件、关节模组及整机产品，定位“三位一体”全球具身智能硬件制造商。",
+    "company": "Lingyi iTech",
+    "companyZh": "领益智造",
+    "country": "中国",
+    "category": "commercial",
+    "publishedAt": "2026-12-15",
+    "sourceName": "格隆汇 / TradingView",
+    "sourceUrl": "https://tw.tradingview.com/news/gelonghui:75825f06bacdf:0/",
+    "tags": [
+      "领益智造",
+      "人形机器人量产",
+      "关节模组",
+      "整机组装"
+    ],
+    "dataUpdated": "2026-12-15"
+  },
+  {
+    "id": "cyberhero-engineai-robot-sports-arena-2026-12-15",
+    "title": "英雄体育（Hero Esports）联合众擎机器人推出 CyberHero 全球机器人竞技体育平台",
+    "summary": "12 月 15 日，Hero Esports 联合众擎机器人（EngineAI）宣布推出全球机器人竞技平台 CyberHero，通过现场竞技与赛事娱乐将众擎新一代机器人运动控制与具身智能技术从实验室带入体育竞技场。",
+    "company": "Hero Esports & EngineAI",
+    "companyZh": "英雄体育 / 众擎机器人",
+    "country": "中国",
+    "category": "commercial",
+    "publishedAt": "2026-12-15",
+    "sourceName": "PR Newswire / Manila Times",
+    "sourceUrl": "https://www.manilatimes.net/2026/12/15/tmt-newswire/pr-newswire/cyberhero-brings-engineais-new-robotic-sports-technology-to-life/2490172",
+    "tags": [
+      "众擎机器人",
+      "Hero Esports",
+      "CyberHero",
+      "机器人赛事"
+    ],
+    "dataUpdated": "2026-12-15"
+  },
+  {
+    "id": "cynlr-tech-mahindra-adaptive-robots-2026-12-15",
+    "title": "CynLr 联合 Tech Mahindra 推进自适应 AI 工业机器人落地，15 秒学习新物体操作",
+    "summary": "12 月 15 日报道，印度机器人企业 CynLr 与 IT 服务巨头 Tech Mahindra 达成市场合作，结合 CynLr 的 Object Intelligence 软件与 Tech Mahindra 的工厂集成能力，将无需大规模预训练、约 15 秒即可学习新物体的自适应机器人推向汽车、半导体、航空航天与仓储产线。",
+    "company": "CynLr & Tech Mahindra",
+    "companyZh": "CynLr / Tech Mahindra",
+    "country": "印度",
+    "category": "commercial",
+    "publishedAt": "2026-12-15",
+    "sourceName": "Peepals Business",
+    "sourceUrl": "https://peepalsglobal.com/business/article/cynlr-tech-mahindra-partnership-object-intelligence-ai-robots-factory-automation-2026-12-15",
+    "tags": [
+      "CynLr",
+      "Tech Mahindra",
+      "工业机器人",
+      "自适应装配"
+    ],
+    "dataUpdated": "2026-12-15"
+  },
+  {
     "id": "seres-launches-airob-physical-ai-brand-2026-12-14",
     "title": "赛力斯正式发布物理 AI 品牌 AIROB，旗下人形机器人已入驻赛力斯超级工厂",
     "summary": "12 月 14 日，赛力斯正式发布物理 AI 品牌 AIROB，将智能汽车积累的整车工程、感知与控制能力迁移至具身智能体。目前 AIROB 人形机器人已进入赛力斯超级工厂真实产线持续作业，并预告将于 12 月 17 日发布消费级四足机器人。",
@@ -74,6 +131,25 @@
       "核心零部件"
     ],
     "dataUpdated": "2026-12-14"
+  },
+  {
+    "id": "yizhuang-2027-humanoid-half-marathon-rules-2026-12-14",
+    "title": "北京亦庄公布 2027 人形机器人半程马拉松时间与“一机到底”新规：竞速组取消遥控",
+    "summary": "12 月 14 日，北京亦庄宣布 2027 年人形机器人半程马拉松拟于 4 月 18 日举办，并出台“一机到底”新规：取消备用机器人、每台机器必须独立跑完全程，且竞速组不再允许人工遥控，倒逼全自主导航与长续航可靠性提升。",
+    "company": "Beijing E-Town",
+    "companyZh": "北京亦庄",
+    "country": "中国",
+    "category": "policy",
+    "publishedAt": "2026-12-14",
+    "sourceName": "搜狐财经",
+    "sourceUrl": "https://m.sohu.com/a/1115231784_120988576",
+    "tags": [
+      "北京亦庄",
+      "人形机器人马拉松",
+      "全自主",
+      "赛事规则"
+    ],
+    "dataUpdated": "2026-12-15"
   },
   {
     "id": "lg-display-real-face-humanoid-ces-2026-12-12",

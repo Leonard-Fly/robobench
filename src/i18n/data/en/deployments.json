@@ -331,5 +331,23 @@
       "20-second single-order fulfillment cycle time",
       "Sustained operation in unstructured commercial spaces"
     ]
+  },
+  "lingyi-itech-five-bases-humanoid-manufacturing": {
+    "title": "Lingyi iTech Launches Mass Production of Humanoid Joint Modules and Full Systems Across Five Bases",
+    "summary": "Lingyi iTech's robotics assembly lines in Beijing, Chengdu, Zhengzhou, Dongguan, and overseas have entered commercial production, delivering precision parts, joint modules, and complete humanoid assemblies for global OEMs.",
+    "metrics": [
+      "Five robotics assembly bases now in formal production",
+      "Mass delivery of core components, joint modules, and full robots",
+      "End-to-end ODM manufacturing from machining to final assembly"
+    ]
+  },
+  "cynlr-tech-mahindra-factory-automation-rollout": {
+    "title": "CynLr and Tech Mahindra Roll Out Adaptive AI Robots Across Auto, Semi, and Aerospace Factories",
+    "summary": "CynLr and Tech Mahindra are deploying Object Intelligence-powered adaptive robots for screw fitting, unpackaging, assembly, and maintenance across automotive, semiconductor, aerospace, and warehouse sites, learning new objects in ~15 seconds.",
+    "metrics": [
+      "~15-second new-object adaptation without large training datasets",
+      "Covers screw fitting, unpackaging, assembly, and maintenance",
+      "Global factory integration and support via Tech Mahindra"
+    ]
   }
 }

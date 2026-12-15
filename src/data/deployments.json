@@ -1,5 +1,45 @@
 [
   {
+    "id": "cynlr-tech-mahindra-factory-automation-rollout",
+    "title": "CynLr × Tech Mahindra 自适应 AI 机器人推向汽车、半导体与航空制造产线",
+    "summary": "CynLr 与 Tech Mahindra 联合在汽车、家电、半导体、航空航天及仓储客户现场部署基于 Object Intelligence 的自适应双臂视觉机器人，执行螺丝拧紧、拆包、部件装配与维保任务，可在约 15 秒内适应新物体。",
+    "client": "Auto, Semiconductor & Aerospace Manufacturers",
+    "clientZh": "汽车、半导体及航空航天制造企业",
+    "robotName": "CynLr Object Intelligence Robot",
+    "country": "印度",
+    "sector": "manufacturing",
+    "stage": "pilot",
+    "date": "2026-12",
+    "metrics": [
+      "约 15 秒快速学习新物体，无需大规模预训练数据集",
+      "覆盖拧紧、拆包、部件装配与工厂维保任务",
+      "Tech Mahindra 提供全球工厂咨询与系统集成落地"
+    ],
+    "sourceName": "Peepals Business",
+    "sourceUrl": "https://peepalsglobal.com/business/article/cynlr-tech-mahindra-partnership-object-intelligence-ai-robots-factory-automation-2026-12-15",
+    "dataUpdated": "2026-12-15"
+  },
+  {
+    "id": "lingyi-itech-five-bases-humanoid-manufacturing",
+    "title": "领益智造五大机器人基地正式投产，规模化量产交付人形机器人关节模组与整机",
+    "summary": "领益智造在北京、成都、郑州、东莞及海外打造的机器人基地组装产线正式投入商业化运行，面向头部具身智能终端厂商提供从精密机加工件、关节模组、灵巧手到整机 ODM 组装的一站式量产交付。",
+    "client": "Global Embodied AI OEMs (Lingyi iTech Bases)",
+    "clientZh": "全球具身智能终端厂商（领益智造五大基地）",
+    "robotName": "Humanoid Modules & OEM Systems",
+    "country": "中国",
+    "sector": "manufacturing",
+    "stage": "commercial",
+    "date": "2026-12",
+    "metrics": [
+      "北京、成都、郑州、东莞及海外五大基地组装产线正式投产",
+      "量产交付人形机器人核心零部件、关节模组及整机",
+      "提供机加工件到总成组装的一站式硬件制造"
+    ],
+    "sourceName": "格隆汇 / TradingView",
+    "sourceUrl": "https://tw.tradingview.com/news/gelonghui:75825f06bacdf:0/",
+    "dataUpdated": "2026-12-15"
+  },
+  {
     "id": "zerith-commercial-district-retail-robot",
     "title": "零次方具身机器人商业落地商圈零售场景：抓取成功率超 90%、履约耗时仅 20 秒",
     "summary": "零次方具身机器人在真实商圈零售服务场景实现稳定商业化运营，面对多样化商品与真实人流环境，实现抓取成功率超过 90%，单次订单履约耗时仅需 20 秒。",
