@@ -1821,5 +1821,44 @@
     "description": "Kairos 3.2（开悟世界模型 3.2）是大晓机器人于 2026 年 12 月开源的物理智能体原生世界动作基础模型，作为双脑协同中的端侧 System 1 实时闭环运行，具备零样本泛化与上下文学习能力，并实现国产芯片 Day-0 适配。",
     "paperUrl": "https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/202612/t20261210_268582.html",
     "dataUpdated": "2026-12-13"
+  },
+  {
+    "id": "pi1",
+    "name": "π1 (pi-one)",
+    "kind": "vla",
+    "org": "Physical Intelligence",
+    "orgZh": "Physical Intelligence",
+    "country": "美国",
+    "releaseDate": "2026-12",
+    "openSource": false,
+    "license": "商业闭源（API 早期测试计划开放）",
+    "specs": {
+      "params_b": null,
+      "architecture": "Action-Native 多模态预训练 + Mixture of Transformers（VLM 理解主干 + Flow Matching 动作/视频生成专家 + Value/Q 强化学习专家）",
+      "backbone": "Qwen3-8B 纯语言基座（视觉编码器从头训练）",
+      "action_head": "Flow Matching 连续动作与未来视频联合生成 + 优势条件 RL（异步双层任务/运动推理）",
+      "control_freq_hz": null,
+      "training_data": "互联网图文视频 + 大规模跨本体真机交互数据 + 未来视频联合预测",
+      "embodiments": "双臂移动操作机器人、多种未见仿真及真机本体",
+      "cross_embodiment": "极强，零样本跨本体迁移在 8 个未见仿真机器人达 70%（前代 5%），2 个未见真机机器人达 95%（前代 31%）",
+      "benchmark_note": "物理任务时间跨度（50% 进度点）达 6 分 53 秒（π0.7 为 39s、π0.5 为 8s、GPT-6.2 Astra 为 32s、Claude Fable 5.2 为 20s）；长程任务吞吐 9.8 次/小时、进度 78.7%",
+      "deploy_note": "通过 API 面向早期测试合作伙伴开放；同期完成超 15 亿美元融资，估值 206 亿美元"
+    },
+    "highlights": [
+      "首创 Action-Native 多模态预训练：从 Qwen3-8B 纯语言基座出发，将机器人动作与图像、视频、语言作为一等模态联合训练",
+      "物理任务时间跨度跃升至 6 分 53 秒，约为前代 π0.7（39 秒）的 10 倍，远超同期通用模型",
+      "引入任务级与运动级双层异步推理、视频预测联合训练及优势条件强化学习（Value/Q 专家）",
+      "23 分钟线束焊接平均进度 52%、22 分钟陌生厨房烹饪进度 77%、5 小时电商装箱进度 92%",
+      "零样本跨本体泛化能力突出：未见仿真本体 70%（vs 5%）、未见真机本体 95%（vs 31%）"
+    ],
+    "applications": [
+      "长程复杂指令规划与执行（厨房、家政、分拣）",
+      "工业线束焊接与精密装配",
+      "电商订单装箱与跨本体通用控制"
+    ],
+    "description": "π1 是 Physical Intelligence 于 2026 年 12 月 16 日发布的下一代通用机器人基础模型，放弃传统在预训练 VLM 上微调动作头的做法，转而采用 Action-Native 多模态预训练与 Mixture of Transformers 架构，将连续自律任务时间跨度提升至 6 分 53 秒。",
+    "paperUrl": "https://www.pi.website/download/pi1.pdf",
+    "codeUrl": "https://www.pi.website/pi1",
+    "dataUpdated": "2026-12-17"
   }
 ]

@@ -1171,5 +1171,30 @@
       "use_case": "Real-time edge physical agent execution, zero-shot transfer, and in-context learning",
       "benchmark_note": "Zero-shot success on 8 unseen real-robot tasks; topped 5 major benchmarks; Day-0 domestic GPU support"
     }
+  },
+  "pi1": {
+    "description": "π1 is Physical Intelligence's next-generation general-purpose robot foundation model released on December 16, 2026. Replacing the conventional VLM-plus-action-head recipe with action-native multimodal pretraining and a Mixture of Transformers architecture, it expands the autonomous physical task horizon to 6 minutes 53 seconds.",
+    "highlights": [
+      "Action-native multimodal pretraining built from a pure Qwen3-8B language backbone with vision encoder trained from scratch",
+      "50% task-progress horizon reaches 6 min 53 sec (~10x π0.7 at 39s; vs. GPT-6.2 Astra 32s, Claude Fable 5.2 20s)",
+      "Combines asynchronous task/motion reasoning, video co-training, and advantage-conditioned RL (Value/Q expert)",
+      "Strong long-horizon performance: 52% on 23-min wire-harness soldering, 77% on 22-min cooking, 92% on 5-hour packing",
+      "Zero-shot cross-embodiment jump: 70% on 8 unseen sim robots (vs. 5%) and 95% on 2 unseen real robots (vs. 31%)"
+    ],
+    "applications": [
+      "Long-horizon multi-step household and kitchen tasks",
+      "Industrial wire-harness soldering and fine assembly",
+      "E-commerce packing and cross-embodiment robot control"
+    ],
+    "specs": {
+      "architecture": "Action-native multimodal pretraining + Mixture of Transformers (VLM backbone + Flow Matching action/video expert + Value/Q RL expert)",
+      "backbone": "Qwen3-8B pure language model (vision encoder trained from scratch)",
+      "action_head": "Flow Matching joint action & future-video generation + advantage-conditioned RL (asynchronous task/motion reasoning)",
+      "training_data": "Web image/video/text data + large-scale multi-embodiment real-robot interaction data + future-video co-training",
+      "embodiments": "Bimanual mobile manipulation robots, diverse unseen sim and real embodiments",
+      "cross_embodiment": "Very strong; zero-shot progress rose to 70% on 8 unseen sim robots (from 5%) and 95% on 2 unseen real robots (from 31%)",
+      "benchmark_note": "6m53s 50% task-progress horizon (π0.7: 39s, π0.5: 8s, GPT-6.2 Astra: 32s, Claude Fable 5.2: 20s); 9.8 successes/hr and 78.7% progress on long-horizon tasks",
+      "deploy_note": "Early-access partner API; announced alongside a $1.5B+ round valuing PI at $20.6B"
+    }
   }
 }
