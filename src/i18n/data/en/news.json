@@ -809,5 +809,25 @@
   "yizhuang-2027-humanoid-half-marathon-rules-2026-12-14": {
     "title": "Beijing E-Town Sets April 18, 2027 for Humanoid Half-Marathon With No-Swap, No-Teleop Racing Rules",
     "summary": "On December 14, Beijing E-Town announced the 2027 Humanoid Robot Half-Marathon for April 18, introducing strict single-robot completion rules with no backup swaps and banning remote control in the racing division."
+  },
+  "physical-intelligence-pi1-and-1-5b-funding-2026-12-16": {
+    "title": "Physical Intelligence Unveils π1 Model and Raises Over $1.5B at a $20.6B Valuation",
+    "summary": "On December 16, Physical Intelligence launched its action-native foundation model π1—reaching a 6-minute-53-second physical task horizon (~10x π0.7)—alongside a $1.5B+ funding round led by Avenir and Lux Capital valuing the company at $20.6B."
+  },
+  "agility-digit-5-300m-orders-usaf-gxo-2026-12-16": {
+    "title": "Agility Robotics Reports $300M+ in Digit 5 Orders, Expands GXO Footprint, and Enters U.S. Air Force Inspection",
+    "summary": "On December 16, Agility Robotics (Nasdaq: AGLT) disclosed over $300M in committed multi-year orders for Digit 5 (NVIDIA IGX Thor, Nyobolt 9-minute fast charging, debuting at CES 2027), expanded its CAP pipeline to 40 customers, added two GXO sites, and partnered with Asylon on a U.S. Air Force contract."
+  },
+  "mantis-reflex-engine-safety-stack-2026-12-16": {
+    "title": "Mantis Robotics Opens Reflex Engine Certified Safety Stack to Third-Party Humanoid Makers",
+    "summary": "On December 16, Mantis Robotics began licensing its three-layer Reflex Engine safety stack—featuring 9 m omnidirectional person detection, edge compute, and SafetyCore validated to ISO 13849/10218 Performance Level d—for fenceless humanoid and mobile manipulator operation up to 10 m/s."
+  },
+  "abb-omnicore-robotdriver-ros2-python-2026-12-15": {
+    "title": "ABB Launches OmniCore RobotDriver Opening Industrial Robots to ROS 2, C++, and Python Developers",
+    "summary": "On December 15, ABB Robotics introduced OmniCore RobotDriver, exposing its industrial robots and cobots via native C++, Python, and an official ROS 2 driver for real-time control streaming, high-frequency AI data capture, teleoperation, and inference."
+  },
+  "boston-dynamics-veho-spot-parcel-delivery-2026-12-15": {
+    "title": "Boston Dynamics and Veho Pilot Spot Quadrupeds for Doorstep Parcel Delivery in Boston",
+    "summary": "On December 15, Boston Dynamics and Veho launched a Boston-area pilot using Spot robots to carry parcels from delivery vans to doorsteps alongside human drivers, targeting expanded deployment in 2027."
   }
 }

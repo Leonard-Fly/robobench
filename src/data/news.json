@@ -1,5 +1,65 @@
 [
   {
+    "id": "physical-intelligence-pi1-and-1-5b-funding-2026-12-16",
+    "title": "Physical Intelligence 发布新一代模型 π1 并完成超 15 亿美元融资，估值达 206 亿美元",
+    "summary": "12 月 16 日，Physical Intelligence 正式发布采用 Action-Native 多模态预训练的下一代通用机器人模型 π1（物理任务时间跨度达 6 分 53 秒，约为前代 π0.7 的 10 倍），并同期完成由 Avenir 与 Lux Capital 领投的超 15 亿美元融资，估值升至 206 亿美元。",
+    "company": "Physical Intelligence",
+    "companyZh": "Physical Intelligence",
+    "country": "美国",
+    "category": "funding",
+    "publishedAt": "2026-12-16",
+    "sourceName": "Physical Intelligence / BigGo Finance",
+    "sourceUrl": "https://www.pi.website/pi1",
+    "tags": [
+      "Physical Intelligence",
+      "π1",
+      "融资",
+      "VLA"
+    ],
+    "dataUpdated": "2026-12-17"
+  },
+  {
+    "id": "agility-digit-5-300m-orders-usaf-gxo-2026-12-16",
+    "title": "Agility Robotics 披露 Digit 5 获超 3 亿美元多年承诺订单，并拓展 GXO 新仓与美国空军合作",
+    "summary": "12 月 16 日，上市人形机器人企业 Agility Robotics（Nasdaq: AGLT）发布业务更新：Digit 5（搭载 NVIDIA IGX Thor 与 Nyobolt 9 分钟快充）已获超 3 亿美元多年承诺订单并将在 CES 2027 首次公开亮相；CAP 客户管线扩至 40 家，GXO 新增北卡与田纳西两仓，同时联合 Asylon 切入美国空军飞机巡检。",
+    "company": "Agility Robotics",
+    "companyZh": "Agility Robotics",
+    "country": "美国",
+    "category": "commercial",
+    "publishedAt": "2026-12-16",
+    "sourceName": "GlobeNewswire",
+    "sourceUrl": "https://www.globenewswire.com/news-release/2026/12/16/3423124/0/en/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai.html",
+    "tags": [
+      "Agility Robotics",
+      "Digit 5",
+      "GXO",
+      "商业订单"
+    ],
+    "relatedRobotIds": [
+      "agility-digit"
+    ],
+    "dataUpdated": "2026-12-17"
+  },
+  {
+    "id": "mantis-reflex-engine-safety-stack-2026-12-16",
+    "title": "Mantis Robotics 向外部人形与移动操作厂商开放 Reflex Engine 安全栈授权",
+    "summary": "12 月 16 日，加州 Mantis Robotics 宣布向第三方人形机器人与移动操作机器人制造商开放三层 Reflex Engine 安全架构（STAR 9 米全向感知 + Edge Compute + SafetyCore 安全控制器），通过 ISO 13849 与 ISO 10218 PL d 认证，支持无围栏最高 10 m/s 高速人机协作。",
+    "company": "Mantis Robotics",
+    "companyZh": "Mantis Robotics",
+    "country": "美国",
+    "category": "technical",
+    "publishedAt": "2026-12-16",
+    "sourceName": "Emergent",
+    "sourceUrl": "https://emergent.sh/news/mantis-reflex-engine-safety-stack-humanoid-makers",
+    "tags": [
+      "Mantis Robotics",
+      "安全栈",
+      "ISO 10218",
+      "无围栏协作"
+    ],
+    "dataUpdated": "2026-12-17"
+  },
+  {
     "id": "lingyi-itech-five-robot-bases-mass-production-2026-12-15",
     "title": "领益智造北京、成都、郑州、东莞及海外五大机器人基地组装产线正式投产并量产交付",
     "summary": "12 月 15 日，领益智造在投资者互动平台披露，其在北京、成都、郑州、东莞及海外布局的机器人基地组装产线已正式投产，并开始量产交付人形机器人核心零部件、关节模组及整机产品，定位“三位一体”全球具身智能硬件制造商。",
@@ -55,6 +115,47 @@
       "自适应装配"
     ],
     "dataUpdated": "2026-12-15"
+  },
+  {
+    "id": "abb-omnicore-robotdriver-ros2-python-2026-12-15",
+    "title": "ABB 推出 OmniCore RobotDriver，向 ROS 2、C++ 与 Python 开发者全面开放实时控制接口",
+    "summary": "12 月 15 日，ABB 机器人发布 OmniCore RobotDriver 客户端库，为旗下工业机器人与协作机器人提供原生 C++、Python 与官方 ROS 2 驱动，支持实时位置指令流、AI 训练高频运动数据采集、遥操作及自然语言指令推理。",
+    "company": "ABB Robotics",
+    "companyZh": "ABB 机器人",
+    "country": "瑞士",
+    "category": "technical",
+    "publishedAt": "2026-12-15",
+    "sourceName": "ABB Official News",
+    "sourceUrl": "https://www.abb.com/global/en/news/141074/cstmr-abb-robotics-launches-omnicore-robotdriver-expanding-access-for-physical-ai-developers",
+    "tags": [
+      "ABB",
+      "OmniCore",
+      "ROS 2",
+      "Physical AI"
+    ],
+    "dataUpdated": "2026-12-17"
+  },
+  {
+    "id": "boston-dynamics-veho-spot-parcel-delivery-2026-12-15",
+    "title": "波士顿动力联合 Veho 在波士顿社区试点 Spot 四足机器人末端包裹配送",
+    "summary": "12 月 15 日，波士顿动力与物流平台 Veho 宣布在波士顿周边社区启动 Spot 试点，与人类司机并行执行从配送车到住户门口的最后数米投递任务；初期由人工建图避开草坪与障碍物，计划 2027 年扩大部署。",
+    "company": "Boston Dynamics & Veho",
+    "companyZh": "波士顿动力 / Veho",
+    "country": "美国",
+    "category": "commercial",
+    "publishedAt": "2026-12-15",
+    "sourceName": "Boston Dynamics",
+    "sourceUrl": "https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery/",
+    "tags": [
+      "波士顿动力",
+      "Spot",
+      "Veho",
+      "末端配送"
+    ],
+    "relatedRobotIds": [
+      "boston-dynamics-spot"
+    ],
+    "dataUpdated": "2026-12-17"
   },
   {
     "id": "seres-launches-airob-physical-ai-brand-2026-12-14",

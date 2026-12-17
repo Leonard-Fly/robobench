@@ -349,5 +349,41 @@
       "Covers screw fitting, unpackaging, assembly, and maintenance",
       "Global factory integration and support via Tech Mahindra"
     ]
+  },
+  "jd-logistics-oberhausen-700-robots-europe": {
+    "title": "JD Logistics Scales Oberhausen Germany Automated Warehouse Past 700 Devices and 350K Items/Day",
+    "summary": "JD Logistics upgraded its 40,000 m² Oberhausen warehouse with over 700 automated devices—combining tote goods-to-person, shuttles, AGVs, pallet shuttles, and automated sorting—supporting up to 350,000 daily items and 15-minute order dispatch preparation.",
+    "metrics": [
+      "700+ automated devices across a 40,000 m² facility",
+      "Up to 350,000 inbound/outbound items processed per day",
+      "As fast as 15 minutes from order to dispatch readiness"
+    ]
+  },
+  "boston-dynamics-veho-spot-boston-delivery-pilot": {
+    "title": "Boston Dynamics and Veho Pilot Spot for Last-Meter Doorstep Parcel Delivery in Boston",
+    "summary": "Spot quadruped robots are piloting doorstep parcel delivery alongside Veho drivers in Boston neighborhoods, using mapped routes to avoid lawns and obstacles ahead of planned 2027 expansion.",
+    "metrics": [
+      "Live vehicle-to-doorstep parcel delivery in Boston neighborhoods",
+      "Mapped obstacle avoidance with human-only delivery opt-in",
+      "Driver training and broader rollout planned for 2027"
+    ]
+  },
+  "bristol-farms-simbe-tally-chainwide-rollout": {
+    "title": "Bristol Farms Expands Simbe Tally Shelf-Scanning Robots Chainwide With 99.78% Pricing Accuracy",
+    "summary": "Following a 7-store rollout in 2026, Bristol Farms is deploying Simbe Tally robots chainwide, citing 99.78% pricing accuracy, 98% shelf availability, and over 90% digital-order fill rates.",
+    "metrics": [
+      "Expanding from 7 trial stores to chainwide deployment",
+      "99.78% pricing accuracy and 98% shelf availability",
+      ">90% digital-order fill rate (company-reported)"
+    ]
+  },
+  "asylon-agility-digit-usaf-warner-robins": {
+    "title": "Agility Robotics and Asylon Bring Digit Humanoids to U.S. Air Force Aircraft Inspection",
+    "summary": "Under a multimillion-dollar U.S. Air Force contract awarded to Asylon, Agility Robotics will integrate Digit humanoids into aircraft inspection operations at the Warner Robins Air Logistics Complex.",
+    "metrics": [
+      "Backed by a multimillion-dollar U.S. Air Force contract",
+      "Expands humanoid deployment into aerospace & defense inspection",
+      "Integrated jointly with Asylon Robotics"
+    ]
   }
 }

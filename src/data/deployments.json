@@ -1,5 +1,87 @@
 [
   {
+    "id": "asylon-agility-digit-usaf-warner-robins",
+    "title": "Agility Digit 切入美国空军基地：联合 Asylon 在华纳罗宾斯航空物流中心开展飞机巡检",
+    "summary": "Agility Robotics 与安全机器人公司 Asylon 达成合作，后者已获数百万美元美国空军合同，将在华纳罗宾斯航空物流中心（Warner Robins Air Logistics Complex）集成部署 Digit 人形机器人用于飞机巡检作业。",
+    "client": "U.S. Air Force (Warner Robins Air Logistics Complex)",
+    "clientZh": "美国空军（华纳罗宾斯航空物流中心）",
+    "robotName": "Agility Digit",
+    "relatedRobotId": "agility-digit",
+    "country": "美国",
+    "sector": "logistics",
+    "stage": "pilot",
+    "date": "2026-12",
+    "metrics": [
+      "基于数百万美元美国空军合同推进部署",
+      "人形机器人首次拓展至军用航空巡检场景",
+      "联合 Asylon 完成系统集成与基地落地"
+    ],
+    "sourceName": "GlobeNewswire",
+    "sourceUrl": "https://www.globenewswire.com/news-release/2026/12/16/3423124/0/en/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai.html",
+    "dataUpdated": "2026-12-17"
+  },
+  {
+    "id": "bristol-farms-simbe-tally-chainwide-rollout",
+    "title": "Bristol Farms 全连锁扩部署 Simbe Tally 货架巡检机器人：定价准确率 99.78%",
+    "summary": "在 2026 年完成 7 家门店验证后，美国连锁超市 Bristol Farms 宣布在全部门店推广部署 Simbe 的 Tally 货架智能机器人平台；官方运营数据显示定价准确率达 99.78%、货架有货率达 98%、线上订单履约率超 90%。",
+    "client": "Bristol Farms",
+    "clientZh": "Bristol Farms 连锁超市",
+    "robotName": "Simbe Tally",
+    "country": "美国",
+    "sector": "retail",
+    "stage": "commercial",
+    "date": "2026-12",
+    "metrics": [
+      "7 店验证后启动全连锁规模化部署",
+      "定价准确率达 99.78%、货架有货率达 98%",
+      "线上数字订单履约率超 90%（企业披露口径）"
+    ],
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/bristol-farms-expands-simbe-chainwide-as-shelf-data-powers-its-stores-and-online-business-302967217.html",
+    "dataUpdated": "2026-12-17"
+  },
+  {
+    "id": "boston-dynamics-veho-spot-boston-delivery-pilot",
+    "title": "波士顿动力 Spot 在波士顿社区试点 Veho 末端包裹送达上门",
+    "summary": "波士顿动力与末端配送企业 Veho 在波士顿地区开展真实社区试点，Spot 四足机器人与快递司机协同，负责从车辆至住户门口的最后数米投递；系统初期由人工建图规避草坪障碍，支持用户选择仅人工配送，计划 2027 年扩大规模。",
+    "client": "Veho (Boston Neighborhoods)",
+    "clientZh": "Veho 物流（波士顿社区）",
+    "robotName": "Boston Dynamics Spot",
+    "relatedRobotId": "boston-dynamics-spot",
+    "country": "美国",
+    "sector": "logistics",
+    "stage": "pilot",
+    "date": "2026-12",
+    "metrics": [
+      "在真实波士顿住宅社区开展车到门协同投递",
+      "支持人工预建图避障与客户人工配送偏好选项",
+      "计划 2027 年启动司机培训并扩大部署规模"
+    ],
+    "sourceName": "Boston Dynamics",
+    "sourceUrl": "https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery/",
+    "dataUpdated": "2026-12-17"
+  },
+  {
+    "id": "jd-logistics-oberhausen-700-robots-europe",
+    "title": "京东物流升级德国奥伯豪森自动化仓：超 700 台设备运行、日处理量达 35 万件",
+    "summary": "京东集团完成德国奥伯豪森 4 万平方米仓库自动化升级，集成料箱货到人存储、穿梭车、AGV、自动分拣打包与托盘穿梭系统等超 700 台自动化设备，日出入库峰值达 35 万件，最快 15 分钟即可完成订单出库准备。",
+    "client": "JD Logistics (Oberhausen, Germany)",
+    "clientZh": "京东物流（德国奥伯豪森仓）",
+    "robotName": "G2P / Shuttles / AGV Fleet (700+)",
+    "country": "德国",
+    "sector": "logistics",
+    "stage": "commercial",
+    "date": "2026-12",
+    "metrics": [
+      "40,000 m² 仓库运行超 700 台自动化设备",
+      "日处理出入库商品峰值达 350,000 件",
+      "最快 15 分钟完成订单出库拣选准备"
+    ],
+    "sourceName": "JD Corporate Blog",
+    "sourceUrl": "https://jdcorporateblog.com/jd-com-upgrades-warehouse-automation-in-germany-to-support-joybuys-double-11-delivery-service/",
+    "dataUpdated": "2026-12-17"
+  },
+  {
     "id": "cynlr-tech-mahindra-factory-automation-rollout",
     "title": "CynLr × Tech Mahindra 自适应 AI 机器人推向汽车、半导体与航空制造产线",
     "summary": "CynLr 与 Tech Mahindra 联合在汽车、家电、半导体、航空航天及仓储客户现场部署基于 Object Intelligence 的自适应双臂视觉机器人，执行螺丝拧紧、拆包、部件装配与维保任务，可在约 15 秒内适应新物体。",
