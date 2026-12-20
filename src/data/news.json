@@ -19,6 +19,28 @@
     "dataUpdated": "2026-12-20"
   },
   {
+    "id": "x-humanoid-5yr-3b-ecosystem-fund-2026-12-19",
+    "title": "北京人形机器人创新中心启动“5 年 30 亿”开物生态扶持计划，发布天轶 3.0 与三款具身模型",
+    "summary": "12 月 19 日，北京人形机器人创新中心在亦庄“万物·生”全球生态伙伴大会上正式发布“共生计划”与“冠军之约”两大生态计划，未来 5 年拟投入 30 亿元生态扶持资金（含千台本体学术共创与 10 万 GPU 小时算力支持），并同步推出量产级轮式人形天轶 3.0 与 Pelican-VL 3.0 / TG-WGI / Pelican-Unify 2.0。",
+    "company": "X-Humanoid",
+    "companyZh": "北京人形机器人创新中心",
+    "country": "中国",
+    "category": "funding",
+    "publishedAt": "2026-12-19",
+    "sourceName": "立德机器人 / Leaderobot",
+    "sourceUrl": "https://www.leaderobot.com/news/11567",
+    "tags": [
+      "北京人形",
+      "生态扶持",
+      "天轶 3.0",
+      "具身大模型"
+    ],
+    "relatedRobotIds": [
+      "x-humanoid-tianyi-3"
+    ],
+    "dataUpdated": "2026-12-21"
+  },
+  {
     "id": "miit-9-ministries-humanoid-standards-guideline-2026-12-18",
     "title": "九部门联合发布《人形机器人产业标准体系建设指南》，明确六大重点突破领域",
     "summary": "12 月 18 日，九部门联合印发《人形机器人产业标准体系建设指南》，着力突破基础共性、类脑与智算、肢体与部组件、整机与系统、应用及安全伦理六大领域标准研制，推动标准与测试验证平台、场景示范及国际互认对接。",
@@ -55,6 +77,66 @@
       "商业应用"
     ],
     "dataUpdated": "2026-12-20"
+  },
+  {
+    "id": "nvidia-supersonic-unitree-g1-2026-12-18",
+    "title": "NVIDIA GEAR 发布 SuperSONIC：单视觉策略在宇树 G1 上实现登楼、跨房导航与抓取",
+    "summary": "12 月 18 日，NVIDIA GEAR 实验室发布 SuperSONIC 三层具身策略栈（System 0 50 Hz 全身控制器 + System 1 Qwen3.5-9B/GR00T 2 Lightning + System 2 平板/GPT-6 Astra 决策层），全部运行于宇树 G1 EDU 背包中的 Jetson Thor（推理延迟 <100 ms）。自报实验室实测结果：未见房间导航成功率 97%（178/184）、登楼 97.2%（171/176）、桌面抓取 94%、地面抓取与开关门 78%、跌倒自主起身 40/40，计划后续开源。",
+    "company": "NVIDIA GEAR",
+    "companyZh": "英伟达 GEAR 实验室",
+    "country": "美国",
+    "category": "technical",
+    "publishedAt": "2026-12-18",
+    "sourceName": "Emergent / i10X",
+    "sourceUrl": "https://emergent.sh/news/nvidia-supersonic-one-vision-policy-unitree-g1",
+    "tags": [
+      "NVIDIA",
+      "SuperSONIC",
+      "宇树 G1",
+      "Jetson Thor"
+    ],
+    "relatedRobotIds": [
+      "unitree-g1"
+    ],
+    "dataUpdated": "2026-12-21"
+  },
+  {
+    "id": "weride-first-mass-produced-rhd-robotaxi-gxr-2026-12-18",
+    "title": "文远知行全球首款前装量产右舵 Robotaxi GXR 下线，拟率先落地新加坡与香港",
+    "summary": "12 月 18 日，文远知行（WeRide）与吉利远程研究院合作开发的全球首款前装量产右舵版 Robotaxi GXR 正式下线，成为全球首家同时实现左舵与右舵前装量产的自动驾驶企业。公司计划率先部署于新加坡与中国香港，2027 年右舵车队规模达 200–300 台，并瞄准日本、英国与澳大利亚市场。",
+    "company": "WeRide",
+    "companyZh": "文远知行",
+    "country": "中国",
+    "category": "commercial",
+    "publishedAt": "2026-12-18",
+    "sourceName": "WeRide Official IR",
+    "sourceUrl": "https://ir.weride.ai/news-releases/news-release-details/weride-unveils-worlds-first-mass-produced-right-hand-drive",
+    "tags": [
+      "文远知行",
+      "Robotaxi GXR",
+      "右舵量产",
+      "出海"
+    ],
+    "dataUpdated": "2026-12-21"
+  },
+  {
+    "id": "openatom-agibot-xiong-yan-chair-2026-12-18",
+    "title": "智元联合创始人熊彦当选开放原子人形机器人开源社区工委会主席",
+    "summary": "12 月 18 日，开放原子国际开源基金会宣布，智元机器人（AGIBOT）联合创始人、联席总裁熊彦当选开放原子人形机器人开源社区工作委员会主席，推动人形机器人开源标准、生态协作与标杆应用落地。",
+    "company": "OpenAtom / AGIBOT",
+    "companyZh": "开放原子 / 智元机器人",
+    "country": "中国",
+    "category": "policy",
+    "publishedAt": "2026-12-18",
+    "sourceName": "央视网 CCTV",
+    "sourceUrl": "https://news.cctv.com/2026/12/19/ARTIbEagyv7noZO2YegaaWYO261219.shtml",
+    "tags": [
+      "开放原子",
+      "智元机器人",
+      "开源社区",
+      "行业治理"
+    ],
+    "dataUpdated": "2026-12-21"
   },
   {
     "id": "physical-intelligence-pi1-and-1-5b-funding-2026-12-16",

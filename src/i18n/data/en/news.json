@@ -841,5 +841,21 @@
   "agibot-macao-interactive-exhibition-2026-12-18": {
     "title": "AGIBOT Opens Interactive Robotics Exhibition in Macao to Expand Real-World Applications",
     "summary": "On December 18, AGIBOT announced the opening of a new interactive robotics exhibition in Macao, showcasing embodied AI systems in live interactive and service scenarios."
+  },
+  "nvidia-supersonic-unitree-g1-2026-12-18": {
+    "title": "NVIDIA GEAR Unveils SuperSONIC: Single Vision Policy Running Stairs, Navigation, and Grasping on Unitree G1",
+    "summary": "On December 18, NVIDIA GEAR introduced SuperSONIC, a three-layer stack (50 Hz System 0 whole-body controller, System 1 on Qwen3.5-9B/GR00T 2 Lightning, and System 2 via tablet app or GPT-6 Astra) running onboard a Unitree G1 EDU with Jetson Thor (<100 ms latency). Self-reported lab results include 97% unseen-room navigation (178/184), 97.2% stair flights (171/176), 94% tabletop pickups, 78% floor pickups/doors, and 40/40 fall recoveries."
+  },
+  "x-humanoid-5yr-3b-ecosystem-fund-2026-12-19": {
+    "title": "X-Humanoid Launches 5-Year, RMB 3B Kaiwu Ecosystem Program Alongside TianYi 3.0 and Three Models",
+    "summary": "At its December 19 Global Ecosystem Partner Conference in Beijing, X-Humanoid announced a 5-year, RMB 3 billion ecosystem support initiative covering 1,000 research robots and 100,000 GPU hours, unveiled alongside TianYi 3.0, Pelican-VL 3.0, TG-WGI, and Pelican-Unify 2.0."
+  },
+  "weride-first-mass-produced-rhd-robotaxi-gxr-2026-12-18": {
+    "title": "WeRide Rolls Off World's First Factory-Built Right-Hand-Drive Robotaxi GXR for Singapore and Hong Kong",
+    "summary": "On December 18, WeRide unveiled its factory-integrated mass-produced right-hand-drive Robotaxi GXR developed with Geely Farizon, targeting initial rollouts in Singapore and Hong Kong, 200–300 RHD vehicles in 2027, and future expansion into Japan, the UK, and Australia."
+  },
+  "openatom-agibot-xiong-yan-chair-2026-12-18": {
+    "title": "AGIBOT Co-Founder Xiong Yan Elected Chair of OpenAtom Humanoid Robot Open Source Committee",
+    "summary": "On December 18, the OpenAtom Open Source Foundation appointed AGIBOT co-founder and co-president Xiong Yan as Chair of its Humanoid Robot Open Source Community Working Committee to advance open standards and benchmark applications."
   }
 }

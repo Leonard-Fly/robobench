@@ -385,5 +385,23 @@
       "Expands humanoid deployment into aerospace & defense inspection",
       "Integrated jointly with Asylon Robotics"
     ]
+  },
+  "agibot-macao-interactive-exhibition-deployment": {
+    "title": "AGIBOT Opens Interactive Robotics Exhibition in Macao for Live Public & Commercial Demonstrations",
+    "summary": "AGIBOT launched a new interactive robotics exhibition in Macao on December 18, deploying embodied AI robots in live public-facing interaction and commercial showcase scenarios.",
+    "metrics": [
+      "New Macao interactive exhibition hall open to the public",
+      "Supports continuous live human-robot interaction demos",
+      "Expands commercial showcase footprint in the Greater Bay Area"
+    ]
+  },
+  "fauna-robotics-sprout-enterprise-research-deliveries": {
+    "title": "Amazon-Owned Fauna Robotics Delivers Hundreds of Sprout Humanoids to NVIDIA, Disney, and Labs",
+    "summary": "Fauna Robotics has shipped hundreds of its lightweight Sprout humanoid platforms to enterprise and research customers including NVIDIA and Disney alongside the open-source fauna-lab repo, though the company notes mass home adoption remains years away.",
+    "metrics": [
+      "Hundreds of Sprout units delivered to NVIDIA, Disney, and labs",
+      "Open-sourced fauna-lab locomotion training and simulation repo",
+      "Company acknowledges broad home readiness is still years away"
+    ]
   }
 }

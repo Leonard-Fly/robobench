@@ -1,5 +1,45 @@
 [
   {
+    "id": "fauna-robotics-sprout-enterprise-research-deliveries",
+    "title": "亚马逊旗下 Fauna Robotics 向英伟达、迪士尼等交付数百台轻量人形机器人 Sprout",
+    "summary": "亚马逊收购的轻量级人形机器人初创企业 Fauna Robotics 已向英伟达、迪士尼等企业与科研机构交付数百台 Sprout 平台（并开源 fauna-lab 仿真训练库）；不过近期公开演示中也暴露电机过热与摔倒等问题，官方坦言大规模进入家庭仍需数年。",
+    "client": "NVIDIA, Disney & Research Labs",
+    "clientZh": "英伟达、迪士尼及科研机构",
+    "robotName": "Fauna Sprout",
+    "country": "美国",
+    "sector": "retail",
+    "stage": "pilot",
+    "date": "2026-12",
+    "metrics": [
+      "已向英伟达、迪士尼等交付数百台 Sprout 硬件平台",
+      "同步开源 fauna-lab 行走策略训练代码与仿真环境",
+      "家用场景仍受可靠性限制，官方称大规模普及尚需数年"
+    ],
+    "sourceName": "新浪科技 / Fauna Robotics",
+    "sourceUrl": "https://k.sina.com.cn/article_7857201856_1d45362c001908xi1i.html?from=tech",
+    "dataUpdated": "2026-12-21"
+  },
+  {
+    "id": "agibot-macao-interactive-exhibition-deployment",
+    "title": "智元机器人（AGIBOT）澳门互动机器人展厅正式启用，面向公众开展商业化展示与交互",
+    "summary": "智元机器人在澳门开设全新互动机器人展厅，将具身智能机器人投入真实公众高频交互与商业展示场景，进一步拓展大湾区及海外窗口的服务体验与客户对接能力。",
+    "client": "AGIBOT Macao Interactive Exhibition",
+    "clientZh": "智元机器人澳门互动展厅",
+    "robotName": "AGIBOT Embodied Robots",
+    "country": "中国",
+    "sector": "retail",
+    "stage": "commercial",
+    "date": "2026-12",
+    "metrics": [
+      "澳门全新互动机器人展厅正式对外运营",
+      "支持公众高频实时人机交互与场景演示",
+      "拓展大湾区及国际化商业客户体验窗口"
+    ],
+    "sourceName": "AGIBOT Official Newsroom",
+    "sourceUrl": "https://www.agibot.com/news/newsroom/agibot-expands-real-world-robotics-applications-50gg57",
+    "dataUpdated": "2026-12-21"
+  },
+  {
     "id": "asylon-agility-digit-usaf-warner-robins",
     "title": "Agility Digit 切入美国空军基地：联合 Asylon 在华纳罗宾斯航空物流中心开展飞机巡检",
     "summary": "Agility Robotics 与安全机器人公司 Asylon 达成合作，后者已获数百万美元美国空军合同，将在华纳罗宾斯航空物流中心（Warner Robins Air Logistics Complex）集成部署 Digit 人形机器人用于飞机巡检作业。",
