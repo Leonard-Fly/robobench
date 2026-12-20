@@ -1196,5 +1196,52 @@
       "benchmark_note": "6m53s 50% task-progress horizon (π0.7: 39s, π0.5: 8s, GPT-6.2 Astra: 32s, Claude Fable 5.2: 20s); 9.8 successes/hr and 78.7% progress on long-horizon tasks",
       "deploy_note": "Early-access partner API; announced alongside a $1.5B+ round valuing PI at $20.6B"
     }
+  },
+  "pelican-unify-2": {
+    "description": "Pelican-Unify 2.0 is X-Humanoid's Any2Any unified world-and-action model family unveiled in December 2026, spanning the 65B Ultra and lightweight 8B Nano versions alongside Pelican-Sim 2.0, topping WorldAtlas Image Dynamic and RBench evaluations.",
+    "highlights": [
+      "Includes 65B Ultra for open-world physical reasoning, 8B Nano for lightweight deployment, and Pelican-Sim 2.0",
+      "Any2Any architecture unifies intent understanding, future-scene prediction, and action generation in one loop",
+      "65B Ultra scored 71.44 (1st of 31 models) on WorldAtlas Image Dynamic (1,628 tasks)",
+      "8B Nano averaged 0.788 (1st of 20 models) under RBench's Qwen evaluation setting"
+    ],
+    "applications": [
+      "Open-world physical dynamics modeling",
+      "Closed-loop action-conditioned simulation",
+      "Cross-embodiment spatial reasoning and planning"
+    ],
+    "specs": {
+      "architecture": "Any2Any unified understanding, future-scene generation, and action generation (+ Pelican-Sim 2.0)",
+      "modality": "Multi-view RGB, depth/segmentation, text, and robot action sequences",
+      "horizon": "Integrated intent understanding, future-frame rollout, and executable action output",
+      "action_conditioned": "Action-conditioned scene simulation and closed-loop response generation",
+      "training_data": "Multi-view robot interaction and open-world physical dynamics data",
+      "use_case": "Open-world physical reasoning, action simulation, and multi-embodiment planning",
+      "benchmark_note": "65B Ultra: 71.44 (#1/31) on WorldAtlas Image Dynamic; 8B Nano: 0.788 (#1/20) on RBench Qwen setting"
+    }
+  },
+  "pelican-vl-3": {
+    "description": "Pelican-VL 3.0 and TG-WGI form X-Humanoid's core embodied AI software stack released on December 19, 2026: Pelican-VL 3.0 is a 100B-class self-evolving multimodal model, while TG-WGI (TG-WGI-0, R3L, RSI) handles whole-body control and real-world RL.",
+    "highlights": [
+      "100B-class self-evolving multimodal model trained across text sandbox, Isaac Sim/BEHAVIOR-1K, Pelican-Sim, and real-world trials",
+      "Generalization success rate in world-model sandboxes jumped from 41.7% to 83.3%; 85% success on multi-turn agentic data",
+      "TG-WGI topped NVIDIA RoboLab global leaderboard (+6.4 percentage points over #2)",
+      "A2Eval automated evaluation speeds up benchmark throughput by 3.4–4.6x"
+    ],
+    "applications": [
+      "Whole-body mobile manipulation and long-horizon planning",
+      "Real-world online RL and multi-robot experience sharing",
+      "Self-improving industrial and warehouse operations"
+    ],
+    "specs": {
+      "architecture": "100B-class self-evolving multimodal foundation (Pelican-VL 3.0) + whole-body stack (TG-WGI-0 / R3L / RSI)",
+      "backbone": "100B-class multimodal reasoning foundation model",
+      "action_head": "TG-WGI-0 coordinated whole-body control + R3L real-world RL + RSI trajectory accumulation",
+      "training_data": "Text sandbox + Isaac Sim/BEHAVIOR-1K + Pelican-Sim + multi-robot online correction",
+      "embodiments": "TianYi 3.0 and general wheeled/humanoid mobile manipulators",
+      "cross_embodiment": "Supports multi-robot experience sharing and online RL transfer",
+      "benchmark_note": "Sandbox generalization 41.7% -> 83.3%; TG-WGI #1 on NVIDIA RoboLab (+6.4 pts); A2Eval 3.4–4.6x speedup",
+      "deploy_note": "Integrated with Kaiwu Harness and A2Eval automated evaluation"
+    }
   }
 }

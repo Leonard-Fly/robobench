@@ -6167,5 +6167,119 @@
     "description": "因时 RH5MK1 是北京因时机器人于 2026 年 12 月正式启动全球发售的 22 自由度全直驱五指灵巧手，具备五指独立运动、拇指 90° 主动旋转、0.005 N 分辨率指尖六维力传感与全掌柔性触觉感知能力。",
     "officialUrl": "https://autonews.gasgoo.com/articles/news/inspire-robots-launches-global-sales-of-22-dof-fully-direct-drive-dexterous-hand-2131411515437412353",
     "dataUpdated": "2026-12-13"
+  },
+  {
+    "id": "x-humanoid-tianyi-3",
+    "name": "X-Humanoid TianYi 3.0",
+    "nameZh": "北京人形 天轶 3.0",
+    "manufacturer": "Beijing Innovation Center of Humanoid Robotics (X-Humanoid)",
+    "manufacturerZh": "北京人形机器人创新中心",
+    "country": "中国",
+    "category": "wheeled",
+    "releaseYear": 2026,
+    "status": "available",
+    "price": {
+      "cny": null,
+      "usd": null,
+      "note": "未公开/需官网询价"
+    },
+    "specs": {
+      "height_cm": null,
+      "weight_kg": null,
+      "dof_total": null,
+      "dof_hand": null,
+      "max_speed_ms": null,
+      "payload_kg": 11,
+      "arm_reach_cm": 200,
+      "lift_range_cm": null,
+      "battery_wh": null,
+      "runtime_h": null,
+      "compute_tops": null,
+      "compute_platform": null,
+      "sensors": "多视角视觉与关节传感接口（支持遥操与真机验证）",
+      "sdk": "搭配开箱即用的开物工具链与自主标定方案，支持 Pelican-VL / TG-WGI 接入"
+    },
+    "purchaseChannels": [
+      {
+        "type": "inquiry",
+        "name": "北京人形机器人创新中心官网",
+        "url": "https://www.x-humanoid.com",
+        "regions": [
+          "cn",
+          "global"
+        ]
+      }
+    ],
+    "highlights": [
+      "量产级通用轮式人形机器人，定位“为干活而生”，主打高可靠工业作业能力",
+      "单臂最高负载达 11 kg，全空间作业覆盖范围 2 m",
+      "平均无故障工作时间（MTBF）达千小时级，支持规模化交付",
+      "搭配开物工具链与自主标定方案，打通数据采集、模型部署与真机验证闭环"
+    ],
+    "applications": [
+      "工业制造与重复性上下料",
+      "物流仓储分拣与料箱搬运",
+      "电力运检与科研实验"
+    ],
+    "description": "天轶 3.0 是北京人形机器人创新中心于 2026 年 12 月 19 日在“万物·生”全球生态伙伴大会上发布的量产级通用轮式人形机器人，单臂最高负载 11 kg、作业覆盖 2 m、MTBF 达千小时级，面向工业制造、物流仓储、电力运检与科研场景。",
+    "officialUrl": "https://www.unite.ai/x-humanoid-launches-tianyi-3-0-at-global-ecosystem-conference/",
+    "dataUpdated": "2026-12-20"
+  },
+  {
+    "id": "airob-brio",
+    "name": "AIROB Brio",
+    "nameZh": "赛力斯 AIROB Brio",
+    "manufacturer": "SERES / AIROB",
+    "manufacturerZh": "赛力斯 / AIROB",
+    "country": "中国",
+    "category": "quadruped",
+    "releaseYear": 2026,
+    "status": "concept",
+    "price": {
+      "cny": null,
+      "usd": null,
+      "note": "售价及开售日期暂未公布"
+    },
+    "specs": {
+      "length_cm": null,
+      "weight_kg": null,
+      "dof_total": null,
+      "max_speed_ms": null,
+      "payload_kg": null,
+      "max_payload_kg": null,
+      "climb_deg": null,
+      "stair_cm": null,
+      "ip_rating": null,
+      "battery_wh": null,
+      "runtime_h": null,
+      "compute_tops": null,
+      "sensors": "端侧环境感知传感器 + 头部双块表情显示眼屏",
+      "sdk": "端云协同架构（端侧感知与运控 + 云端豆包大模型多模态推理）"
+    },
+    "purchaseChannels": [
+      {
+        "type": "inquiry",
+        "name": "Gasgoo 报道详情",
+        "url": "https://autonews.gasgoo.com/articles/news/seres-airob-unveils-first-consumer-grade-quadruped-robot-brio-2133856818459504641",
+        "regions": [
+          "cn",
+          "global"
+        ]
+      }
+    ],
+    "highlights": [
+      "赛力斯物理 AI 品牌 AIROB 首款消费级轮足式四足机器人，于 2026 火山引擎 FORCE 大会亮相",
+      "采用圆润四足轮腿设计，头部配备双小屏显示表情，支持语音自然交互",
+      "端云协同架构：端侧负责感知与运控，云端接入豆包大模型承担复杂推理与规划",
+      "主打 8 种可养成性格与五条隐私保护红线（默认不保存记忆、授权前置）"
+    ],
+    "applications": [
+      "户外陪跑与导航讲解",
+      "个人日程管理与家庭陪伴",
+      "居家异常提醒与安防看护"
+    ],
+    "description": "AIROB Brio 是赛力斯旗下物理 AI 品牌 AIROB 于 2026 年 12 月 17 日在火山引擎 FORCE 大会上亮相的首款消费级轮足四足机器人，采用端云协同豆包大模型架构，定位“全能物理 AI 助手”。",
+    "officialUrl": "https://autonews.gasgoo.com/articles/news/seres-airob-unveils-first-consumer-grade-quadruped-robot-brio-2133856818459504641",
+    "dataUpdated": "2026-12-20"
   }
 ]

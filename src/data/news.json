@@ -1,5 +1,62 @@
 [
   {
+    "id": "engineai-t800-triple-backflip-1080-2026-12-19",
+    "title": "众擎机器人量产版 T800 完成全球首例原地 1080° 三周空翻",
+    "summary": "12 月 19 日消息，众擎机器人量产版全尺寸人形机器人 T800（身高 1.73 m、整机重 75–85 kg、关节峰值扭矩 450 N·m）完成原地腾空翻转三周共 1080° 并稳稳落地，刷新电驱人形机器人高动态运动控制纪录。",
+    "company": "EngineAI",
+    "companyZh": "众擎机器人",
+    "country": "中国",
+    "category": "technical",
+    "publishedAt": "2026-12-19",
+    "sourceName": "新浪科技",
+    "sourceUrl": "https://k.sina.com.cn/article_7857201856_1d45362c001908xi1i.html?from=tech",
+    "tags": [
+      "众擎机器人",
+      "T800",
+      "高动态运控",
+      "1080度空翻"
+    ],
+    "dataUpdated": "2026-12-20"
+  },
+  {
+    "id": "miit-9-ministries-humanoid-standards-guideline-2026-12-18",
+    "title": "九部门联合发布《人形机器人产业标准体系建设指南》，明确六大重点突破领域",
+    "summary": "12 月 18 日，九部门联合印发《人形机器人产业标准体系建设指南》，着力突破基础共性、类脑与智算、肢体与部组件、整机与系统、应用及安全伦理六大领域标准研制，推动标准与测试验证平台、场景示范及国际互认对接。",
+    "company": "MIIT & 8 Ministries",
+    "companyZh": "工信部等九部门",
+    "country": "中国",
+    "category": "policy",
+    "publishedAt": "2026-12-18",
+    "sourceName": "人民网财经",
+    "sourceUrl": "http://finance.people.com.cn/n1/2026/1218/c1004-40854047.html",
+    "tags": [
+      "行业标准",
+      "九部门政策",
+      "安全伦理",
+      "人形机器人"
+    ],
+    "dataUpdated": "2026-12-20"
+  },
+  {
+    "id": "agibot-macao-interactive-exhibition-2026-12-18",
+    "title": "智元机器人（AGIBOT）在澳门开设全新互动机器人展厅，拓展真实场景应用体验",
+    "summary": "12 月 18 日，智元机器人在澳门宣布全新互动机器人展厅正式启用，面向公众与商业伙伴展示具身智能机器人在真实交互与服务场景中的落地能力。",
+    "company": "AGIBOT",
+    "companyZh": "智元机器人",
+    "country": "中国",
+    "category": "commercial",
+    "publishedAt": "2026-12-18",
+    "sourceName": "AGIBOT Official Newsroom",
+    "sourceUrl": "https://www.agibot.com/news/newsroom/agibot-expands-real-world-robotics-applications-50gg57",
+    "tags": [
+      "智元机器人",
+      "AGIBOT",
+      "澳门展厅",
+      "商业应用"
+    ],
+    "dataUpdated": "2026-12-20"
+  },
+  {
     "id": "physical-intelligence-pi1-and-1-5b-funding-2026-12-16",
     "title": "Physical Intelligence 发布新一代模型 π1 并完成超 15 亿美元融资，估值达 206 亿美元",
     "summary": "12 月 16 日，Physical Intelligence 正式发布采用 Action-Native 多模态预训练的下一代通用机器人模型 π1（物理任务时间跨度达 6 分 53 秒，约为前代 π0.7 的 10 倍），并同期完成由 Avenir 与 Lux Capital 领投的超 15 亿美元融资，估值升至 206 亿美元。",

@@ -1860,5 +1860,78 @@
     "paperUrl": "https://www.pi.website/download/pi1.pdf",
     "codeUrl": "https://www.pi.website/pi1",
     "dataUpdated": "2026-12-17"
+  },
+  {
+    "id": "pelican-unify-2",
+    "name": "Pelican-Unify 2.0 (65B Ultra / 8B Nano)",
+    "kind": "world-model",
+    "org": "Beijing Innovation Center of Humanoid Robotics (X-Humanoid)",
+    "orgZh": "北京人形机器人创新中心",
+    "country": "中国",
+    "releaseDate": "2026-12",
+    "openSource": true,
+    "license": "计划开源（生态伙伴大会宣布 Unify 开源计划）",
+    "specs": {
+      "params_b": 65,
+      "architecture": "Any2Any 统一理解、未来场景生成与动作生成架构（含 Pelican-Sim 2.0 动作仿真分支）",
+      "modality": "多视角 RGB + 深度/分割 + 文本 + 机器人动作序列联合表征",
+      "resolution": null,
+      "horizon": "环境与意图理解 → 未来场景推演 → 可执行动作生成一体化闭环",
+      "action_conditioned": "支持动作条件化未来帧模拟与端到端响应输出",
+      "training_data": "多视角机器人交互与开放世界物理动态数据",
+      "use_case": "开放世界物理推理、具身仿真预测与跨构型空间规划",
+      "benchmark_note": "65B Ultra 在 WorldAtlas Image Dynamic（1,628 任务）得分 71.44（31 模型第 1）；8B Nano 在 RBench Qwen 设定下均分 0.788（20 模型第 1）"
+    },
+    "highlights": [
+      "提供 65B Ultra（开放世界物理推理）与 8B Nano（轻量化部署）双尺寸版本，配套 Pelican-Sim 2.0 分支",
+      "Any2Any 架构将环境理解、未来场景预测与动作生成融于单一循环，不再割裂感知/预测/控制模块",
+      "65B Ultra 在 WorldAtlas Image Dynamic（1,628 项物理动态评估）以 71.44 分位列 31 个模型第 1",
+      "8B Nano 在 RBench（覆盖四种机器人构型的空间推理与长程规划）以 0.788 均分位列 20 个模型第 1"
+    ],
+    "applications": [
+      "开放世界物理动态预测与推演",
+      "闭环具身动作仿真与策略评测",
+      "跨本体空间推理与长程规划"
+    ],
+    "description": "Pelican-Unify 2.0 是北京人形机器人创新中心于 2026 年 12 月发布的新一代 Any2Any 世界与动作统一模型家族，包含 65B Ultra 与 8B Nano 两个版本及 Pelican-Sim 2.0 分支，登顶 WorldAtlas 与 RBench 等权威基准。",
+    "paperUrl": "https://www.unite.ai/x-humanoid-launches-tianyi-3-0-at-global-ecosystem-conference/",
+    "dataUpdated": "2026-12-20"
+  },
+  {
+    "id": "pelican-vl-3",
+    "name": "Pelican-VL 3.0 & TG-WGI",
+    "kind": "vla",
+    "org": "Beijing Innovation Center of Humanoid Robotics (X-Humanoid)",
+    "orgZh": "北京人形机器人创新中心",
+    "country": "中国",
+    "releaseDate": "2026-12",
+    "openSource": false,
+    "license": "暂未开源",
+    "specs": {
+      "params_b": 100,
+      "architecture": "百 B 级自进化多模态基座（Pelican-VL 3.0）+ 全身通用智能执行栈（TG-WGI-0 / R3L / RSI）",
+      "backbone": "百 B 级多模态理解与推理基座",
+      "action_head": "TG-WGI-0 移动操作全身协调控制 + R3L 真机强化学习 + RSI 交互经验持续迭代",
+      "control_freq_hz": null,
+      "training_data": "文本沙盒 + Isaac Sim/BEHAVIOR-1K + Pelican-Sim 三环境训练 + 多机真机在线纠偏",
+      "embodiments": "天轶 3.0 等轮式及人形移动操作平台",
+      "cross_embodiment": "支持多机器人间经验共享与真机强化学习迁移",
+      "benchmark_note": "世界模型沙盒泛化任务成功率由 41.7% 提升至 83.3%；TG-WGI 登顶英伟达 RoboLab 榜单，综合成功率领先第二名 6.4 个百分点",
+      "deploy_note": "配套 Kaiwu Harness 与 A2Eval 自动化评测框架（评测吞吐提速 3.4–4.6 倍）"
+    },
+    "highlights": [
+      "Pelican-VL 3.0 迈入百 B 级参数规模，构建“文本沙盒 + 多模态仿真 + 动作仿真 + 真机校验”自进化闭环",
+      "世界模型沙盒泛化任务成功率从 41.7% 翻倍提升至 83.3%，多轮智能体任务成功率达 85%",
+      "TG-WGI 融合 TG-WGI-0、R3L 与 RSI，登顶英伟达 RoboLab 全球榜单（领先第二名 6.4 个百分点）",
+      "A2Eval 自动化评测系统将评测吞吐效率提升 3.4–4.6 倍"
+    ],
+    "applications": [
+      "全身移动操作与长程规划",
+      "真机在线强化学习与多机经验共享",
+      "工业及仓储场景自进化作业"
+    ],
+    "description": "Pelican-VL 3.0 与 TG-WGI 是北京人形机器人创新中心于 2026 年 12 月 19 日发布的核心具身软件栈：前者为百 B 级自进化多模态基础模型，后者涵盖全身通用操作与真机强化学习（R3L/RSI），两者共同支撑天轶 3.0 等平台。",
+    "paperUrl": "https://www.163.com/dy/article/LEHPD4NK05527PMU.html",
+    "dataUpdated": "2026-12-20"
   }
 ]

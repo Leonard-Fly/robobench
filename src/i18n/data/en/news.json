@@ -829,5 +829,17 @@
   "boston-dynamics-veho-spot-parcel-delivery-2026-12-15": {
     "title": "Boston Dynamics and Veho Pilot Spot Quadrupeds for Doorstep Parcel Delivery in Boston",
     "summary": "On December 15, Boston Dynamics and Veho launched a Boston-area pilot using Spot robots to carry parcels from delivery vans to doorsteps alongside human drivers, targeting expanded deployment in 2027."
+  },
+  "engineai-t800-triple-backflip-1080-2026-12-19": {
+    "title": "EngineAI's Production T800 Humanoid Pulls Off World-First Standing 1080° Triple Backflip",
+    "summary": "Reported December 19, EngineAI's mass-production full-size humanoid T800 (1.73 m tall, 75–85 kg, 450 N·m peak joint torque) completed a standing triple backflip (1,080° rotation) and landed cleanly, setting a new dynamic locomotion benchmark for electric humanoids."
+  },
+  "miit-9-ministries-humanoid-standards-guideline-2026-12-18": {
+    "title": "Nine Chinese Ministries Issue Humanoid Robot Industry Standard System Guideline",
+    "summary": "On December 18, nine ministries jointly released China's Humanoid Robot Industry Standard System Construction Guideline, prioritizing six domains: foundational terms, brain/compute, limbs and components, full systems, applications, and safety/ethics."
+  },
+  "agibot-macao-interactive-exhibition-2026-12-18": {
+    "title": "AGIBOT Opens Interactive Robotics Exhibition in Macao to Expand Real-World Applications",
+    "summary": "On December 18, AGIBOT announced the opening of a new interactive robotics exhibition in Macao, showcasing embodied AI systems in live interactive and service scenarios."
   }
 }

@@ -2248,5 +2248,43 @@
       "sdk": "Built for fine manipulation, data collection, algorithm training, and physical verification"
     },
     "priceNote": "Global sales launched Dec 2026; pricing available upon official inquiry"
+  },
+  "x-humanoid-tianyi-3": {
+    "description": "TianYi 3.0 is a mass-production general-purpose wheeled humanoid unveiled by X-Humanoid (Beijing Innovation Center of Humanoid Robotics) on December 19, 2026. Featuring 11 kg max single-arm payload, 2 m workspace coverage, and 1,000-hour-class MTBF, it targets industrial manufacturing, logistics, power inspection, and research.",
+    "highlights": [
+      "Production-grade wheeled humanoid focused on practical industrial operations",
+      "Up to 11 kg single-arm payload with 2 m spatial workspace coverage",
+      "Thousand-hour-class mean time between failures (MTBF) for scalable deployment",
+      "Bundled with out-of-the-box Kaiwu toolchain and self-calibration for data collection and model validation"
+    ],
+    "applications": [
+      "Industrial manufacturing and repetitive handling",
+      "Warehouse sorting and tote transfer",
+      "Power inspection and embodied AI research"
+    ],
+    "specs": {
+      "sensors": "Multi-view vision and open joint/sensor interfaces for teleop and validation",
+      "sdk": "Out-of-the-box Kaiwu toolchain and self-calibration supporting Pelican-VL and TG-WGI"
+    },
+    "priceNote": "Undisclosed / Inquiry required"
+  },
+  "airob-brio": {
+    "description": "AIROB Brio is SERES' first consumer-grade wheeled-leg quadruped robot unveiled at the 2026 Volcengine FORCE conference on December 17, 2026. Combining on-device perception and motion control with cloud-based Doubao AI reasoning, it is positioned as a versatile Physical AI companion.",
+    "highlights": [
+      "First consumer quadruped from SERES' Physical AI brand AIROB",
+      "Wheeled-leg quadruped design with dual expressive eye screens and voice interaction",
+      "Hybrid edge-cloud intelligence pairing local control with Volcengine's Doubao large model",
+      "Features 8 customizable personalities and five explicit privacy guardrails"
+    ],
+    "applications": [
+      "Outdoor navigation and exercise companionship",
+      "Personal schedule management",
+      "Home monitoring and family interaction"
+    ],
+    "specs": {
+      "sensors": "On-device perception sensors + dual expressive eye displays",
+      "sdk": "Edge-cloud architecture (local perception/control + cloud Doubao AI)"
+    },
+    "priceNote": "Pricing and release date not yet announced"
   }
 }
