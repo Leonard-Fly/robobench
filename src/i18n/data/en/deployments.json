@@ -403,5 +403,32 @@
       "Open-sourced fauna-lab locomotion training and simulation repo",
       "Company acknowledges broad home readiness is still years away"
     ]
+  },
+  "boston-dynamics-atlas-hyundai-georgia-98pct": {
+    "title": "Boston Dynamics Electric Atlas Hits 98% Parts-Sequencing Completion at Hyundai Georgia Plant",
+    "summary": "During a week-long production trial at Hyundai's Georgia facility, electric Atlas ran a single VLM-VLA architecture to achieve 98% end-to-end automotive parts-sequencing completion with a 9.5% verbal intervention rate (~once every 20 minutes, no teleop). Cycle time currently sits at 1–2 min/part, targeting a ~2× speedup.",
+    "metrics": [
+      "98% end-to-end part sequence completion rate",
+      "9.5% intervention rate (~1 natural-language prompt per 20 min, no teleop)",
+      "1–2 min/part pace; targeting ~2× speedup for mass production"
+    ]
+  },
+  "pilatus-aircraft-hexagon-aeon-stans-trial": {
+    "title": "Pilatus Aircraft Trials Hexagon AEON Humanoids for Fuselage Component Checks in Switzerland",
+    "summary": "As documented in RoboSelect360's December report, Pilatus Aircraft is trialling Hexagon's wheeled humanoid AEON in its Stans, Switzerland hangars to verify component installation on fuselage side panels, noting it remains an early pilot.",
+    "metrics": [
+      "Verifies component placement on aircraft fuselage side panels",
+      "Customer explicitly describes deployment as an early pilot",
+      "Second named European manufacturing trial for Hexagon AEON"
+    ]
+  },
+  "mitsubishi-estate-agibot-a3-ultra-trial": {
+    "title": "Mitsubishi Estate Trials Leased AGIBOT A3 Ultra Humanoids Across Offices and Warehouses in Japan",
+    "summary": "Mitsubishi Estate announced a December 2 trial of leased AGIBOT A3 Ultra humanoid robots, beginning in its office properties before extending to group logistics warehouses.",
+    "metrics": [
+      "Leased robot trial initiated in office properties",
+      "Planned expansion into Mitsubishi Estate group warehouses",
+      "Marks a named Japanese real-estate & logistics humanoid pilot"
+    ]
   }
 }

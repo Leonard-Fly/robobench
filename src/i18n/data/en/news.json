@@ -857,5 +857,21 @@
   "openatom-agibot-xiong-yan-chair-2026-12-18": {
     "title": "AGIBOT Co-Founder Xiong Yan Elected Chair of OpenAtom Humanoid Robot Open Source Committee",
     "summary": "On December 18, the OpenAtom Open Source Foundation appointed AGIBOT co-founder and co-president Xiong Yan as Chair of its Humanoid Robot Open Source Community Working Committee to advance open standards and benchmark applications."
+  },
+  "iluvatar-corex-rlinf-pi05-20k-steps-2026-12-21": {
+    "title": "Iluvatar CoreX Merges RLinf Support for 20K-Step π0.5 Training; MetaX-UBTECH JV Raises RMB 500M",
+    "summary": "Reported December 21, Iluvatar CoreX merged support for the RLinf embodied RL framework into upstream main and completed 20,000 uninterrupted π0.5 SFT steps on a single server. Meanwhile, Xixuan Chuangzhi (MetaX × UBTECH JV) closed a RMB 500M angel round at a RMB 4B valuation for an integrated robot SoC targeting 2027 H2 tape-out and 2028 mass production."
+  },
+  "china-5th-robot-industry-conference-shenzhen-2026-12-21": {
+    "title": "5th China Robot Industry Conference Opens in Shenzhen With Focus on Delivery and Repeat Orders",
+    "summary": "On December 21–22, the 5th China Robot Industry Conference and 2026 Shenzhen Bay Embodied AI Ecosystem Conference convened in Shenzhen, connecting robotics makers with automotive, 3C, and logistics buyers around verified data, scalable delivery, and repeat purchases."
+  },
+  "eu-machinery-regulation-2027-countdown-2026-12-21": {
+    "title": "Key Robotics Compliance Deadlines Ahead: EU Machinery Regulation (Jan 20) and China Export Licensing (Dec 29)",
+    "summary": "RoboSelect360's December report flags two major compliance milestones: China's Announcement No. 63 (export licensing for legged-robot software/tech) takes effect December 29, 2026, and the EU Machinery Regulation (EU) 2023/1230 applies January 20, 2027 with no transition period, requiring notified-body examination when safety functions rely on learned AI models."
+  },
+  "boston-dynamics-atlas-vlm-vla-blog-2026-12-19": {
+    "title": "Boston Dynamics Details Atlas VLM-VLA Stack After 98% Parts-Sequencing Rate at Hyundai Plant",
+    "summary": "On December 19, Boston Dynamics published results showing electric Atlas achieved a 98% end-to-end part sequence completion rate at Hyundai's Georgia facility with a 9.5% intervention rate (~once per 20 minutes, largely via natural-language prompts without teleoperation), while targeting a ~2× speed gain for mass production."
   }
 }

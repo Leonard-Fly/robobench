@@ -1,5 +1,62 @@
 [
   {
+    "id": "iluvatar-corex-rlinf-pi05-20k-steps-2026-12-21",
+    "title": "天数智芯完成 RLinf 具身强化学习框架适配并跑通 π0.5 两万步零中断；曦选创智获 5 亿元天使轮",
+    "summary": "12 月 21 日报道，天数智芯（HK9903）完成具身智能强化学习框架 RLinf 适配并合入官方主线，在单台多卡服务器上零中断跑完 π0.5 两万步监督微调；同日披露沐曦与优必选合资公司曦选创智已完成 5 亿元天使轮融资（估值 40 亿元），首颗机器人“大小脑一体”SoC 计划 2027 H2 流片、2028 年量产。",
+    "company": "Iluvatar CoreX & Xixuan Chuangzhi",
+    "companyZh": "天数智芯 / 曦选创智",
+    "country": "中国",
+    "category": "funding",
+    "publishedAt": "2026-12-21",
+    "sourceName": "观点网 / 搜狐",
+    "sourceUrl": "https://m.sohu.com/a/1117579162_655634?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+    "tags": [
+      "天数智芯",
+      "RLinf",
+      "曦选创智",
+      "机器人SoC"
+    ],
+    "dataUpdated": "2026-12-21"
+  },
+  {
+    "id": "china-5th-robot-industry-conference-shenzhen-2026-12-21",
+    "title": "第五届中国机器人产业大会暨 2026 深圳湾具身智能生态大会开幕，聚焦交付与复购",
+    "summary": "12 月 21 日至 22 日，第五届中国机器人产业大会暨 2026 深圳湾具身智能生态大会在深圳举行，汇聚头部车企、3C 与物流需求方，围绕从技术演示迈向可验证数据、规模交付与客户复购展开闭门对接与产业研讨。",
+    "company": "China Robot Industry Conference",
+    "companyZh": "中国机器人产业大会",
+    "country": "中国",
+    "category": "commercial",
+    "publishedAt": "2026-12-21",
+    "sourceName": "新浪财经",
+    "sourceUrl": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkeweca3110735.shtml",
+    "tags": [
+      "深圳湾大会",
+      "商业交付",
+      "具身生态",
+      "工业需求"
+    ],
+    "dataUpdated": "2026-12-21"
+  },
+  {
+    "id": "eu-machinery-regulation-2027-countdown-2026-12-21",
+    "title": "全球具身合规节点临近：欧盟新机械法规 2027 年 1 月生效，中国足式软件出口许可月底实施",
+    "summary": "RoboSelect360 12 月报告汇总指出，多项关键合规规则即将落地：2026 年 12 月 29 日起中国商务部及海关第 63 号公告（足式机器人专用软件与技术出口许可）生效；2027 年 1 月 20 日欧盟新机械法规 (EU) 2023/1230 无过渡期正式适用，安全功能依赖学习型 AI 模型时必须经公告机构第三方审查。",
+    "company": "RoboSelect360",
+    "companyZh": "RoboSelect360",
+    "country": "法国",
+    "category": "policy",
+    "publishedAt": "2026-12-21",
+    "sourceName": "RoboSelect360",
+    "sourceUrl": "https://roboselect360.com/en/ressources/beyond-the-demo-humanoid-robots-december-2026.html",
+    "tags": [
+      "欧盟机械法规",
+      "出口许可",
+      "安全认证",
+      "行业合规"
+    ],
+    "dataUpdated": "2026-12-21"
+  },
+  {
     "id": "engineai-t800-triple-backflip-1080-2026-12-19",
     "title": "众擎机器人量产版 T800 完成全球首例原地 1080° 三周空翻",
     "summary": "12 月 19 日消息，众擎机器人量产版全尺寸人形机器人 T800（身高 1.73 m、整机重 75–85 kg、关节峰值扭矩 450 N·m）完成原地腾空翻转三周共 1080° 并稳稳落地，刷新电驱人形机器人高动态运动控制纪录。",
@@ -37,6 +94,28 @@
     ],
     "relatedRobotIds": [
       "x-humanoid-tianyi-3"
+    ],
+    "dataUpdated": "2026-12-21"
+  },
+  {
+    "id": "boston-dynamics-atlas-vlm-vla-blog-2026-12-19",
+    "title": "波士顿动力详解 Atlas 单一 VLM-VLA 架构：现代佐治亚工厂零件分拣完成率达 98%",
+    "summary": "12 月 19 日，波士顿动力发布技术博客披露电驱 Atlas 在现代汽车佐治亚工厂实测进展：基于单一 VLM-VLA 架构，端到端零件排序完成率达 98%，人工语音提示干预率仅 9.5%（平均每 20 分钟一次，无需遥操作）；下一步计划将单件 1–2 分钟节拍提速约一倍以满足量产要求。",
+    "company": "Boston Dynamics",
+    "companyZh": "波士顿动力",
+    "country": "美国",
+    "category": "technical",
+    "publishedAt": "2026-12-19",
+    "sourceName": "Boston Dynamics Blog",
+    "sourceUrl": "https://bostondynamics.com/blog/actions-and-agents-for-long-horizon-work/",
+    "tags": [
+      "波士顿动力",
+      "Atlas",
+      "现代汽车",
+      "VLM-VLA"
+    ],
+    "relatedRobotIds": [
+      "boston-dynamics-atlas"
     ],
     "dataUpdated": "2026-12-21"
   },

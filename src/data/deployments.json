@@ -1,5 +1,67 @@
 [
   {
+    "id": "mitsubishi-estate-agibot-a3-ultra-trial",
+    "title": "三菱地所宣布租赁试运行智元 AGIBOT A3 Ultra 人形机器人，覆盖写字楼与集团仓库",
+    "summary": "据 RoboSelect360 12 月报告，日本综合地产巨头三菱地所（Mitsubishi Estate）于 12 月 2 日宣布通过租赁方式启动智元机器人 A3 Ultra 现场试用，首批覆盖集团写字楼并逐步扩展至旗下物流仓库。",
+    "client": "Mitsubishi Estate",
+    "clientZh": "三菱地所（日本）",
+    "robotName": "AGIBOT A3 Ultra",
+    "country": "日本",
+    "sector": "logistics",
+    "stage": "pilot",
+    "date": "2026-12",
+    "metrics": [
+      "采用租赁模式率先在写字楼场景启动试用",
+      "后续计划扩展至三菱地所集团旗下物流仓库",
+      "中国人形机器人进军日本头部地产物业试点"
+    ],
+    "sourceName": "RoboSelect360",
+    "sourceUrl": "https://roboselect360.com/en/ressources/beyond-the-demo-humanoid-robots-december-2026.html",
+    "dataUpdated": "2026-12-21"
+  },
+  {
+    "id": "pilatus-aircraft-hexagon-aeon-stans-trial",
+    "title": "瑞士皮拉图斯飞机公司在施坦斯机库试点 Hexagon AEON 轮式人形机器人检测机身部件装配",
+    "summary": "据 RoboSelect360 12 月报告披露，瑞士飞机制造商 Pilatus Aircraft 在施坦斯（Stans）机库试点 Hexagon Robotics 轮式人形机器人 AEON，用于核查机身侧板零部件安装是否正确到位；其结构装配负责人明确表示仍处于早期验证阶段。",
+    "client": "Pilatus Aircraft (Stans, Switzerland)",
+    "clientZh": "皮拉图斯飞机公司（瑞士施坦斯机库）",
+    "robotName": "Hexagon AEON",
+    "relatedRobotId": "hexagon-aeon",
+    "country": "瑞士",
+    "sector": "manufacturing",
+    "stage": "pilot",
+    "date": "2026-12",
+    "metrics": [
+      "用于航空机身侧板零部件装配正确性核查",
+      "客户公开确认处于早期现场试点阶段",
+      "Hexagon AEON 在欧系高端制造的第二公开试点"
+    ],
+    "sourceName": "RoboSelect360",
+    "sourceUrl": "https://roboselect360.com/en/ressources/beyond-the-demo-humanoid-robots-december-2026.html",
+    "dataUpdated": "2026-12-21"
+  },
+  {
+    "id": "boston-dynamics-atlas-hyundai-georgia-98pct",
+    "title": "波士顿动力电驱 Atlas 在现代汽车佐治亚工厂完成 98% 零件排序实测，语音干预率仅 9.5%",
+    "summary": "波士顿动力电驱 Atlas 在现代汽车佐治亚工厂为期一周的产线实测中，依托单一 VLM-VLA 架构实现端到端汽车零部件排序 98% 完成率；平均每 20 分钟仅需 1 次自然语言语音提示纠偏（9.5% 干预率），无需遥操作。当前单件耗时约 1–2 分钟，目标提速约 2 倍以匹配 2028 年规模部署。",
+    "client": "Hyundai Motor Group (Georgia Plant)",
+    "clientZh": "现代汽车集团（佐治亚工厂）",
+    "robotName": "Boston Dynamics Atlas (Electric)",
+    "relatedRobotId": "boston-dynamics-atlas",
+    "country": "美国",
+    "sector": "automotive",
+    "stage": "pilot",
+    "date": "2026-12",
+    "metrics": [
+      "端到端零件排序任务完成率达 98%",
+      "人工干预率 9.5%（平均每 20 分钟 1 次语音提示，无需遥操作）",
+      "单件节拍约 1–2 分钟，下一步目标提速约 2 倍"
+    ],
+    "sourceName": "Boston Dynamics Blog",
+    "sourceUrl": "https://bostondynamics.com/blog/actions-and-agents-for-long-horizon-work/",
+    "dataUpdated": "2026-12-21"
+  },
+  {
     "id": "fauna-robotics-sprout-enterprise-research-deliveries",
     "title": "亚马逊旗下 Fauna Robotics 向英伟达、迪士尼等交付数百台轻量人形机器人 Sprout",
     "summary": "亚马逊收购的轻量级人形机器人初创企业 Fauna Robotics 已向英伟达、迪士尼等企业与科研机构交付数百台 Sprout 平台（并开源 fauna-lab 仿真训练库）；不过近期公开演示中也暴露电机过热与摔倒等问题，官方坦言大规模进入家庭仍需数年。",
