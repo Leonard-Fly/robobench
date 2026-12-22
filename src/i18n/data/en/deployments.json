@@ -430,5 +430,32 @@
       "Planned expansion into Mitsubishi Estate group warehouses",
       "Marks a named Japanese real-estate & logistics humanoid pilot"
     ]
+  },
+  "robotera-m7-guangdong-hangzhou-postal-network": {
+    "title": "ROBOTERA M7 (XHAND1 + ERA-42) Scales to 11 Guangdong Sites and 45 Units in Hangzhou Postal Network",
+    "summary": "ROBOTERA has expanded M7 parcel induction robots equipped with XHAND1 hands and ERA-42 across 11 sites in 8 Guangdong cities plus 45 units in Hangzhou postal hubs, operating 24/7 at over 1,500 pieces/hour.",
+    "metrics": [
+      "11 sites in 8 Guangdong cities plus 45 units in Hangzhou",
+      "Disclosed throughput exceeding 1,500 pieces/hour",
+      "24-hour continuous parcel grabbing, scanning, and placement"
+    ]
+  },
+  "jd-logistics-yilang-15m-parcel-operations": {
+    "title": "JD Logistics Yilang Dual-Arm System Surpasses 15M Parcel Operations With ≥99.5% Grasp Success",
+    "summary": "Running across JD Logistics' warehouse network, the Yilang embodied system has completed over 15 million operations on cartons, soft parcels, and irregular items, achieving a 69.1% loading rate and ≥99.5% grab-and-place success.",
+    "metrics": [
+      "15M+ cumulative parcel operations (cartons, soft, irregular)",
+      "69.1% dual-arm loading rate",
+      "≥99.5% grab-and-place success rate"
+    ]
+  },
+  "atomix-dexmal-apex-tiered-warehouse-scheduling": {
+    "title": "ATOMIX (× Dexmal) Deploys Tiered Warehouse Scheduling Reaching >99.9% Picking Success",
+    "summary": "Following its June 2026 merger with Dexmal, ATOMIX uses Hetu scheduling to route standard goods to L1 gantry robots, flexible/irregular items to L2 Apex embodied robots, and exceptions to L3 manual stations, reporting >99.9% picking success.",
+    "metrics": [
+      "3-tier routing: L1 coordinate, L2 Apex embodied, L3 human",
+      "Unified orchestration via Hetu scheduling platform",
+      ">99.9% reported overall picking success rate"
+    ]
   }
 }

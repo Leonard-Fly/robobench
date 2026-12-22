@@ -1,5 +1,65 @@
 [
   {
+    "id": "atomix-dexmal-apex-tiered-warehouse-scheduling",
+    "title": "ATOMIX（× Dexmal）推出河图分层调度仓储方案：标准+异形+人工协同，拣选成功率超 99.9%",
+    "summary": "Dexmal 与 ATOMIX 合并后推出分层任务调度架构：通过河图（Hetu）系统统一调度，标准品交由 L1 坐标机器人、柔性异形件交由 L2 Apex 具身机器人、异常件流转 L3 人工工位，实现整体拣选成功率超 99.9%。",
+    "client": "Commercial Logistics Centers",
+    "clientZh": "商业仓储分拣中心",
+    "robotName": "ATOMIX Apex + Hetu Scheduling",
+    "country": "中国",
+    "sector": "logistics",
+    "stage": "commercial",
+    "date": "2026-12",
+    "metrics": [
+      "L1 坐标 + L2 Apex 具身 + L3 人工分层协同",
+      "统一由河图（Hetu）调度平台实时分配任务",
+      "报告整体拣选成功率超 99.9%"
+    ],
+    "sourceName": "GlobeNewswire",
+    "sourceUrl": "https://www.globenewswire.com/news-release/2026/12/21/3425599/0/en/physical-ai-in-warehousing-and-logistics-report-2026-parcel-induction-truck-unloading-and-stacking-robots-move-to-scaled-deployment-profiling-geek-hai-robotics-boston-dynamics-20-o.html",
+    "dataUpdated": "2026-12-22"
+  },
+  {
+    "id": "jd-logistics-yilang-15m-parcel-operations",
+    "title": "京东物流“异狼”具身双臂分拣系统累计完成超 1,500 万次包裹作业，抓放成功率 ≥99.5%",
+    "summary": "依托自营仓网、超脑平台与运营数据，京东物流“异狼”具身机器人累计完成超 1,500 万次纸箱、软包及异形件包裹作业，双臂系统装车率达 69.1%，抓放成功率不低于 99.5%，有效降低单件分拣成本。",
+    "client": "JD Logistics Warehouse Network",
+    "clientZh": "京东物流自营仓网",
+    "robotName": "JD Logistics Yilang (异狼)",
+    "country": "中国",
+    "sector": "logistics",
+    "stage": "commercial",
+    "date": "2026-12",
+    "metrics": [
+      "累计完成超 1,500 万次多品类包裹作业",
+      "双臂装车率达 69.1%",
+      "抓放成功率 ≥99.5%"
+    ],
+    "sourceName": "GlobeNewswire",
+    "sourceUrl": "https://www.globenewswire.com/news-release/2026/12/21/3425599/0/en/physical-ai-in-warehousing-and-logistics-report-2026-parcel-induction-truck-unloading-and-stacking-robots-move-to-scaled-deployment-profiling-geek-hai-robotics-boston-dynamics-20-o.html",
+    "dataUpdated": "2026-12-22"
+  },
+  {
+    "id": "robotera-m7-guangdong-hangzhou-postal-network",
+    "title": "星动纪元 M7（含 XHAND1 / ERA-42）落地广东 8 市 11 点与杭州邮政 45 台包裹供件网络",
+    "summary": "星动纪元从单点验证迈向多节点复制，旗下 M7 搭配 XHAND1 灵巧手与 ERA-42 执行包裹抓取、翻转、扫码与投放，已在广东 8 个城市 11 个网点建立邮政供件网络，并在杭州邮政片区部署 45 台设备，实现 24 小时连续运行、单机效率超 1,500 件/小时。",
+    "client": "Guangdong & Hangzhou Postal Networks",
+    "clientZh": "广东与杭州邮政包裹供件网络",
+    "robotName": "ROBOTERA M7 + XHAND1",
+    "country": "中国",
+    "sector": "logistics",
+    "stage": "commercial",
+    "date": "2026-12",
+    "metrics": [
+      "广东 8 市 11 个网点 + 杭州邮政 45 台多节点部署",
+      "单机包裹处理效率超 1,500 件/小时",
+      "支持 24 小时连续自动化供件作业"
+    ],
+    "sourceName": "GlobeNewswire",
+    "sourceUrl": "https://www.globenewswire.com/news-release/2026/12/21/3425599/0/en/physical-ai-in-warehousing-and-logistics-report-2026-parcel-induction-truck-unloading-and-stacking-robots-move-to-scaled-deployment-profiling-geek-hai-robotics-boston-dynamics-20-o.html",
+    "dataUpdated": "2026-12-22"
+  },
+  {
     "id": "mitsubishi-estate-agibot-a3-ultra-trial",
     "title": "三菱地所宣布租赁试运行智元 AGIBOT A3 Ultra 人形机器人，覆盖写字楼与集团仓库",
     "summary": "据 RoboSelect360 12 月报告，日本综合地产巨头三菱地所（Mitsubishi Estate）于 12 月 2 日宣布通过租赁方式启动智元机器人 A3 Ultra 现场试用，首批覆盖集团写字楼并逐步扩展至旗下物流仓库。",

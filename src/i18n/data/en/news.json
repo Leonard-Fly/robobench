@@ -873,5 +873,21 @@
   "boston-dynamics-atlas-vlm-vla-blog-2026-12-19": {
     "title": "Boston Dynamics Details Atlas VLM-VLA Stack After 98% Parts-Sequencing Rate at Hyundai Plant",
     "summary": "On December 19, Boston Dynamics published results showing electric Atlas achieved a 98% end-to-end part sequence completion rate at Hyundai's Georgia facility with a 9.5% intervention rate (~once per 20 minutes, largely via natural-language prompts without teleoperation), while targeting a ~2× speed gain for mass production."
+  },
+  "innoscience-uniontec-gan-joint-module-2026-12-22": {
+    "title": "Innoscience and Uniontec Launch GaN-Powered Dexa Cyclo Joint Module With 50% Lower Losses",
+    "summary": "On December 22, Innoscience and Uniontec Intelligent unveiled the Dexa Cyclo cycloidal joint module powered by Innoscience's INN100EBD018EAD low-voltage GaN device, cutting power conversion losses by 50%, shrinking the main power stage by 75% (overall module 15–20% smaller), and integrating dual magnetic encoders, force sensing, brake, and 100 Mbps EtherCAT."
+  },
+  "hangzhou-binjiang-embodied-ai-training-center-2026-12-22": {
+    "title": "Hangzhou Binjiang Opens Embodied AI Training Facility With 40+ Real-World Workstations",
+    "summary": "Reported December 22, Hangzhou's Binjiang tech hub launched a dedicated embodied AI training center featuring more than 40 setups—including mock supermarkets, mine tunnels, and fruit-harvesting zones—judging robots solely on consistent task execution."
+  },
+  "suzhou-3rd-embodied-ai-humanoid-summit-2026-12-22": {
+    "title": "3rd China Embodied AI & Humanoid Summit Opens in Suzhou; 2026 Shipments Projected Past 38,000 Units",
+    "summary": "Held December 22–23 in Suzhou, the summit connected OEMs, component suppliers, AI teams, and buyers. It cited Counterpoint Research data showing over 16,000 global humanoid shipments in Q3 2026, with full-year volume projected to exceed 38,000 units."
+  },
+  "physical-ai-warehousing-report-2026-12-21": {
+    "title": "2026 Warehousing Physical AI Report Tracks Scaled Rollouts in Parcel Induction, Stacking, and Unloading",
+    "summary": "Profiling 23 warehouse robotics firms on December 21, the report highlights a shift from pilots to continuous batch deployments led by fixed-station parcel induction, unloading, and tiered scheduling systems from ROBOTERA, JD Logistics, and ATOMIX."
   }
 }

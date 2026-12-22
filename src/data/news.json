@@ -1,5 +1,62 @@
 [
   {
+    "id": "innoscience-uniontec-gan-joint-module-2026-12-22",
+    "title": "英诺赛科联合联创智能推出 GaN 摆线关节模组 Dexa Cyclo：功率损耗降 50%、主功率级缩小 75%",
+    "summary": "12 月 22 日，英诺赛科（Innoscience）与联创智能（Uniontec Intelligent）宣布合作推出集成氮化镓（GaN）功率系统的 Dexa Cyclo 摆线关节模组，采用 INN100EBD018EAD 低压 GaN 器件，功率转换损耗降低 50%、主功率级体积缩小 75%、整模组尺寸缩小 15–20%，集成双磁编码器、力传感、制动器与 100 Mbps EtherCAT。",
+    "company": "Innoscience & Uniontec Intelligent",
+    "companyZh": "英诺赛科 / 联创智能",
+    "country": "中国",
+    "category": "technical",
+    "publishedAt": "2026-12-22",
+    "sourceName": "PR Newswire / Morningstar",
+    "sourceUrl": "https://www.morningstar.com/news/pr-newswire/20261222hk24786/innoscience-and-uniontec-intelligent-target-the-138-billion-humanoid-robotics-market-with-gan-technology",
+    "tags": [
+      "英诺赛科",
+      "GaN",
+      "关节模组",
+      "核心零部件"
+    ],
+    "dataUpdated": "2026-12-22"
+  },
+  {
+    "id": "hangzhou-binjiang-embodied-ai-training-center-2026-12-22",
+    "title": "杭州滨江具身智能实训基地投用：配备超 40 个真实模拟作业工位",
+    "summary": "12 月 22 日报道，杭州高新区（滨江）建成投用具身智能训练中心，设模拟超市、矿井隧道、番茄采摘等超 40 种训练场景；基地不设产品展板，以能否连续稳定完成操作步骤作为唯一考核标准，加速机器人从展台走向实景作业。",
+    "company": "Hangzhou Binjiang",
+    "companyZh": "杭州滨江高新区",
+    "country": "中国",
+    "category": "commercial",
+    "publishedAt": "2026-12-22",
+    "sourceName": "GlobeNewswire / Xinhua-AsiaNet",
+    "sourceUrl": "https://www.globenewswire.com/news-release/2026/12/22/3425765/0/en/robots-step-out-of-showroom-how-china-s-tech-hub-binjiang-is-taking-embodied-ai-into-real-life.html",
+    "tags": [
+      "杭州滨江",
+      "具身训练场",
+      "数据采集",
+      "实景测试"
+    ],
+    "dataUpdated": "2026-12-22"
+  },
+  {
+    "id": "suzhou-3rd-embodied-ai-humanoid-summit-2026-12-22",
+    "title": "第三届中国具身智能与人形机器人创新峰会在苏州举行，2026 全球出货预计破 3.8 万台",
+    "summary": "12 月 22 日至 23 日，第三届中国具身智能与人形机器人创新峰会在江苏苏州召开，聚焦具身大脑、小脑运控、核心零部件与商用落地。会议援引 Counterpoint Research 数据称，2026 年 Q3 全球人形机器人出货量超 1.6 万台，全年预计突破 3.8 万台。",
+    "company": "China Embodied AI Summit",
+    "companyZh": "中国具身智能与人形机器人创新峰会",
+    "country": "中国",
+    "category": "commercial",
+    "publishedAt": "2026-12-22",
+    "sourceName": "搜狐财经",
+    "sourceUrl": "https://m.sohu.com/a/1118168455_223764?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+    "tags": [
+      "苏州峰会",
+      "出货量",
+      "Counterpoint",
+      "供应链"
+    ],
+    "dataUpdated": "2026-12-22"
+  },
+  {
     "id": "iluvatar-corex-rlinf-pi05-20k-steps-2026-12-21",
     "title": "天数智芯完成 RLinf 具身强化学习框架适配并跑通 π0.5 两万步零中断；曦选创智获 5 亿元天使轮",
     "summary": "12 月 21 日报道，天数智芯（HK9903）完成具身智能强化学习框架 RLinf 适配并合入官方主线，在单台多卡服务器上零中断跑完 π0.5 两万步监督微调；同日披露沐曦与优必选合资公司曦选创智已完成 5 亿元天使轮融资（估值 40 亿元），首颗机器人“大小脑一体”SoC 计划 2027 H2 流片、2028 年量产。",
@@ -55,6 +112,25 @@
       "行业合规"
     ],
     "dataUpdated": "2026-12-21"
+  },
+  {
+    "id": "physical-ai-warehousing-report-2026-12-21",
+    "title": "2026 仓储与物流物理 AI 报告：包裹供件、装卸与码垛迈向规模化连续部署",
+    "summary": "12 月 21 日发布的行业报告追踪全球 23 家仓储机器人企业，指出物理 AI 正从演示转向批量采购与跨站点复制，星动纪元 M7、京东物流异狼与 ATOMIX 分层调度方案等已在邮政供件、分拣和装卸场景实现高节拍连续作业。",
+    "company": "Research and Markets",
+    "companyZh": "Research and Markets",
+    "country": "爱尔兰",
+    "category": "commercial",
+    "publishedAt": "2026-12-21",
+    "sourceName": "GlobeNewswire",
+    "sourceUrl": "https://www.globenewswire.com/news-release/2026/12/21/3425599/0/en/physical-ai-in-warehousing-and-logistics-report-2026-parcel-induction-truck-unloading-and-stacking-robots-move-to-scaled-deployment-profiling-geek-hai-robotics-boston-dynamics-20-o.html",
+    "tags": [
+      "仓储物流",
+      "物理AI",
+      "包裹供件",
+      "行业报告"
+    ],
+    "dataUpdated": "2026-12-22"
   },
   {
     "id": "engineai-t800-triple-backflip-1080-2026-12-19",
