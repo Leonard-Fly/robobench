@@ -457,5 +457,41 @@
       "Unified orchestration via Hetu scheduling platform",
       ">99.9% reported overall picking success rate"
     ]
+  },
+  "unitree-g1d-auto-parts-factory-loading": {
+    "title": "Unitree G1-D Dual-Arm Humanoid Enters Auto Interior Parts Factory for Multi-Station Loading",
+    "summary": "Unitree disclosed that its G1-D dual-arm humanoid has been deployed inside an automotive cabin interior parts plant, performing multi-station loading/unloading of flexible sheet parts and open shells with cross-station skill reuse.",
+    "metrics": [
+      "Multi-station loading and unloading on live auto parts lines",
+      "Handles flexible sheet parts and open-shell components",
+      "Reuses manipulation skills across workstations"
+    ]
+  },
+  "figure-ai-the-loop-400-humanoids-facility": {
+    "title": "Figure AI Operates 400 Figure 03 Humanoids at 'The Loop' Fleet-Scale RL Facility",
+    "summary": "Figure AI has assembled 400 Figure 03 units inside one facility to run controlled real-world RL experiments on mock-kitchen tasks, syncing experience data and pushing OTA policy updates every five minutes.",
+    "metrics": [
+      "400 Figure 03 humanoids running concurrently under one roof",
+      "5-minute feedback, fine-tuning, and OTA policy update cycle",
+      "Focused on controlled dishwashing tasks; no success-rate gains published yet"
+    ]
+  },
+  "edion-namba-osaka-humanoid-store-trial": {
+    "title": "Japan's EDION Flagship Store in Osaka Trials Two Humanoid Robots for Customer Guidance",
+    "summary": "Starting December 19, 2026, major electronics retailer EDION began testing two humanoid robots on the first floor of its Namba main store in Osaka for in-store navigation and product explanations.",
+    "metrics": [
+      "2 humanoid reference units tested at Osaka flagship 1F",
+      "Validates live customer guidance and product explanation",
+      "Paired with an interactive AI appliance experience zone"
+    ]
+  },
+  "humanoid-uk-schaeffler-germany-deployment": {
+    "title": "UK's Humanoid Plans January 2027 Deployments at Two Schaeffler Plants in Germany",
+    "summary": "Following over 222,000 physical task repetitions across its 12-robot R&D fleet, Reuters reports British startup Humanoid plans deployments at two Schaeffler sites in Germany beginning January 2027.",
+    "metrics": [
+      "222,000+ physical task runs completed on 12-robot R&D fleet",
+      "Two Schaeffler sites in Germany targeted for January 2027",
+      "Pairs European AI robotics with established automotive supplier sites"
+    ]
   }
 }

@@ -1,5 +1,87 @@
 [
   {
+    "id": "humanoid-uk-schaeffler-germany-deployment",
+    "title": "英国 Humanoid 计划 2027 年 1 月起在德国舍弗勒两座工厂部署轮式机器人",
+    "summary": "据路透社报道，在完成 12 台研发车队超 22.2 万次物理任务重复验证后，英国机器人公司 Humanoid 计划自 2027 年 1 月起在德国舍弗勒（Schaeffler）两座制造工厂启动商业化部署验证。",
+    "client": "Schaeffler (2 German Plants)",
+    "clientZh": "德国舍弗勒（2 座工厂）",
+    "robotName": "Humanoid Alpha Wheeled",
+    "country": "德国",
+    "sector": "manufacturing",
+    "stage": "pilot",
+    "date": "2026-12",
+    "metrics": [
+      "Alpha Wheeled 研发车队累计完成 22.2 万+次任务重复",
+      "计划 2027 年 1 月进驻舍弗勒两座德国工厂",
+      "欧洲工业制造场景实用化代表性试点"
+    ],
+    "sourceName": "Reuters / Automation History",
+    "sourceUrl": "https://automationhistory.com/blogs/news/physical-ai-factories-warehouse-intelligence-semiconductor-resilience-december-23-2026",
+    "dataUpdated": "2026-12-25"
+  },
+  {
+    "id": "edion-namba-osaka-humanoid-store-trial",
+    "title": "日本家电零售巨头 EDION 大阪难波本店启动人形机器人导购实证实验",
+    "summary": "2026 年 12 月 19 日起，日本家电连锁 EDION（爱电王）在大阪市中央区难波本店 1 楼启用 2 台参考展示人形机器人开展店頭引导与商品说明实证实验，同步配套 AI 家电体验专区。",
+    "client": "EDION Namba Main Store (Osaka)",
+    "clientZh": "EDION 爱电王大阪难波本店",
+    "robotName": "Humanoid Store Guides (2 units)",
+    "country": "日本",
+    "sector": "retail",
+    "stage": "pilot",
+    "date": "2026-12",
+    "metrics": [
+      "大阪难波旗舰店 1 楼部署 2 台人形机器人参考测试",
+      "承担门店导览引导与商品说明交互验证",
+      "同步设立“可看可触可试”AI 家电体验区"
+    ],
+    "sourceName": "RAXUS Link",
+    "sourceUrl": "https://media.raxus.inc/news/edion-namba-humanoid-robot-demo/",
+    "dataUpdated": "2026-12-25"
+  },
+  {
+    "id": "figure-ai-the-loop-400-humanoids-facility",
+    "title": "Figure AI 部署 400 台 Figure 03 构建“The Loop”真机强化学习集群训练中心",
+    "summary": "Figure AI 在单一设施内集结 400 台 Figure 03 人形机器人执行模拟厨房家务任务（如洗碗），每 5 分钟同步汇总成功与失败经验进行大模型微调并 OTA 回传策略，开展受控集群级真机 RL 实验。",
+    "client": "Figure AI (The Loop Facility)",
+    "clientZh": "Figure AI（The Loop 集群训练基地）",
+    "robotName": "Figure 03",
+    "relatedRobotId": "figure-03",
+    "country": "美国",
+    "sector": "retail",
+    "stage": "pilot",
+    "date": "2026-12",
+    "metrics": [
+      "单基地集中运行 400 台 Figure 03 机器人",
+      "每 5 分钟闭环上传经验并无线 OTA 下发新策略",
+      "当前主要聚焦洗碗等可控家务任务，尚未公布成功率提升幅度"
+    ],
+    "sourceName": "Figure AI Official Blog",
+    "sourceUrl": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+    "dataUpdated": "2026-12-25"
+  },
+  {
+    "id": "unitree-g1d-auto-parts-factory-loading",
+    "title": "宇树科技 G1-D 双臂人形机器人落地汽配工厂，实现多工位上下料与柔性件抓取",
+    "summary": "宇树科技披露其 G1-D 双臂人形机器人已部署至汽车座舱内饰件工厂，承担多个工位的上料与下料作业，成功应对“一提就弯”的柔性片材与带开口壳体等工件，实现上下料技能跨工位复用。",
+    "client": "Automotive Interior Parts Factory",
+    "clientZh": "汽车座舱内饰件工厂",
+    "robotName": "Unitree G1-D",
+    "relatedRobotId": "unitree-g1",
+    "country": "中国",
+    "sector": "automotive",
+    "stage": "pilot",
+    "date": "2026-12",
+    "metrics": [
+      "覆盖汽车零部件多工位上下料作业",
+      "可处理柔性片材与带开口异形壳体",
+      "实现操作技能跨工位迁移复用"
+    ],
+    "sourceName": "新浪科技 / IT之家",
+    "sourceUrl": "https://finance.sina.com.cn/tech/digi/2026-12-23/doc-inkfcppe0787471.shtml",
+    "dataUpdated": "2026-12-25"
+  },
+  {
     "id": "atomix-dexmal-apex-tiered-warehouse-scheduling",
     "title": "ATOMIX（× Dexmal）推出河图分层调度仓储方案：标准+异形+人工协同，拣选成功率超 99.9%",
     "summary": "Dexmal 与 ATOMIX 合并后推出分层任务调度架构：通过河图（Hetu）系统统一调度，标准品交由 L1 坐标机器人、柔性异形件交由 L2 Apex 具身机器人、异常件流转 L3 人工工位，实现整体拣选成功率超 99.9%。",

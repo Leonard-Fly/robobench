@@ -889,5 +889,25 @@
   "physical-ai-warehousing-report-2026-12-21": {
     "title": "2026 Warehousing Physical AI Report Tracks Scaled Rollouts in Parcel Induction, Stacking, and Unloading",
     "summary": "Profiling 23 warehouse robotics firms on December 21, the report highlights a shift from pilots to continuous batch deployments led by fixed-station parcel induction, unloading, and tiered scheduling systems from ROBOTERA, JD Logistics, and ATOMIX."
+  },
+  "renesas-atom-humanoid-chips-fab-trials-2026-12-24": {
+    "title": "Renesas and Tokyo Startup Atom Sign MOU on Humanoid Chips and Chip-Fab Trials",
+    "summary": "On December 24, Renesas Electronics and Atom signed a non-binding MOU to co-develop motor, sensor, and power semiconductors for humanoid robots and explore testing Atom humanoids inside Renesas semiconductor plants."
+  },
+  "beijing-robotics-output-up-42pct-2026-12-24": {
+    "title": "Beijing Robotics Industry Output Jumps 42.1% YoY in First Three Quarters of 2026",
+    "summary": "Disclosed at the December 23 Beijing Embodied AI Robot Industry Development Conference, Beijing's robotics industry output rose 42.1% year-on-year in Q1–Q3 2026, with full-year revenue growth expected to exceed 20%."
+  },
+  "humanoid-222k-task-runs-q1-2027-2026-12-23": {
+    "title": "UK's Humanoid Reports 222,000+ Alpha Wheeled Task Runs Ahead of Q1 2027 Commercial Rollout",
+    "summary": "On December 23, UK robotics developer Humanoid disclosed over 222,000 physical task repetitions across its 12-robot R&D fleet and plans to unveil next-generation wheeled robots for commercial deployment in Q1 2027."
+  },
+  "figure-ai-the-loop-400-humanoids-2026-12-22": {
+    "title": "Figure AI Launches 'The Loop': 400 Humanoids Running Fleet-Scale RL on 5-Minute OTA Cycles",
+    "summary": "On December 22, Figure AI unveiled The Loop, bringing 400 Figure 03 humanoids under one roof to run real-world reinforcement learning experiments—uploading successes and failures every five minutes to fine-tune models and push OTA policy updates."
+  },
+  "kawasaki-foxconn-taiwan-ai-robotics-jv-2026-12-22": {
+    "title": "Kawasaki Heavy Industries and Foxconn Sign MOU for Taiwan AI Robotics Joint Venture",
+    "summary": "On December 22, Kawasaki Heavy Industries and Foxconn (via its venture fund and Pan-International, 51% combined; Kawasaki 49%) signed an MOU to form a Taiwan-based AI robotics JV focusing first on standard semi-humanoid robots in manufacturing and healthcare, then expanding to data centers and semiconductors."
   }
 }

@@ -1,5 +1,62 @@
 [
   {
+    "id": "renesas-atom-humanoid-chips-fab-trials-2026-12-24",
+    "title": "瑞萨电子与日本人形机器人初创 Atom 签署 MOU，联合研发专用芯片并拟在晶圆厂测试",
+    "summary": "12 月 24 日，瑞萨电子与东京人形机器人公司 Atom 签署非约束性合作备忘录，围绕人形机器人电机、传感器与功率半导体展开联合开发，并探讨在瑞萨半导体晶圆厂内测试部署 Atom 人形机器人。",
+    "company": "Renesas Electronics & Atom Inc.",
+    "companyZh": "瑞萨电子 / Atom",
+    "country": "日本",
+    "category": "commercial",
+    "publishedAt": "2026-12-24",
+    "sourceName": "i10X / Renesas Official",
+    "sourceUrl": "https://i10x.ai/news/renesas-atom-humanoid-robot-chips-semiconductor-fab-trials",
+    "tags": [
+      "瑞萨电子",
+      "Atom",
+      "机器人芯片",
+      "晶圆厂实测"
+    ],
+    "dataUpdated": "2026-12-25"
+  },
+  {
+    "id": "beijing-robotics-output-up-42pct-2026-12-24",
+    "title": "北京市前三季度机器人产业产值同比增长 42.1%，全年营收增速预计超 20%",
+    "summary": "12 月 23 日北京市具身智能机器人产业发展大会披露，2026 年前三季度北京市机器人产业产值同比增长 42.1%，预计全年机器人行业营收继续保持 20% 以上增速。",
+    "company": "Beijing Municipal Bureau of Economy & IT",
+    "companyZh": "北京市经信局",
+    "country": "中国",
+    "category": "policy",
+    "publishedAt": "2026-12-24",
+    "sourceName": "新华社 / 人民网财经",
+    "sourceUrl": "http://finance.people.com.cn/n1/2026/1224/c1004-40857395.html",
+    "tags": [
+      "北京",
+      "产业数据",
+      "具身智能",
+      "政策大会"
+    ],
+    "dataUpdated": "2026-12-25"
+  },
+  {
+    "id": "humanoid-222k-task-runs-q1-2027-2026-12-23",
+    "title": "英国 Humanoid 披露 Alpha Wheeled 累计完成 22.2 万次任务测试，瞄准 2027 Q1 商业部署",
+    "summary": "12 月 23 日，英国机器人厂商 Humanoid 公布其 12 台研发车队在 Alpha Wheeled 平台上累计完成超 22.2 万次物理任务重复测试，计划于 2027 年 Q1 推出新一代轮式机器人并推进德国舍弗勒两处工厂部署。",
+    "company": "Humanoid",
+    "companyZh": "Humanoid",
+    "country": "英国",
+    "category": "commercial",
+    "publishedAt": "2026-12-23",
+    "sourceName": "Robotico",
+    "sourceUrl": "https://robotico.market/news/humanoid-reports-222-000-robot-task-runs-and-targets-q1-2027-commercial-deployme",
+    "tags": [
+      "Humanoid",
+      "Alpha Wheeled",
+      "舍弗勒",
+      "商业化"
+    ],
+    "dataUpdated": "2026-12-25"
+  },
+  {
     "id": "innoscience-uniontec-gan-joint-module-2026-12-22",
     "title": "英诺赛科联合联创智能推出 GaN 摆线关节模组 Dexa Cyclo：功率损耗降 50%、主功率级缩小 75%",
     "summary": "12 月 22 日，英诺赛科（Innoscience）与联创智能（Uniontec Intelligent）宣布合作推出集成氮化镓（GaN）功率系统的 Dexa Cyclo 摆线关节模组，采用 INN100EBD018EAD 低压 GaN 器件，功率转换损耗降低 50%、主功率级体积缩小 75%、整模组尺寸缩小 15–20%，集成双磁编码器、力传感、制动器与 100 Mbps EtherCAT。",
@@ -55,6 +112,47 @@
       "供应链"
     ],
     "dataUpdated": "2026-12-22"
+  },
+  {
+    "id": "figure-ai-the-loop-400-humanoids-2026-12-22",
+    "title": "Figure AI 发布集群真机强化学习设施“The Loop”：400 台人形机器人每 5 分钟同步经验并 OTA",
+    "summary": "12 月 22 日，Figure AI 宣布启动“The Loop”真机强化学习实验基地，将 400 台 Figure 03 集中于同一场地执行家务任务（如洗碗），每 5 分钟统一上传成功与失败经验用于微调大模型并无线 OTA 下发新策略，以验证集群级受控 RL 配方。",
+    "company": "Figure AI",
+    "companyZh": "Figure AI",
+    "country": "美国",
+    "category": "technical",
+    "publishedAt": "2026-12-22",
+    "sourceName": "Figure AI Official Blog",
+    "sourceUrl": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+    "tags": [
+      "Figure AI",
+      "The Loop",
+      "真机强化学习",
+      "集群训练"
+    ],
+    "relatedRobotIds": [
+      "figure-03"
+    ],
+    "dataUpdated": "2026-12-25"
+  },
+  {
+    "id": "kawasaki-foxconn-taiwan-ai-robotics-jv-2026-12-22",
+    "title": "川崎重工与鸿海（广宇科技）官方签署 MOU，拟在台湾合资成立 AI 机器人公司",
+    "summary": "12 月 22 日，日本川崎重工与鸿海科技集团（旗下风投基金与子公司广宇科技 Pan-International）正式发布联合声明，签署备忘录拟在台湾设立 AI 机器人合资企业（鸿海方持股 51%、川崎 49%），初期聚焦制造与医疗标准半人形机器人，并逐步拓展至数据中心与半导体运维。",
+    "company": "Kawasaki Heavy Industries & Foxconn",
+    "companyZh": "川崎重工 / 鸿海集团",
+    "country": "日本",
+    "category": "commercial",
+    "publishedAt": "2026-12-22",
+    "sourceName": "Kawasaki Official PDF / Taipei Times",
+    "sourceUrl": "https://global.kawasaki.com/news_261222-2e.pdf",
+    "tags": [
+      "川崎重工",
+      "鸿海",
+      "广宇科技",
+      "合资企业"
+    ],
+    "dataUpdated": "2026-12-25"
   },
   {
     "id": "iluvatar-corex-rlinf-pi05-20k-steps-2026-12-21",
