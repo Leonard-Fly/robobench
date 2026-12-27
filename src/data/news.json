@@ -1,5 +1,62 @@
 [
   {
+    "id": "ubtech-5000-industrial-humanoids-2026-12-26",
+    "title": "优必选工业人形机器人累计下线突破 5,000 台，一年内完成千台至五千台跨越",
+    "summary": "截至 2026 年 12 月 26 日，优必选工业人形机器人累计下线（制造出厂口径）已突破 5,000 台；相比 2025 年 12 月第 1,000 台下线，一年内实现产能与下线量 5 倍跃升。",
+    "company": "UBTECH Robotics",
+    "companyZh": "优必选",
+    "country": "中国",
+    "category": "commercial",
+    "publishedAt": "2026-12-26",
+    "sourceName": "新浪新闻",
+    "sourceUrl": "https://news.sina.cn/bignews/insight/2026-12-27/detail-inkfqpxc5735929.d.html?vt=4",
+    "tags": [
+      "优必选",
+      "工业人形机器人",
+      "下线量",
+      "量产"
+    ],
+    "dataUpdated": "2026-12-27"
+  },
+  {
+    "id": "soop-supers-livestream-humanoid-2026-12-26",
+    "title": "韩国流媒体平台 SOOP 发布直播拍摄人形机器人 Supers，支持打赏互动表演",
+    "summary": "12 月 26 日，韩国流媒体平台 SOOP 在首尔 2026 SOOP Streamer Awards 现场发布物理 AI 人形机器人 Supers，专为直播拍摄设计，并可实时响应观众打赏表演舞蹈与武术动作。",
+    "company": "SOOP",
+    "companyZh": "SOOP（韩国）",
+    "country": "韩国",
+    "category": "technical",
+    "publishedAt": "2026-12-26",
+    "sourceName": "Emergent / Seoul Economic Daily",
+    "sourceUrl": "https://emergent.sh/news/soop-unveils-supers-humanoid-robot-livestreams",
+    "tags": [
+      "SOOP",
+      "Supers",
+      "直播机器人",
+      "文娱交互"
+    ],
+    "dataUpdated": "2026-12-27"
+  },
+  {
+    "id": "humanoid-schaeffler-16h-shifts-jan-2027-2026-12-26",
+    "title": "英国 Humanoid 轮式机器人将于 2027 年 1 月在德国舍弗勒启动 16 小时班次作业",
+    "summary": "12 月 26 日最新报道披露，英国机器人开发商 Humanoid 部署至德国舍弗勒（Schaeffler）工厂的轮式机器人将于 2027 年 1 月正式启动每天 16 小时的双班次连续作业验证。",
+    "company": "Humanoid & Schaeffler",
+    "companyZh": "Humanoid / 舍弗勒",
+    "country": "英国",
+    "category": "commercial",
+    "publishedAt": "2026-12-26",
+    "sourceName": "Robots International",
+    "sourceUrl": "https://www.robotsinternational.com/news/Humanoid-Schaeffler-16-Hour-Shifts-January.htm",
+    "tags": [
+      "Humanoid",
+      "舍弗勒",
+      "16小时班次",
+      "工业落地"
+    ],
+    "dataUpdated": "2026-12-27"
+  },
+  {
     "id": "altinay-grass-h01-humanoid-2027-2026-12-25",
     "title": "土耳其科技集团 Altinay 宣布将于 2027 年底推出人形机器人 GRASS H01",
     "summary": "12 月 25 日报道，土耳其 Altinay 集团计划在 2027 年底前正式发布其自主研发的人形机器人 GRASS H01，进一步丰富全球区域性工业人形机器人供给。",

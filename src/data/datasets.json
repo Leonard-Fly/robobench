@@ -991,5 +991,115 @@
     "paperUrl": "https://arxiv.org/abs/2611.06817",
     "datasetUrl": "https://huggingface.co/datasets/DAGroup-PKU/Open-HumanWAM-50K",
     "dataUpdated": "2026-12-13"
+  },
+  {
+    "id": "xdof-abc-130k",
+    "name": "XDOF ABC-130K",
+    "nameZh": "XDOF ABC-130K 开源双臂遥操作数据集",
+    "org": "XDOF",
+    "orgZh": "XDOF",
+    "country": "美国",
+    "releaseDate": "2026-10",
+    "openSource": true,
+    "license": "Apache-2.0（可商用）",
+    "specs": {
+      "trajectories_k": 130.7,
+      "hours": 3590.7,
+      "tasks_count": "200 项真实双臂操作任务（130,703 条遥操作回合）",
+      "storage_tb": null,
+      "embodiments": "双臂机器人操作平台",
+      "modalities": "多视角视频 + 关节状态/动作",
+      "annotations": "任务标签与遥操作示范回合",
+      "collection_method": "真实机器人双臂遥操作采集",
+      "data_format": "Hugging Face Datasets"
+    },
+    "highlights": [
+      "目前全球规模最大的 Apache-2.0 可商用真机遥操作开源数据集",
+      "包含 3,590.7 小时、130,703 条高质量双臂操作回合，覆盖 200 项任务",
+      "在 Hugging Face 近一个月下载量超 70.7 万次，便于科研与商业模型直接预训练",
+      "数据提供方 XDOF 专注于高一致性真机示范采集与商业化数据工厂"
+    ],
+    "applications": [
+      "双臂灵巧操作 VLA 预训练与微调",
+      "可商用具身基础模型训练",
+      "多任务跨场景操作策略评测"
+    ],
+    "description": "XDOF ABC-130K 是 XDOF 开源的 3,590.7 小时、130,703 条真机双臂遥操作数据集，采用 Apache-2.0 可商用协议，覆盖 200 项任务，是目前公开索引中规模最大的可商用真机遥操作数据集。",
+    "datasetUrl": "https://huggingface.co/datasets/XDOF/ABC-130k",
+    "dataUpdated": "2026-12-27"
+  },
+  {
+    "id": "fineart",
+    "name": "FineART",
+    "nameZh": "FineART 细粒度子任务标注双臂操作数据集",
+    "org": "Scale AI & Hugging Face LeRobot",
+    "orgZh": "Scale AI / Hugging Face LeRobot",
+    "country": "美国",
+    "releaseDate": "2026-10",
+    "openSource": true,
+    "license": "CC BY 4.0（可商用）",
+    "specs": {
+      "trajectories_k": 40.5,
+      "hours": 1718,
+      "tasks_count": "151 项双臂操作任务，533,913 条人工子任务时间段标注（平均每回合 ~13 步）",
+      "storage_tb": null,
+      "embodiments": "Trossen Stationary AI（ALOHA2 夹爪，14 维关节+夹爪状态/动作）",
+      "modalities": "4 路相机视频（1.855 亿帧）+ 14 维关节/夹爪状态与动作 + 双层自然语言标注",
+      "annotations": "三阶段人工流水线：采集/独立子任务人工标注（无 VLM 辅助）/第三方质检，含颜色与同类消歧",
+      "collection_method": "Scale AI Physical AI 团队真机遥操作采集",
+      "data_format": "LeRobot v3.0"
+    },
+    "highlights": [
+      "Scale AI 与 Hugging Face LeRobot 联合开源，原生集成 LeRobot v3.0 流式加载",
+      "包含 40,543 条遥操作回合（1,718 小时 / 1.855 亿帧）与 533,913 条纯人工细粒度子任务标注",
+      "颜色标注覆盖率 81%、同类物体消歧率 81%，显著增强空间与多步指令理解",
+      "配套开源 System 1–2 双层策略 FineART-VLA：空间指令任务成功率由 32% 升至 100%，新本体微调数据量省 10 倍"
+    ],
+    "applications": [
+      "双臂长程任务规划与子任务预测",
+      "System 1 / System 2 分层 VLA 训练",
+      "新机器人本体少样本快速迁移"
+    ],
+    "description": "FineART 是 Scale AI 联合 Hugging Face LeRobot 开源的双臂遥操作数据集（1,718 小时、40,543 回合、533,913 条纯人工细粒度子任务标注，CC BY 4.0），原生支持 LeRobot v3.0 并配套 FineART-VLA 模型。",
+    "paperUrl": "https://arxiv.org/pdf/2609.36416",
+    "datasetUrl": "https://huggingface.co/datasets/lerobot/FineART",
+    "dataUpdated": "2026-12-27"
+  },
+  {
+    "id": "openneodata",
+    "name": "OpenNeoData",
+    "nameZh": "OpenNeoData 跨本体视触觉操作开源数据集",
+    "org": "NeoteAI",
+    "orgZh": "NeoteAI",
+    "country": "中国",
+    "releaseDate": "2026-09",
+    "openSource": true,
+    "license": "CC BY-NC-SA 4.0（非商用）",
+    "specs": {
+      "trajectories_k": 200,
+      "hours": 5000,
+      "tasks_count": "250+ 项任务、200+ 种精细操作技能（完整版 NeoData 达 30,000+ 小时 / 450 任务）",
+      "storage_tb": null,
+      "embodiments": "6 种以上跨本体平台（每台均配备同步腕部视触觉传感）",
+      "modalities": "多视角 RGB 视频 + 同步视触觉图像 + 统一三轴力场表征 + 动作",
+      "annotations": "自动 + 人工双重质量控制（QC）",
+      "collection_method": "真机遥操作 + N0-TacUMI 手持视触觉采集",
+      "data_format": "Hugging Face / GitHub 开源仓库"
+    },
+    "highlights": [
+      "30,000 小时级 NeoData 语料的 5,000+ 小时高质量开源子集（超 20 万条轨迹）",
+      "跨 6 种机器人本体，每台均统一配备视触觉传感器并对齐为三轴力场表征",
+      "结合真机遥操作与 N0-TacUMI 手持采集，覆盖 250+ 项富含接触的精细操作任务",
+      "配套开源 NeoForce 训练/评测代码、HF 权重与 NeoSim 仿真环境"
+    ],
+    "applications": [
+      "视触觉融合（Visuotactile）基础策略训练",
+      "力场统一跨本体接触操作迁移",
+      "N0-TacUMI 与真机数据联合学习"
+    ],
+    "description": "OpenNeoData 是 NeoteAI 开源的 5,000+ 小时跨本体视触觉操作数据集（超 20 万条轨迹，CC BY-NC-SA 4.0），将真机遥操作与 N0-TacUMI 手持采集的视触觉信号统一至三轴力场表征，配套 NeoForce 权重与 NeoSim 仿真。",
+    "paperUrl": "https://arxiv.org/html/2608.29601v2",
+    "datasetUrl": "https://github.com/neoteai/N0-Foundation",
+    "dataUpdated": "2026-12-27"
   }
 ]

@@ -604,5 +604,71 @@
       "collection_method": "Curated unification of HumanNet, EgoSuite-Open100K, EgoDex, Gen-HumanEgo, and EgoVerse",
       "data_format": "LeRobot v3 (MP4 + Parquet)"
     }
+  },
+  "xdof-abc-130k": {
+    "description": "XDOF ABC-130K is an open-source, commercial-safe (Apache-2.0) bimanual robot teleoperation dataset containing 3,590.7 hours and 130,703 episodes across 200 tasks—the largest commercial-safe real-robot teleop corpus in the December 2026 index.",
+    "highlights": [
+      "Largest open Apache-2.0 commercial-safe real-robot teleoperation dataset",
+      "3,590.7 hours and 130,703 bimanual teleoperation episodes across 200 tasks",
+      "707K+ monthly downloads on Hugging Face",
+      "Built for immediate commercial and academic VLA pretraining"
+    ],
+    "applications": [
+      "Commercial-safe bimanual VLA pretraining",
+      "Multi-task manipulation policy fine-tuning",
+      "Cross-task manipulation benchmarking"
+    ],
+    "specs": {
+      "tasks_count": "200 real-world bimanual manipulation tasks (130,703 episodes)",
+      "embodiments": "Bimanual robot manipulation platform",
+      "modalities": "Multi-view video + joint states/actions",
+      "annotations": "Task labels and teleoperated episodes",
+      "collection_method": "Real-robot bimanual teleoperation",
+      "data_format": "Hugging Face Datasets"
+    }
+  },
+  "fineart": {
+    "description": "Co-released by Scale AI and Hugging Face LeRobot (CC BY 4.0, LeRobot v3.0), FineART contains 1,718 hours and 40,543 bimanual teleop episodes with 533,913 dense human-written subtask annotations across 151 tasks, paired with FineART-VLA.",
+    "highlights": [
+      "1,718 hours / 40,543 episodes / 185.5M 4-camera frames on Trossen Stationary AI (ALOHA2)",
+      "533,913 human-written, third-party-audited contiguous subtask labels (~13 per episode, no VLM assistance)",
+      "81% color mentions and 81% same-class object disambiguation for spatial grounding",
+      "FineART-VLA mid-training lifted spatial-instruction success from 32% to 100% and cut YAM fine-tuning data by 10x"
+    ],
+    "applications": [
+      "Long-horizon subtask planning and execution",
+      "System 1–System 2 hierarchical VLA training",
+      "10x more data-efficient cross-embodiment transfer"
+    ],
+    "specs": {
+      "tasks_count": "151 tasks; 533,913 contiguous human-written subtask annotations (~13/episode)",
+      "embodiments": "Trossen Stationary AI with ALOHA2 grippers (14-dim joint + gripper state/action)",
+      "modalities": "4-camera RGB video (185.5M frames) + 14-dim state/action + task & subtask text",
+      "annotations": "Three-stage human pipeline: teleop, independent subtask labeling, third-team QA",
+      "collection_method": "Real-robot bimanual teleoperation by Scale AI Physical AI team",
+      "data_format": "LeRobot v3.0"
+    }
+  },
+  "openneodata": {
+    "description": "OpenNeoData is a 5,000+ hour open-source subset of NeoteAI's 30,000-hour NeoData corpus (CC BY-NC-SA 4.0), featuring 200k+ trajectories across 6 embodiments with synchronized wrist-mounted visuotactile sensing unified into a 3-axis force representation.",
+    "highlights": [
+      "5,000+ hours and 200k+ contact-rich trajectories spanning 250+ tasks and 200+ skills",
+      "Covers 6 embodiments, every platform equipped with synchronized visuotactile sensing",
+      "Combines real-robot teleoperation with N0-TacUMI handheld capture and unified 3-axis force conversion",
+      "Accompanied by open NeoForce code/weights and NeoSim simulation environment"
+    ],
+    "applications": [
+      "Visuotactile foundation policy training",
+      "Cross-embodiment force-field manipulation transfer",
+      "Joint handheld TacUMI and real-robot learning"
+    ],
+    "specs": {
+      "tasks_count": "250+ tasks and 200+ skills (open subset of 30,000h / 450-task NeoData)",
+      "embodiments": "6+ robot embodiments with synchronized visuotactile sensing on every platform",
+      "modalities": "Multi-view RGB + synchronized tactile RGB + unified 3-axis force + actions",
+      "annotations": "Automated and human quality-control (QC) verification",
+      "collection_method": "Real-robot teleoperation + N0-TacUMI handheld capture",
+      "data_format": "Hugging Face & GitHub open repository"
+    }
   }
 }
