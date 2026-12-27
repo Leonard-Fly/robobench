@@ -2286,5 +2286,46 @@
       "sdk": "Edge-cloud architecture (local perception/control + cloud Doubao AI)"
     },
     "priceNote": "Pricing and release date not yet announced"
+  },
+  "knr-super-humanoid": {
+    "description": "Super Humanoid is a 2.9-meter, 2-metric-ton hydraulic industrial bipedal humanoid prototype unveiled in full by South Korea's KNR Systems on December 23, 2026. Rated to lift 300 kg per arm (600 kg dual-arm), it targets shipyards, steelwork, nuclear decommissioning, and disaster response.",
+    "highlights": [
+      "Full-body prototype standing 290 cm tall and weighing 2,000 kg (unveiled Dec 23, 2026)",
+      "300 kg payload per arm, 600 kg combined dual-arm lift; lower body rated for up to 3 tons total",
+      "Waterproof hydraulic hands deliver up to 300 kgf grip force alongside delicate force-controlled grasping",
+      "12-joint bipedal legs (6 per leg) with wheeled/tracked lower bodies and onboard operator cabin planned"
+    ],
+    "applications": [
+      "Shipbuilding and heavy steel construction",
+      "Nuclear plant decommissioning and high-radiation sites",
+      "Disaster debris clearing and heavy defense logistics"
+    ],
+    "specs": {
+      "sensors": "Joint position and force sensing with real-time teleoperation force feedback",
+      "sdk": "Remote control first, followed by onboard piloted cabin and Physical AI autonomy"
+    },
+    "priceNote": "Not publicly sold; CEO cited initial target of KRW 500–600M (~$375K–$450K)"
+  },
+  "minebeamitsumi-22-joint-hand": {
+    "description": "MinebeaMitsumi's next-generation 22-joint multi-fingered robot hand (including wrist), previewed in December 2026 ahead of its CES 2027 premiere. It upgrades from 15 to 22 joints and integrates proprietary in-house 3-axis fingertip force sensors, slotless motors, and ball screws.",
+    "highlights": [
+      "Expands joint count from 15 (CES 2026) to 22 joints including the wrist",
+      "Adds newly developed in-house 3-axis digital fingertip force sensors for slip detection alongside wire-mounted force sensors",
+      "Hybrid wire-and-link drive using proprietary slotless motors and low-friction high-load ball screws",
+      "Pairs with Microsoft Japan, Fuji Soft, and Headwaters for Azure-based teleop, simulation, and VLA autonomous demos"
+    ],
+    "applications": [
+      "High-DOF humanoid dexterous manipulation",
+      "Slip-preventing delicate grasping of soft objects",
+      "Autonomous Physical AI / VLA demonstrations"
+    ],
+    "specs": {
+      "speed_note": "Proprietary wire-and-link drive balancing finger speed and grip force",
+      "drive_type": "Wire + link hybrid drive (in-house slotless motors + low-friction ball screws)",
+      "tactile": "In-house 3-axis fingertip force sensors (digital output) + wire-mounted force sensors",
+      "interface": "Digital sensor output",
+      "sdk": "Azure-based teleop, sim, and VLA fine-tuning pipeline with Microsoft Japan, Fuji Soft & Headwaters"
+    },
+    "priceNote": "CES 2027 premiere preview; price and supply schedule undisclosed"
   }
 }

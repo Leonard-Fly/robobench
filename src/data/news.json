@@ -1,5 +1,24 @@
 [
   {
+    "id": "altinay-grass-h01-humanoid-2027-2026-12-25",
+    "title": "土耳其科技集团 Altinay 宣布将于 2027 年底推出人形机器人 GRASS H01",
+    "summary": "12 月 25 日报道，土耳其 Altinay 集团计划在 2027 年底前正式发布其自主研发的人形机器人 GRASS H01，进一步丰富全球区域性工业人形机器人供给。",
+    "company": "Altinay Group",
+    "companyZh": "Altinay 集团",
+    "country": "土耳其",
+    "category": "commercial",
+    "publishedAt": "2026-12-25",
+    "sourceName": "Anadolu / Note FCTX",
+    "sourceUrl": "https://note.com/future_cortex/n/nfa3c41b7e0b5?hl=en",
+    "tags": [
+      "Altinay",
+      "GRASS H01",
+      "人形机器人",
+      "土耳其"
+    ],
+    "dataUpdated": "2026-12-27"
+  },
+  {
     "id": "renesas-atom-humanoid-chips-fab-trials-2026-12-24",
     "title": "瑞萨电子与日本人形机器人初创 Atom 签署 MOU，联合研发专用芯片并拟在晶圆厂测试",
     "summary": "12 月 24 日，瑞萨电子与东京人形机器人公司 Atom 签署非约束性合作备忘录，围绕人形机器人电机、传感器与功率半导体展开联合开发，并探讨在瑞萨半导体晶圆厂内测试部署 Atom 人形机器人。",
@@ -548,6 +567,25 @@
       "boston-dynamics-spot"
     ],
     "dataUpdated": "2026-12-17"
+  },
+  {
+    "id": "aktoria-robotics-6m-seed-teleop-data-2026-12-15",
+    "title": "遥操作故障数据采集初创公司 Aktoria Robotics 完成 600 万美元种子轮融资",
+    "summary": "旧金山机器人数据初创企业 Aktoria Robotics 宣布完成由 Accel 领投、YC 参投的 600 万美元种子轮融资。公司专注于采集真机作业中的失败与人工接管遥操作数据（覆盖机械臂、移动操作与人形机器人），目前每月可交付超 10,000 小时可用训练数据。",
+    "company": "Aktoria Robotics",
+    "companyZh": "Aktoria Robotics",
+    "country": "美国",
+    "category": "funding",
+    "publishedAt": "2026-12-15",
+    "sourceName": "Forbes / Dealroom",
+    "sourceUrl": "https://www.forbes.com/sites/johnkoetsier/2026/12/15/robots-fail-all-the-time-this-startup-just-raised-6-million-to-monetize-that/",
+    "tags": [
+      "Aktoria",
+      "遥操作",
+      "数据采集",
+      "种子轮融资"
+    ],
+    "dataUpdated": "2026-12-27"
   },
   {
     "id": "seres-launches-airob-physical-ai-brand-2026-12-14",

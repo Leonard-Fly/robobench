@@ -6281,5 +6281,118 @@
     "description": "AIROB Brio 是赛力斯旗下物理 AI 品牌 AIROB 于 2026 年 12 月 17 日在火山引擎 FORCE 大会上亮相的首款消费级轮足四足机器人，采用端云协同豆包大模型架构，定位“全能物理 AI 助手”。",
     "officialUrl": "https://autonews.gasgoo.com/articles/news/seres-airob-unveils-first-consumer-grade-quadruped-robot-brio-2133856818459504641",
     "dataUpdated": "2026-12-20"
+  },
+  {
+    "id": "knr-super-humanoid",
+    "name": "KNR Super Humanoid",
+    "nameZh": "KNR Super Humanoid 重载液压人形机器人",
+    "manufacturer": "KNR Systems",
+    "manufacturerZh": "韩国 KNR Systems",
+    "country": "韩国",
+    "category": "humanoid",
+    "releaseYear": 2026,
+    "status": "concept",
+    "price": {
+      "cny": null,
+      "usd": 412500,
+      "note": "CEO 曾透露目标售价约 5–6 亿韩元（约合 37.5–45 万美元），尚未公开销售"
+    },
+    "specs": {
+      "height_cm": 290,
+      "weight_kg": 2000,
+      "dof_total": null,
+      "dof_hand": null,
+      "walk_speed_ms": 1.1,
+      "max_speed_ms": 1.1,
+      "payload_kg": 600,
+      "arm_payload_kg": 300,
+      "joint_torque_nm": null,
+      "battery_wh": null,
+      "runtime_h": null,
+      "swappable_battery": null,
+      "compute_tops": null,
+      "compute_platform": null,
+      "sensors": "关节位置与力传感（支持实时力反馈遥操作，机身预留驾驶舱）",
+      "sdk": "现阶段支持遥操作与力反馈控制，后续规划载人驾驶与物理 AI 自主作业"
+    },
+    "purchaseChannels": [
+      {
+        "type": "inquiry",
+        "name": "Interesting Engineering 报道",
+        "url": "https://interestingengineering.com/ai-robotics/knr-systems-super-humanoid-industrial-robot",
+        "regions": [
+          "global"
+        ]
+      }
+    ],
+    "highlights": [
+      "身高 2.9 m、自重约 2 吨的全球罕见超大型工业双足液压人形机器人原型（2026 年 12 月 23 日整机首次亮相）",
+      "单臂额定举重 300 kg、双臂协同 600 kg，下肢可承受含自重在内最高 3 吨载荷",
+      "防水液压灵巧手最大握力达 300 kgf，同时支持力控抓持轻小物体",
+      "12 自由度下肢（每腿 6 关节），后续规划轮式/履带下肢模块及载人驾驶舱"
+    ],
+    "applications": [
+      "造船厂与大型钢构建筑施工",
+      "核设施退役与高辐射环境作业",
+      "灾后废墟清理与国防重载搬运"
+    ],
+    "description": "Super Humanoid 是韩国液压机器人厂商 KNR Systems 于 2026 年 12 月 23 日首次公开展示的整机原型，身高 2.9 m、重 2 吨、双臂举重达 600 kg，面向造船、冶金、核退役与抢险救灾等重工业极限场景。",
+    "officialUrl": "https://interestingengineering.com/ai-robotics/knr-systems-super-humanoid-industrial-robot",
+    "dataUpdated": "2026-12-27"
+  },
+  {
+    "id": "minebeamitsumi-22-joint-hand",
+    "name": "MinebeaMitsumi Next-Gen 22-Joint Hand",
+    "nameZh": "美蓓亚三美 22 关节灵巧手",
+    "manufacturer": "MinebeaMitsumi",
+    "manufacturerZh": "美蓓亚三美",
+    "country": "日本",
+    "category": "hand",
+    "releaseYear": 2026,
+    "status": "concept",
+    "price": {
+      "cny": null,
+      "usd": null,
+      "note": "CES 2027 全球首秀预告，价格与量产时间表暂未公布"
+    },
+    "specs": {
+      "dof_total": 22,
+      "doa": null,
+      "fingers": 5,
+      "weight_g": null,
+      "payload_kg": null,
+      "fingertip_force_n": null,
+      "grip_force_n": null,
+      "speed_note": "钢丝绳+连杆混合驱动，兼顾手指响应速度与抓持力",
+      "drive_type": "钢丝绳+连杆混合驱动（自研无槽电机 + 低摩擦高承载滚珠丝杠）",
+      "tactile": "自研指尖三轴力传感器（数字输出抗噪）+ 钢丝绳内置力传感器",
+      "tactile_points": null,
+      "interface": "数字输出传感接口",
+      "sdk": "联合日本微软、富士软与 Headwaters 构建 Azure 遥操作+仿真+VLA 训练环境"
+    },
+    "purchaseChannels": [
+      {
+        "type": "inquiry",
+        "name": "MinebeaMitsumi 官方新闻稿",
+        "url": "https://www.minebeamitsumi.com/english/news/press/2026/1211137_20895.html",
+        "regions": [
+          "global"
+        ]
+      }
+    ],
+    "highlights": [
+      "由前代（CES 2026）的 15 关节大幅升级至 22 关节（含手腕），将于 CES 2027 全球首次公开展示",
+      "核心部件全面自研整合：新增指尖三轴力传感器（支持防滑移检测）、无槽电机与低摩擦滚珠丝杠",
+      "保留钢丝绳内置力传感与混合传动结构，兼顾高响应速度、高刚性与软物体精细抓持",
+      "联合微软日本、富士软与 Headwaters 在 Azure 上搭建 VLA 遥操作数据采集与仿真微调闭环"
+    ],
+    "applications": [
+      "人形机器人精细灵巧操作",
+      "软质与易碎物体防滑抓持",
+      "物理 AI / VLA 自主操作演示"
+    ],
+    "description": "美蓓亚三美于 2026 年 12 月下旬预告将于 CES 2027 全球首发的新一代 22 关节多指灵巧手（含手腕），采用自研钢丝绳+连杆混合驱动并新增指尖三轴力传感器。",
+    "officialUrl": "https://www.minebeamitsumi.com/english/news/press/2026/1211137_20895.html",
+    "dataUpdated": "2026-12-27"
   }
 ]
