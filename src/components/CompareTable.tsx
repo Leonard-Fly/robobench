@@ -159,10 +159,10 @@ function GroupRows({
                       {isBest && <span className="ml-1 text-xs">▲</span>}
                     </div>
                     {max > 0 && (
-                      <div className="mt-2 h-1 overflow-hidden rounded-full bg-white/5">
+                      <div className="mt-2 h-1 overflow-hidden rounded-full bg-white/[0.06]">
                         <div
-                          className={`h-full rounded-full ${
-                            isBest ? 'bg-good' : 'bg-linear-to-r from-accent to-accent-2'
+                          className={`h-full rounded-full transition-all duration-300 ${
+                            isBest ? 'bg-good' : 'bg-accent/70'
                           }`}
                           style={{ width: `${pct}%` }}
                         />

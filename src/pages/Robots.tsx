@@ -55,13 +55,15 @@ export default function Robots() {
   };
 
   const tab = (active: boolean) =>
-    `whitespace-nowrap rounded-full border px-4 py-2 text-sm transition-colors ${
-      active ? 'border-accent bg-accent/15 text-accent' : 'border-line text-slate-300 hover:border-accent/40'
+    `whitespace-nowrap rounded-full border px-4 py-1.5 text-sm font-medium transition-colors ${
+      active
+        ? 'border-white/20 bg-white text-slate-950'
+        : 'border-white/10 bg-white/[0.02] text-slate-300 hover:border-white/25 hover:text-white'
     }`;
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6">
-      <h1 className="text-3xl font-bold text-white">{t('robots.title')}</h1>
+      <h1 className="text-3xl font-bold tracking-tight text-white">{t('robots.title')}</h1>
       <p className="mt-2 text-slate-400">{t('robots.desc')}</p>
 
       <div className="mt-6 flex gap-2 overflow-x-auto pb-2">

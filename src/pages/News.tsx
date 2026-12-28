@@ -41,9 +41,9 @@ export default function News() {
   return (
     <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6">
       <div className="flex flex-wrap items-center gap-3">
-        <h1 className="text-3xl font-bold text-white">{t('news.title')}</h1>
-        <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-400/30 bg-emerald-400/10 px-3 py-1 font-mono text-xs text-emerald-300">
-          <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+        <h1 className="text-3xl font-bold tracking-tight text-white">{t('news.title')}</h1>
+        <span className="inline-flex items-center gap-2 rounded-full border border-emerald-400/25 bg-emerald-400/10 px-3 py-1 font-mono text-xs text-emerald-300">
+          <span className="live-dot text-emerald-400" />
           {t('news.dailyBadge').replace('{d}', LATEST_NEWS_DATE)}
         </span>
       </div>

@@ -27,9 +27,9 @@ export default function CompareBar() {
         hidden ? 'pointer-events-none translate-y-full opacity-0' : 'translate-y-0 opacity-100'
       }`}
     >
-      <div className="mx-auto flex max-w-4xl flex-wrap items-center gap-3 rounded-2xl border border-accent/30 bg-surface-2/90 p-3 shadow-2xl shadow-black/50 backdrop-blur-xl">
+      <div className="mx-auto flex max-w-4xl flex-wrap items-center gap-3 rounded-2xl border border-white/15 bg-surface/90 p-3 shadow-[0_20px_60px_-15px_rgba(0,0,0,0.85),inset_0_1px_0_rgba(255,255,255,0.08)] backdrop-blur-xl">
         <div className="flex min-w-0 flex-1 flex-wrap items-center gap-2">
-          <span className="text-xs text-slate-400">{t('bar.label')}</span>
+          <span className="text-xs font-medium text-slate-400">{t('bar.label')}</span>
           {state.ids.map((id) => {
             const item =
               state.type === 'robot'
@@ -41,9 +41,9 @@ export default function CompareBar() {
                     : getDevice(id);
             const name = item ? displayName(item, locale) : undefined;
             return (
-              <span key={id} className="inline-flex items-center gap-1 rounded-full border border-line bg-surface px-2.5 py-1 text-xs text-slate-200">
+              <span key={id} className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs text-slate-200">
                 {name ?? id}
-                <button type="button" onClick={() => remove(id)} aria-label={t('common.remove')} className="text-slate-500 hover:text-white">
+                <button type="button" onClick={() => remove(id)} aria-label={t('common.remove')} className="text-slate-500 transition-colors hover:text-white">
                   <XIcon width={12} height={12} />
                 </button>
               </span>
@@ -56,7 +56,7 @@ export default function CompareBar() {
         <button
           type="button"
           onClick={go}
-          className="rounded-lg bg-linear-to-r from-accent to-accent-2 px-4 py-2 text-sm font-semibold text-bg transition-opacity hover:opacity-90"
+          className="btn-primary rounded-lg px-4 py-2 text-xs font-semibold sm:text-sm"
         >
           {n < 2 && state.type === 'robot' ? t('bar.goAdd') : t('bar.start').replace('{n}', String(n))}
         </button>

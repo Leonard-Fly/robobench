@@ -1,23 +1,24 @@
 @import "tailwindcss";
 
-/* ============ RoboBench 设计系统 ============ */
+/* ============ RoboBench 设计系统 (Precision Dark) ============ */
 @theme {
-  /* 配色：深空科技风 */
-  --color-bg: #070b14;
-  --color-surface: #0d1424;
-  --color-surface-2: #131c30;
-  --color-line: rgba(148, 163, 184, 0.14);
-  --color-accent: #22d3ee;      /* 青色主强调 */
-  --color-accent-2: #818cf8;    /* 紫色次强调 */
-  --color-good: #34d399;        /* 对比中的"更优"高亮 */
-  --color-warn: #fbbf24;
+  /* 配色：黑曜石精密工程风 */
+  --color-bg: #05070c;
+  --color-surface: #0b0f19;
+  --color-surface-2: #111827;
+  --color-line: rgba(255, 255, 255, 0.08);
+  --color-accent: #38bdf8;      /* 精密电光青 */
+  --color-accent-2: #6366f1;    /* 克制靛蓝 */
+  --color-good: #10b981;        /* 对比更优高亮 */
+  --color-warn: #f59e0b;
 
-  --font-sans: "Inter", "PingFang SC", "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", "SF Mono", ui-monospace, monospace;
+  --font-sans: "Inter", "PingFang SC", "Noto Sans SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
 html {
   scroll-behavior: smooth;
+  color-scheme: dark;
 }
 
 body {
@@ -25,30 +26,143 @@ body {
   color: #cbd5e1;
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
 }
 
-/* 渐变文字（站名/标题用） */
+/* 等宽数字对齐，适合参数/价格/日期 */
+.font-mono {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 建筑感工程网格背景（Hero 用） */
+.bg-tech-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse 80% 70% at 50% 25%, #000 35%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 25%, #000 35%, transparent 100%);
+}
+
+/* 微点阵纹理（Bento 卡片用） */
+.bg-dot-matrix {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* 高对比度银白渐变主标题 */
 .text-gradient {
-  background: linear-gradient(120deg, #22d3ee, #818cf8);
+  background: linear-gradient(180deg, #ffffff 0%, #e2e8f0 55%, #94a3b8 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
-/* 玻璃拟态卡片 */
+/* 品牌点缀渐变 */
+.text-gradient-accent {
+  background: linear-gradient(120deg, #38bdf8 0%, #818cf8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* 精密黑曜石卡片：1px 发丝边框 + 顶部高光内描边 */
 .card {
-  background: linear-gradient(170deg, rgba(19, 28, 48, 0.85), rgba(13, 20, 36, 0.9));
+  background: linear-gradient(180deg, rgba(17, 24, 39, 0.72) 0%, rgba(11, 15, 25, 0.88) 100%);
   border: 1px solid var(--color-line);
   border-radius: 1rem;
-  transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  transition: border-color 0.22s ease, transform 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease;
 }
 .card:hover {
-  border-color: rgba(34, 211, 238, 0.35);
-  box-shadow: 0 8px 32px rgba(34, 211, 238, 0.06);
+  border-color: rgba(56, 189, 248, 0.32);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 12px 36px -12px rgba(0, 0, 0, 0.65),
+    0 0 0 1px rgba(56, 189, 248, 0.08);
+}
+
+/* 单色高对比主按钮（Linear / Vercel 风格） */
+.btn-primary {
+  background: #ffffff;
+  color: #05070c;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 0 0 1px rgba(255, 255, 255, 0.1);
+  transition: background-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+}
+.btn-primary:hover {
+  background: #e2e8f0;
+  box-shadow: 0 6px 20px -6px rgba(56, 189, 248, 0.35);
+}
+
+/* 发丝边框次按钮 */
+.btn-secondary {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.03);
+  color: #e2e8f0;
+  backdrop-filter: blur(8px);
+  transition: border-color 0.18s ease, background-color 0.18s ease, color 0.18s ease;
+}
+.btn-secondary:hover {
+  border-color: rgba(255, 255, 255, 0.24);
+  background: rgba(255, 255, 255, 0.07);
+  color: #ffffff;
+}
+
+/* 实时脉冲指示灯 */
+.live-dot {
+  position: relative;
+  display: inline-flex;
+  height: 0.45rem;
+  width: 0.45rem;
+}
+.live-dot::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  background: currentColor;
+  opacity: 0.65;
+  animation: pulse-ring 2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+}
+.live-dot::after {
+  content: "";
+  position: relative;
+  height: 100%;
+  width: 100%;
+  border-radius: 9999px;
+  background: currentColor;
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(1); opacity: 0.7; }
+  80%, 100% { transform: scale(2.4); opacity: 0; }
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-up {
+  animation: fade-up 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .live-dot::before,
+  .fade-up {
+    animation: none;
+  }
+}
+
+/* 选中高亮 */
+::selection {
+  background: rgba(56, 189, 248, 0.28);
+  color: #ffffff;
 }
 
 /* 细滚动条 */
 ::-webkit-scrollbar { width: 8px; height: 8px; }
 ::-webkit-scrollbar-track { background: transparent; }
-::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.25); border-radius: 4px; }
+::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.22); border-radius: 4px; }
 ::-webkit-scrollbar-thumb:hover { background: rgba(148, 163, 184, 0.4); }

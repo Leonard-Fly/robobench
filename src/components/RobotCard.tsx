@@ -21,7 +21,7 @@ export default function RobotCard({ robot }: { robot: Robot }) {
   return (
     <Link to={`/robots/${robot.id}`} className="card group flex flex-col p-5 hover:-translate-y-0.5">
       {showImage ? (
-        <div className="relative mb-4 flex h-44 w-full items-center justify-center overflow-hidden rounded-xl border border-line/60 bg-surface-2/80 p-2">
+        <div className="relative mb-4 flex h-44 w-full items-center justify-center overflow-hidden rounded-xl border border-white/[0.06] bg-[radial-gradient(circle_at_50%_40%,rgba(56,189,248,0.07),rgba(17,24,39,0.65)_75%)] p-2">
           <img
             src={robot.imageUrl}
             alt={title}
@@ -35,34 +35,34 @@ export default function RobotCard({ robot }: { robot: Robot }) {
         </div>
       ) : (
         <div className="flex items-start justify-between gap-3">
-          <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-surface-2 text-2xl">
+          <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-white/[0.06] bg-white/[0.03] text-2xl">
             {CATEGORY_ICONS[robot.category]}
           </span>
           <StatusBadge status={robot.status} />
         </div>
       )}
-      <h3 className={`${showImage ? '' : 'mt-4 '}text-lg font-semibold text-white transition-colors group-hover:text-accent`}>
+      <h3 className={`${showImage ? '' : 'mt-4 '}text-[17px] font-semibold tracking-tight text-white transition-colors group-hover:text-accent`}>
         {title}
       </h3>
-      {title !== robot.name && <p className="text-sm text-slate-500">{robot.name}</p>}
-      <p className="mt-1 text-sm text-slate-400">
+      {title !== robot.name && <p className="text-xs text-slate-500">{robot.name}</p>}
+      <p className="mt-1 text-xs text-slate-400">
         {displayManufacturer(robot, locale)}
         <span className="mx-1.5 text-slate-600">·</span>
         {sub ?? t(`cat.${robot.category}`)}
         {robot.releaseYear ? <span className="font-mono"> · {robot.releaseYear}</span> : null}
       </p>
-      <PriceText price={robot.price} className="mt-3 block font-mono text-xl font-semibold text-accent" />
-      <dl className="mt-4 grid grid-cols-2 gap-x-4 gap-y-2.5 border-t border-line pt-4">
+      <PriceText price={robot.price} className="mt-3 block font-mono text-lg font-semibold text-white" />
+      <dl className="mt-4 grid grid-cols-2 gap-x-4 gap-y-2.5 border-t border-white/[0.06] pt-4">
         {specs.map(({ field, text }) => (
           <div key={field.key} className="min-w-0">
-            <dt className="text-xs text-slate-500">{t(`spec.${robot.category}.${field.key}`)}</dt>
-            <dd className="truncate font-mono text-sm text-slate-200" title={text}>{text}</dd>
+            <dt className="text-[11px] text-slate-500">{t(`spec.${robot.category}.${field.key}`)}</dt>
+            <dd className="truncate font-mono text-[13px] text-slate-200" title={text}>{text}</dd>
           </div>
         ))}
         {specs.length === 0 && <p className="col-span-2 text-xs text-slate-500">{t('card.noSpecs')}</p>}
       </dl>
       <div className="mt-auto flex items-center justify-between pt-5">
-        <span className="text-xs text-slate-500 transition-colors group-hover:text-accent">{t('card.view')}</span>
+        <span className="text-xs font-medium text-slate-500 transition-colors group-hover:text-accent">{t('card.view')}</span>
         <CompareToggle type="robot" group={robot.category} id={robot.id} />
       </div>
     </Link>
